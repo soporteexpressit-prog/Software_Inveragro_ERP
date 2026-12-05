@@ -1364,32 +1364,31 @@ Public Class FrmControlAsistencia
                     Dim mesSeleccionado As Integer = cbListaMeses.SelectedIndex + 1
                     Dim anioSeleccionado As Integer = CInt(CmbAnios.SelectedItem)
 
-                    ' Obtener el primer domingo del mes PRIMERO
+                    ' Obtener el primer domingo del mes
                     Dim primerDiaMes As DateTime = New DateTime(anioSeleccionado, mesSeleccionado, 1)
                     Dim primerDomingo As DateTime = primerDiaMes
                     While primerDomingo.DayOfWeek <> DayOfWeek.Sunday
                         primerDomingo = primerDomingo.AddDays(1)
                     End While
 
-                    ' ✅ SOLUCIÓN: Usar el año base del primer domingo para construir la fecha
-                    Dim anioBase As Integer = primerDomingo.Year
-
-                    ' Si el mes de la celda es diferente al mes del primer domingo, ajustar el año
-                    Dim anioFecha As Integer = anioBase
-                    If mes < primerDomingo.Month AndAlso primerDomingo.Month = 12 Then
-                        ' La fecha es del año siguiente (ej: enero cuando el primer domingo es en diciembre)
-                        anioFecha = anioBase + 1
-                    ElseIf mes > primerDomingo.Month AndAlso mes = 12 Then
-                        ' La fecha es del año anterior (ej: diciembre cuando el primer domingo es en enero)
-                        anioFecha = anioBase - 1
+                    ' La grilla siempre empieza en el primer domingo y avanza hacia adelante.
+                    ' Si la fecha queda antes del primer domingo, es del año siguiente (ej: dic -> ene).
+                    Dim fechaSeleccionada As DateTime = New DateTime(primerDomingo.Year, mes, dia)
+                    If fechaSeleccionada < primerDomingo Then
+                        fechaSeleccionada = fechaSeleccionada.AddYears(1)
                     End If
-
-                    Dim fechaSeleccionada As DateTime = New DateTime(anioFecha, mes, dia)
 
                     ' Calcular el índice basado en la diferencia de días desde el primer domingo
                     Dim indiceDia As Integer = CInt((fechaSeleccionada - primerDomingo).TotalDays)
+
+                    ' Validación de seguridad (permite días del mes siguiente que estén en la grilla)
+                    If Not horariosTrabajadoresEventuales.ContainsKey(idTrabajador) Then
+                        msj_advert("No se encontraron horarios para este trabajador.")
+                        Exit Sub
+                    End If
+
                     If indiceDia < 0 OrElse indiceDia >= horariosTrabajadoresEventuales(idTrabajador).Count Then
-                        msj_advert("Esta fecha está fuera del rango válido para el mes actual.")
+                        msj_advert("Esta fecha está fuera del rango de la grilla.")
                         Exit Sub
                     End If
 
