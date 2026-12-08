@@ -76,7 +76,7 @@ Public Class FrmControlFormula
         Else
             dtgListado.DataSource = CType(e.Result, DataTable)
             DesbloquearControles()
-            dtgListado.DisplayLayout.Bands(0).Columns(0).Hidden = True
+            'dtgListado.DisplayLayout.Bands(0).Columns(0).Hidden = True
             dtgListado.DisplayLayout.Bands(0).Columns("idNutricionista").Hidden = True
             Colorear()
         End If

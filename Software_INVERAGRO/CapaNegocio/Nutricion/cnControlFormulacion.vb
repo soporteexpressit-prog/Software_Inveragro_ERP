@@ -101,9 +101,9 @@ Public Class cnControlFormulacion
         Return cls_at.Cd_PonerEnCursoNuevaFormulaBase("[w_actualizar_estado_formulabase]", obj)
     End Function
 
-    Public Function Cn_ObtenerRacionesAsignadasReceta(ByRef obj As coControlFormulacion) As DataSet
-        Return cls_at.Cd_ObtenerRacionesAsignadasReceta("[w_pa_obtener_raciones_asignadas_receta]", obj)
-    End Function
+    'Public Function Cn_ObtenerRacionesAsignadasReceta(ByRef obj As coControlFormulacion) As DataSet
+    '    Return cls_at.Cd_ObtenerRacionesAsignadasReceta("[w_pa_obtener_raciones_asignadas_receta]", obj)
+    'End Function
 
     'Public Function Cn_ObtenerPreparacionFormulaTipoPremixero(ByRef obj As coControlFormulacion) As DataSet
     '    Return cls_at.Cd_ObtenerPreparacionFormulaTipoPremixero("[w_pa_obtener_preparacion_formula_tipo_premixero]", obj)
@@ -162,6 +162,10 @@ Public Class cnControlFormulacion
 
     Public Function Cn_ConsultarAgrupacionProductoRacion() As DataSet
         Return cls_at.Cd_ConsultarAgrupacionProductoRacion("[w_pa_listar_agrupamiento_producto_racion]")
+    End Function
+
+    Public Function Cn_ConsultarListaRelacionProducto() As DataTable
+        Return cls_at.Cd_ListarGeneralDt("[w_pa_listar_relaciones_producto_racion]")
     End Function
 
     Public Function Cn_MantenimientoAgrupacionProductoRacion(ByRef obj As coControlFormulacion) As String
