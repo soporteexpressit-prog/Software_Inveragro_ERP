@@ -55,9 +55,9 @@ Partial Class FrmRkcTrabajadoresxArea
         Me.Panel2.Controls.Add(Me.LblTitle)
         Me.Panel2.Dock = System.Windows.Forms.DockStyle.Top
         Me.Panel2.Location = New System.Drawing.Point(0, 0)
-        Me.Panel2.Margin = New System.Windows.Forms.Padding(2, 1, 2, 1)
+        Me.Panel2.Margin = New System.Windows.Forms.Padding(3, 2, 3, 2)
         Me.Panel2.Name = "Panel2"
-        Me.Panel2.Size = New System.Drawing.Size(481, 80)
+        Me.Panel2.Size = New System.Drawing.Size(722, 123)
         Me.Panel2.TabIndex = 15
         '
         'LblNombreArea
@@ -66,10 +66,9 @@ Partial Class FrmRkcTrabajadoresxArea
         Me.LblNombreArea.BackColor = System.Drawing.Color.Yellow
         Me.LblNombreArea.Font = New System.Drawing.Font("Verdana", 12.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.LblNombreArea.ForeColor = System.Drawing.Color.FromArgb(CType(CType(38, Byte), Integer), CType(CType(64, Byte), Integer), CType(CType(49, Byte), Integer))
-        Me.LblNombreArea.Location = New System.Drawing.Point(139, 32)
-        Me.LblNombreArea.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
+        Me.LblNombreArea.Location = New System.Drawing.Point(208, 49)
         Me.LblNombreArea.Name = "LblNombreArea"
-        Me.LblNombreArea.Size = New System.Drawing.Size(16, 18)
+        Me.LblNombreArea.Size = New System.Drawing.Size(25, 29)
         Me.LblNombreArea.TabIndex = 129
         Me.LblNombreArea.Text = "-"
         '
@@ -79,10 +78,9 @@ Partial Class FrmRkcTrabajadoresxArea
         Me.LblTitle.BackColor = System.Drawing.Color.FromArgb(CType(CType(242, Byte), Integer), CType(CType(242, Byte), Integer), CType(CType(233, Byte), Integer))
         Me.LblTitle.Font = New System.Drawing.Font("Verdana", 12.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.LblTitle.ForeColor = System.Drawing.Color.FromArgb(CType(CType(38, Byte), Integer), CType(CType(64, Byte), Integer), CType(CType(49, Byte), Integer))
-        Me.LblTitle.Location = New System.Drawing.Point(68, 32)
-        Me.LblTitle.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
+        Me.LblTitle.Location = New System.Drawing.Point(102, 49)
         Me.LblTitle.Name = "LblTitle"
-        Me.LblTitle.Size = New System.Drawing.Size(67, 18)
+        Me.LblTitle.Size = New System.Drawing.Size(104, 29)
         Me.LblTitle.TabIndex = 128
         Me.LblTitle.Text = "AREA: "
         '
@@ -158,9 +156,10 @@ Partial Class FrmRkcTrabajadoresxArea
         Me.dtgListado.DisplayLayout.ViewStyleBand = Infragistics.Win.UltraWinGrid.ViewStyleBand.OutlookGroupBy
         Me.dtgListado.Dock = System.Windows.Forms.DockStyle.Fill
         Me.dtgListado.Font = New System.Drawing.Font("Arial", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.dtgListado.Location = New System.Drawing.Point(0, 80)
+        Me.dtgListado.Location = New System.Drawing.Point(0, 123)
+        Me.dtgListado.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
         Me.dtgListado.Name = "dtgListado"
-        Me.dtgListado.Size = New System.Drawing.Size(481, 521)
+        Me.dtgListado.Size = New System.Drawing.Size(722, 802)
         Me.dtgListado.TabIndex = 41
         Me.dtgListado.Text = "UltraGrid1"
         '
@@ -168,9 +167,10 @@ Partial Class FrmRkcTrabajadoresxArea
         '
         Me.Ptbx_Cargando.Anchor = System.Windows.Forms.AnchorStyles.None
         Me.Ptbx_Cargando.Image = Global.Formularios.My.Resources.Resources.loader
-        Me.Ptbx_Cargando.Location = New System.Drawing.Point(219, 282)
+        Me.Ptbx_Cargando.Location = New System.Drawing.Point(328, 434)
+        Me.Ptbx_Cargando.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
         Me.Ptbx_Cargando.Name = "Ptbx_Cargando"
-        Me.Ptbx_Cargando.Size = New System.Drawing.Size(43, 37)
+        Me.Ptbx_Cargando.Size = New System.Drawing.Size(64, 57)
         Me.Ptbx_Cargando.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage
         Me.Ptbx_Cargando.TabIndex = 42
         Me.Ptbx_Cargando.TabStop = False
@@ -181,12 +181,13 @@ Partial Class FrmRkcTrabajadoresxArea
         '
         'FrmRkcTrabajadoresxArea
         '
-        Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
+        Me.AutoScaleDimensions = New System.Drawing.SizeF(9.0!, 20.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.ClientSize = New System.Drawing.Size(481, 601)
+        Me.ClientSize = New System.Drawing.Size(722, 925)
         Me.Controls.Add(Me.Ptbx_Cargando)
         Me.Controls.Add(Me.dtgListado)
         Me.Controls.Add(Me.Panel2)
+        Me.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
         Me.MaximizeBox = False
         Me.MinimizeBox = False
         Me.Name = "FrmRkcTrabajadoresxArea"

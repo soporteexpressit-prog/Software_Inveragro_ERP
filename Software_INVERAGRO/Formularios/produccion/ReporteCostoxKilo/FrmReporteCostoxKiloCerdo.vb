@@ -14,6 +14,11 @@ Public Class FrmReporteCostoxKiloCerdo
     Dim acumMaternidad As Decimal = 0D
     Dim acumRecria As Decimal = 0D
     Dim acumEngorde As Decimal = 0D
+    'Campaña con la que se cargó cada grilla (0 = sin cargar o con error). Evita guardar datos de otra campaña.
+    Dim campañaCargada1 As Integer = 0
+    Dim campañaCargada2 As Integer = 0
+    Dim campañaCargada3 As Integer = 0
+    Dim campañaCargada4 As Integer = 0
 
     Private Sub FrmReporteCostoxKiloCerdo_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         Try
@@ -108,6 +113,7 @@ Public Class FrmReporteCostoxKiloCerdo
     Sub ConsultarReproduccion()
         If Not BackgroundWorker1.IsBusy Then
             BloquearControladores1()
+            campañaCargada1 = CmbCampaña.Value
 
             Dim obj As New coControlAnimal With {
                 .IdCampaña = CmbCampaña.Value
@@ -132,6 +138,7 @@ Public Class FrmReporteCostoxKiloCerdo
     Private Sub BackgroundWorker1_RunWorkerCompleted(sender As Object, e As System.ComponentModel.RunWorkerCompletedEventArgs) Handles BackgroundWorker1.RunWorkerCompleted
         DesbloquearControladores1()
         If e.Error IsNot Nothing OrElse e.Cancelled Then
+            campañaCargada1 = 0
             msj_advert("Error al Cargar los Datos")
         Else
             Dim dsResult As DataSet = CType(e.Result, DataSet)
@@ -369,35 +376,7 @@ Public Class FrmReporteCostoxKiloCerdo
     End Sub
 
     Function CreacionArrayCosto1() As String
-        Dim array_costos As String = ""
-
-        If (dtgListado1.Rows.Count = 0) Then
-            Return ""
-        End If
-
-        For i = 0 To dtgListado1.Rows.Count - 1
-            If (dtgListado1.Rows(i).Cells("Id").Value IsNot Nothing AndAlso dtgListado1.Rows(i).Cells("Id").Value.ToString.Trim.Length <> 0) Then
-                With dtgListado1.Rows(i)
-                    Dim calculadoValue As String = If(.Cells("Calculado").Value IsNot Nothing AndAlso .Cells("Calculado").Value.ToString().Trim().ToUpper() = "TRUE", "1", "0")
-                    Dim monto As String = If(.Cells("Monto").Value IsNot Nothing AndAlso IsNumeric(.Cells("Monto").Value), CDec(.Cells("Monto").Value).ToString("F4"), "0.0000")
-
-                    array_costos &= .Cells("Id").Value.ToString().Trim() & "|" &
-                                   .Cells("Concepto").Value.ToString().Trim() & "|" &
-                                   monto & "|" &
-                                   calculadoValue & ","
-                End With
-            End If
-        Next
-
-        If (dtgListado1.Rows.Count = 1) Then
-            array_costos &= ","
-        End If
-
-        If array_costos.Length > 0 AndAlso array_costos.EndsWith(",") Then
-            array_costos = array_costos.Substring(0, array_costos.Length - 1)
-        End If
-
-        Return array_costos
+        Return ArmarXmlCostos(FilasXmlEtapa(dtgListado1, "REPRODUCCION"))
     End Function
 
     Private Sub BtnGenerar2_Click(sender As Object, e As EventArgs) Handles BtnGenerar2.Click
@@ -420,6 +399,7 @@ Public Class FrmReporteCostoxKiloCerdo
     Sub ConsultarMaternidad()
         If Not BackgroundWorker2.IsBusy Then
             BloquearControladores2()
+            campañaCargada2 = CmbCampaña.Value
 
             Dim obj As New coControlAnimal With {
                 .IdCampaña = CmbCampaña.Value
@@ -444,6 +424,7 @@ Public Class FrmReporteCostoxKiloCerdo
     Private Sub BackgroundWorker2_RunWorkerCompleted(sender As Object, e As System.ComponentModel.RunWorkerCompletedEventArgs) Handles BackgroundWorker2.RunWorkerCompleted
         DesbloquearControladores2()
         If e.Error IsNot Nothing OrElse e.Cancelled Then
+            campañaCargada2 = 0
             msj_advert("Error al Cargar los Datos")
         Else
             Dim dsResult As DataSet = CType(e.Result, DataSet)
@@ -617,35 +598,7 @@ Public Class FrmReporteCostoxKiloCerdo
     End Sub
 
     Function CreacionArrayCosto2() As String
-        Dim array_costos As String = ""
-
-        If (dtgListado2.Rows.Count = 0) Then
-            Return ""
-        End If
-
-        For i = 0 To dtgListado2.Rows.Count - 1
-            If (dtgListado2.Rows(i).Cells("Id").Value IsNot Nothing AndAlso dtgListado2.Rows(i).Cells("Id").Value.ToString.Trim.Length <> 0) Then
-                With dtgListado2.Rows(i)
-                    Dim calculadoValue As String = If(.Cells("Calculado").Value IsNot Nothing AndAlso .Cells("Calculado").Value.ToString().Trim().ToUpper() = "TRUE", "1", "0")
-                    Dim monto As String = If(.Cells("Monto").Value IsNot Nothing AndAlso IsNumeric(.Cells("Monto").Value), CDec(.Cells("Monto").Value).ToString("F4"), "0.0000")
-
-                    array_costos &= .Cells("Id").Value.ToString().Trim() & "|" &
-                                   .Cells("Concepto").Value.ToString().Trim() & "|" &
-                                   monto & "|" &
-                                   calculadoValue & ","
-                End With
-            End If
-        Next
-
-        If (dtgListado2.Rows.Count = 1) Then
-            array_costos &= ","
-        End If
-
-        If array_costos.Length > 0 AndAlso array_costos.EndsWith(",") Then
-            array_costos = array_costos.Substring(0, array_costos.Length - 1)
-        End If
-
-        Return array_costos
+        Return ArmarXmlCostos(FilasXmlEtapa(dtgListado2, "MATERNIDAD"))
     End Function
 
     Private Sub BtnGenerar3_Click(sender As Object, e As EventArgs) Handles BtnGenerar3.Click
@@ -668,6 +621,7 @@ Public Class FrmReporteCostoxKiloCerdo
     Sub ConsultarRecria()
         If Not BackgroundWorker3.IsBusy Then
             BloquearControladores3()
+            campañaCargada3 = CmbCampaña.Value
 
             Dim obj As New coControlAnimal With {
                 .IdCampaña = CmbCampaña.Value
@@ -692,6 +646,7 @@ Public Class FrmReporteCostoxKiloCerdo
     Private Sub BackgroundWorker3_RunWorkerCompleted(sender As Object, e As System.ComponentModel.RunWorkerCompletedEventArgs) Handles BackgroundWorker3.RunWorkerCompleted
         DesbloquearControladores3()
         If e.Error IsNot Nothing OrElse e.Cancelled Then
+            campañaCargada3 = 0
             msj_advert("Error al Cargar los Datos")
         Else
             Dim dsResult As DataSet = CType(e.Result, DataSet)
@@ -852,35 +807,7 @@ Public Class FrmReporteCostoxKiloCerdo
     End Sub
 
     Function CreacionArrayCosto3() As String
-        Dim array_costos As String = ""
-
-        If (dtgListado3.Rows.Count = 0) Then
-            Return ""
-        End If
-
-        For i = 0 To dtgListado3.Rows.Count - 1
-            If (dtgListado3.Rows(i).Cells("Id").Value IsNot Nothing AndAlso dtgListado3.Rows(i).Cells("Id").Value.ToString.Trim.Length <> 0) Then
-                With dtgListado3.Rows(i)
-                    Dim calculadoValue As String = If(.Cells("Calculado").Value IsNot Nothing AndAlso .Cells("Calculado").Value.ToString().Trim().ToUpper() = "TRUE", "1", "0")
-                    Dim monto As String = If(.Cells("Monto").Value IsNot Nothing AndAlso IsNumeric(.Cells("Monto").Value), CDec(.Cells("Monto").Value).ToString("F4"), "0.0000")
-
-                    array_costos &= .Cells("Id").Value.ToString().Trim() & "|" &
-                                   .Cells("Concepto").Value.ToString().Trim() & "|" &
-                                   monto & "|" &
-                                   calculadoValue & ","
-                End With
-            End If
-        Next
-
-        If (dtgListado3.Rows.Count = 1) Then
-            array_costos &= ","
-        End If
-
-        If array_costos.Length > 0 AndAlso array_costos.EndsWith(",") Then
-            array_costos = array_costos.Substring(0, array_costos.Length - 1)
-        End If
-
-        Return array_costos
+        Return ArmarXmlCostos(FilasXmlEtapa(dtgListado3, "RECRIA"))
     End Function
 
     Private Sub BtnGenerar4_Click(sender As Object, e As EventArgs) Handles BtnGenerar4.Click
@@ -903,6 +830,7 @@ Public Class FrmReporteCostoxKiloCerdo
     Sub ConsultarEngorde()
         If Not BackgroundWorker4.IsBusy Then
             BloquearControladores4()
+            campañaCargada4 = CmbCampaña.Value
 
             Dim obj As New coControlAnimal With {
                 .IdCampaña = CmbCampaña.Value
@@ -927,6 +855,7 @@ Public Class FrmReporteCostoxKiloCerdo
     Private Sub BackgroundWorker4_RunWorkerCompleted(sender As Object, e As System.ComponentModel.RunWorkerCompletedEventArgs) Handles BackgroundWorker4.RunWorkerCompleted
         DesbloquearControladores4()
         If e.Error IsNot Nothing OrElse e.Cancelled Then
+            campañaCargada4 = 0
             msj_advert("Error al Cargar los Datos")
         Else
             Dim dsResult As DataSet = CType(e.Result, DataSet)
@@ -1139,36 +1068,107 @@ Public Class FrmReporteCostoxKiloCerdo
     End Sub
 
     Function CreacionArrayCosto4() As String
-        Dim array_costos As String = ""
+        Return ArmarXmlCostos(FilasXmlEtapa(dtgListado4, "ENGORDE"))
+    End Function
 
-        If (dtgListado4.Rows.Count = 0) Then
-            Return ""
-        End If
+    '=== ARMADO DEL XML PARA w_pa_crear_actualizar_costo_x_kilo_cerdo ===
+    'Formato: <items><i etapa="MATERNIDAD" id="RP12" concepto="..." monto="12.5000" calculado="0"/>...</items>
 
-        For i = 0 To dtgListado4.Rows.Count - 1
-            If (dtgListado4.Rows(i).Cells("Id").Value IsNot Nothing AndAlso dtgListado4.Rows(i).Cells("Id").Value.ToString.Trim.Length <> 0) Then
-                With dtgListado4.Rows(i)
-                    Dim calculadoValue As String = If(.Cells("Calculado").Value IsNot Nothing AndAlso .Cells("Calculado").Value.ToString().Trim().ToUpper() = "TRUE", "1", "0")
-                    Dim monto As String = If(.Cells("Monto").Value IsNot Nothing AndAlso IsNumeric(.Cells("Monto").Value), CDec(.Cells("Monto").Value).ToString("F4"), "0.0000")
+    'Convierte las filas de una grilla de etapa en nodos <i>
+    Private Function FilasXmlEtapa(grid As UltraGrid, etapa As String) As List(Of XElement)
+        Dim filas As New List(Of XElement)
 
-                    array_costos &= .Cells("Id").Value.ToString().Trim() & "|" &
-                                   .Cells("Concepto").Value.ToString().Trim() & "|" &
-                                   monto & "|" &
-                                   calculadoValue & ","
-                End With
+        For Each fila As UltraGridRow In grid.Rows
+            Dim id As Object = fila.Cells("Id").Value
+            If id Is Nothing OrElse IsDBNull(id) OrElse id.ToString().Trim().Length = 0 Then
+                Continue For
             End If
+
+            Dim valCalculado As Object = fila.Cells("Calculado").Value
+            Dim calculado As String = If(valCalculado IsNot Nothing AndAlso valCalculado.ToString().Trim().ToUpper() = "TRUE", "1", "0")
+
+            Dim valMonto As Object = fila.Cells("Monto").Value
+            Dim montoDec As Decimal = If(valMonto IsNot Nothing AndAlso Not IsDBNull(valMonto) AndAlso IsNumeric(valMonto), CDec(valMonto), 0D)
+            'InvariantCulture: el decimal siempre viaja con punto, sin importar la configuración regional de la PC
+            Dim monto As String = montoDec.ToString("F4", Globalization.CultureInfo.InvariantCulture)
+
+            Dim valConcepto As Object = fila.Cells("Concepto").Value
+            Dim concepto As String = If(valConcepto Is Nothing OrElse IsDBNull(valConcepto), "", valConcepto.ToString().Trim())
+
+            filas.Add(New XElement("i",
+                                   New XAttribute("etapa", etapa),
+                                   New XAttribute("id", id.ToString().Trim()),
+                                   New XAttribute("concepto", concepto),
+                                   New XAttribute("monto", monto),
+                                   New XAttribute("calculado", calculado)))
         Next
 
-        If (dtgListado4.Rows.Count = 1) Then
-            array_costos &= ","
-        End If
-
-        If array_costos.Length > 0 AndAlso array_costos.EndsWith(",") Then
-            array_costos = array_costos.Substring(0, array_costos.Length - 1)
-        End If
-
-        Return array_costos
+        Return filas
     End Function
+
+    'Une las filas de una o varias etapas en el XML final
+    Private Function ArmarXmlCostos(ParamArray grupos As List(Of XElement)()) As String
+        Dim raiz As New XElement("items")
+        For Each grupo As List(Of XElement) In grupos
+            raiz.Add(grupo)
+        Next
+        Return raiz.ToString(SaveOptions.DisableFormatting)
+    End Function
+
+    'Guarda (crea o actualiza) las 4 etapas de la campaña seleccionada en una sola operación
+    Private Sub BtnGuardarCostos_Click(sender As Object, e As EventArgs) Handles BtnGuardarCostos.Click
+        Try
+            If CmbCampaña Is Nothing OrElse String.IsNullOrEmpty(CmbCampaña.Text) OrElse CmbCampaña.Value Is Nothing Then
+                msj_advert("Debe seleccionar una campaña para guardar los costos")
+                Return
+            End If
+
+            Dim idCampañaActual As Integer = CInt(CmbCampaña.Value)
+
+            dtgListado1.PerformAction(UltraGridAction.ExitEditMode)
+            dtgListado2.PerformAction(UltraGridAction.ExitEditMode)
+            dtgListado3.PerformAction(UltraGridAction.ExitEditMode)
+            dtgListado4.PerformAction(UltraGridAction.ExitEditMode)
+
+            'Las 4 etapas deben estar generadas y corresponder a la campaña seleccionada
+            Dim etapas = {
+                New With {.Nombre = "REPRODUCCIÓN", .Grid = dtgListado1, .Campaña = campañaCargada1},
+                New With {.Nombre = "MATERNIDAD", .Grid = dtgListado2, .Campaña = campañaCargada2},
+                New With {.Nombre = "RECRÍA", .Grid = dtgListado3, .Campaña = campañaCargada3},
+                New With {.Nombre = "ENGORDE", .Grid = dtgListado4, .Campaña = campañaCargada4}
+            }
+
+            For Each etapa In etapas
+                If etapa.Grid.Rows.Count = 0 OrElse etapa.Campaña <> idCampañaActual Then
+                    msj_advert("Debe generar la etapa " & etapa.Nombre & " de la campaña seleccionada antes de guardar")
+                    Return
+                End If
+            Next
+
+            If (MessageBox.Show("¿ESTÁ SEGURO DE GUARDAR LOS COSTOS DE LAS 4 ETAPAS DE ESTA CAMPAÑA?" & vbCrLf &
+                                "Si ya existen, se actualizarán.",
+                                "Confirmación", MessageBoxButtons.YesNo, MessageBoxIcon.Question) = DialogResult.No) Then
+                Return
+            End If
+
+            Dim obj As New coControlAnimal With {
+                .IdCampaña = idCampañaActual,
+                .ListaItems = ArmarXmlCostos(FilasXmlEtapa(dtgListado1, "REPRODUCCION"),
+                                             FilasXmlEtapa(dtgListado2, "MATERNIDAD"),
+                                             FilasXmlEtapa(dtgListado3, "RECRIA"),
+                                             FilasXmlEtapa(dtgListado4, "ENGORDE"))
+            }
+
+            Dim MensajeBgWk As String = cn.Cn_RegistrarCostoKiloCerdo(obj)
+            If (obj.Coderror = 0) Then
+                msj_ok(MensajeBgWk)
+            Else
+                msj_advert(MensajeBgWk)
+            End If
+        Catch ex As Exception
+            clsBasicas.controlException(Name, ex)
+        End Try
+    End Sub
 
     Private Sub BtnGenerarResumen_Click(sender As Object, e As EventArgs) Handles BtnGenerarResumen.Click
         'validamos que haya seleccionado campaña y LblAcumuladoEngorde no sea vacio

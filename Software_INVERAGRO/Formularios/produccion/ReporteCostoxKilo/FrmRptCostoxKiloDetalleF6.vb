@@ -69,6 +69,11 @@ Public Class FrmRptCostoxKiloDetalleF6
 
             dtgListado.DataSource = dsResult.Tables(1)
 
+            With dtgListado.DisplayLayout.Bands(0).Columns
+                If .Exists("idLote") Then .Item("idLote").Hidden = True
+                If .Exists("idProducto") Then .Item("idProducto").Hidden = True
+            End With
+
             If IsDBNull(dtResult2.Rows(0)("Costo x Lechón Global")) Then
                 LblTotal.Text = "0"
                 LblTotalGlobal.Text = "0"
@@ -102,6 +107,46 @@ Public Class FrmRptCostoxKiloDetalleF6
                 clsBasicas.SumarTotales_Formato(dtgListado, e, 1)
                 clsBasicas.SumarTotales_Formato(dtgListado, e, 3)
                 clsBasicas.SumarTotales_Formato(dtgListado, e, 4)
+            End If
+        Catch ex As Exception
+            clsBasicas.controlException(Name, ex)
+        End Try
+    End Sub
+
+    Private Sub dtgListado_InitializeRow(sender As Object, e As Infragistics.Win.UltraWinGrid.InitializeRowEventArgs) Handles dtgListado.InitializeRow
+        If e.Row.Band.Index = 0 AndAlso dtgListado.DisplayLayout.Bands(0).Columns.Exists("Corregir Costo") Then
+            Dim colCorregir As Infragistics.Win.UltraWinGrid.UltraGridColumn = dtgListado.DisplayLayout.Bands(0).Columns("Corregir Costo")
+            colCorregir.Style = Infragistics.Win.UltraWinGrid.ColumnStyle.Button
+            colCorregir.ButtonDisplayStyle = Infragistics.Win.UltraWinGrid.ButtonDisplayStyle.Always
+
+            If Not e.ReInitialize Then
+                e.Row.Cells("Corregir Costo").Value = "Corregir"
+                e.Row.Cells("Corregir Costo").Appearance.TextHAlign = Infragistics.Win.HAlign.Center
+            End If
+        End If
+    End Sub
+
+    Private Sub dtgListado_ClickCellButton(sender As Object, e As Infragistics.Win.UltraWinGrid.CellEventArgs) Handles dtgListado.ClickCellButton
+        Try
+            If (e.Cell.Column.Key = "Corregir Costo") Then
+                Dim valLote As Object = e.Cell.Row.Cells("idLote").Value
+                Dim valProducto As Object = e.Cell.Row.Cells("idProducto").Value
+
+                If valLote Is Nothing OrElse IsDBNull(valLote) OrElse valProducto Is Nothing OrElse IsDBNull(valProducto) Then
+                    msj_advert("La fila seleccionada no tiene lote o producto asociado.")
+                    Return
+                End If
+
+                Dim frm As New FrmCorregirCostorRacion With {
+                    .idCampaña = idCampaña,
+                    .idLote = Convert.ToInt32(valLote),
+                    .idProducto = Convert.ToInt32(valProducto)
+                }
+                frm.ShowDialog()
+
+                If frm.CostosActualizados Then
+                    Consultar()
+                End If
             End If
         Catch ex As Exception
             clsBasicas.controlException(Name, ex)

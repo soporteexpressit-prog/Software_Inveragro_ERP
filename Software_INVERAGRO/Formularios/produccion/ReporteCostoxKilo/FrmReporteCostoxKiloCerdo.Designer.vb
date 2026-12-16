@@ -210,6 +210,7 @@ Partial Class FrmReporteCostoxKiloCerdo
         Me.BackgroundWorker5 = New System.ComponentModel.BackgroundWorker()
         Me.PictureBox1 = New System.Windows.Forms.PictureBox()
         Me.BtnGenerarResumen = New System.Windows.Forms.ToolStripButton()
+        Me.BtnGuardarCostos = New System.Windows.Forms.ToolStripButton()
         Me.Ptbx_Cargando4 = New System.Windows.Forms.PictureBox()
         Me.BtnGenerar4 = New System.Windows.Forms.ToolStripButton()
         Me.BtnGuardar4 = New System.Windows.Forms.ToolStripButton()
@@ -382,7 +383,7 @@ Partial Class FrmReporteCostoxKiloCerdo
         Me.ToolStrip1.BackColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
         Me.ToolStrip1.GripStyle = System.Windows.Forms.ToolStripGripStyle.Hidden
         Me.ToolStrip1.ImageScalingSize = New System.Drawing.Size(20, 20)
-        Me.ToolStrip1.Items.AddRange(New System.Windows.Forms.ToolStripItem() {Me.BtnGenerarResumen})
+        Me.ToolStrip1.Items.AddRange(New System.Windows.Forms.ToolStripItem() {Me.BtnGenerarResumen, Me.BtnGuardarCostos})
         Me.ToolStrip1.Location = New System.Drawing.Point(3, 16)
         Me.ToolStrip1.Margin = New System.Windows.Forms.Padding(2, 1, 2, 1)
         Me.ToolStrip1.Name = "ToolStrip1"
@@ -1833,6 +1834,20 @@ Partial Class FrmReporteCostoxKiloCerdo
         Me.BtnGenerarResumen.Text = "Generar"
         Me.BtnGenerarResumen.ToolTipText = "Generar"
         '
+        'BtnGuardarCostos
+        '
+        Me.BtnGuardarCostos.Alignment = System.Windows.Forms.ToolStripItemAlignment.Right
+        Me.BtnGuardarCostos.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.BtnGuardarCostos.ForeColor = System.Drawing.Color.White
+        Me.BtnGuardarCostos.Image = Global.Formularios.My.Resources.Resources.guardar
+        Me.BtnGuardarCostos.ImageTransparentColor = System.Drawing.Color.Magenta
+        Me.BtnGuardarCostos.Margin = New System.Windows.Forms.Padding(5)
+        Me.BtnGuardarCostos.Name = "BtnGuardarCostos"
+        Me.BtnGuardarCostos.Padding = New System.Windows.Forms.Padding(2)
+        Me.BtnGuardarCostos.Size = New System.Drawing.Size(140, 28)
+        Me.BtnGuardarCostos.Text = "Guardar Costos"
+        Me.BtnGuardarCostos.ToolTipText = "Guarda (crea o actualiza) los costos de las 4 etapas de la campaña"
+        '
         'Ptbx_Cargando4
         '
         Me.Ptbx_Cargando4.Anchor = System.Windows.Forms.AnchorStyles.None
@@ -2197,6 +2212,7 @@ Partial Class FrmReporteCostoxKiloCerdo
     Friend WithEvents dtgListado5 As Infragistics.Win.UltraWinGrid.UltraGrid
     Friend WithEvents ToolStrip1 As ToolStrip
     Friend WithEvents BtnGenerarResumen As ToolStripButton
+    Friend WithEvents BtnGuardarCostos As ToolStripButton
     Friend WithEvents BackgroundWorker5 As System.ComponentModel.BackgroundWorker
     Friend WithEvents BtnTrabajadores4 As ToolStripButton
     Friend WithEvents BtnTrabajadores3 As ToolStripButton

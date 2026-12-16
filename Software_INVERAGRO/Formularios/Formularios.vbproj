@@ -2092,6 +2092,12 @@
     <Compile Include="produccion\ReporteCostoxKilo\FrmRptCostoxKiloDetalleF5.vb">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="produccion\ReporteCostoxKilo\FrmCorregirCostorRacion.Designer.vb">
+      <DependentUpon>FrmCorregirCostorRacion.vb</DependentUpon>
+    </Compile>
+    <Compile Include="produccion\ReporteCostoxKilo\FrmCorregirCostorRacion.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="produccion\ReporteCostoxKilo\FrmRptCostoxKiloDetalleF6.Designer.vb">
       <DependentUpon>FrmRptCostoxKiloDetalleF6.vb</DependentUpon>
     </Compile>
@@ -5115,6 +5121,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="produccion\ReporteCostoxKilo\FrmRptCostoxKiloDetalleF5.resx">
       <DependentUpon>FrmRptCostoxKiloDetalleF5.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="produccion\ReporteCostoxKilo\FrmCorregirCostorRacion.resx">
+      <DependentUpon>FrmCorregirCostorRacion.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="produccion\ReporteCostoxKilo\FrmRptCostoxKiloDetalleF6.resx">
       <DependentUpon>FrmRptCostoxKiloDetalleF6.vb</DependentUpon>

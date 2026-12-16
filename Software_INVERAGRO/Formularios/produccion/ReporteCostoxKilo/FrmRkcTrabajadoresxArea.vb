@@ -54,4 +54,16 @@ Public Class FrmRkcTrabajadoresxArea
             dtgListado.DataSource = CType(e.Result, DataTable)
         End If
     End Sub
+
+    Private Sub dtgListado_InitializeLayout(sender As Object, e As Infragistics.Win.UltraWinGrid.InitializeLayoutEventArgs) Handles dtgListado.InitializeLayout
+        Try
+            If (dtgListado.Rows.Count = 0) Then
+            Else
+                e.Layout.Bands(0).Summaries.Clear()
+                clsBasicas.Totales_Formato(dtgListado, e, 0)
+            End If
+        Catch ex As Exception
+            clsBasicas.controlException(Name, ex)
+        End Try
+    End Sub
 End Class

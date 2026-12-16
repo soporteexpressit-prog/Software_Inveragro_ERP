@@ -1498,7 +1498,7 @@ Public Class cdControlAnimal
 
             With cmd.Parameters
                 .Add("@idCampaña", SqlDbType.Int).Value = obj.IdCampaña
-                .Add("@listaItems", SqlDbType.VarChar).Value = obj.ListaItems 'codigo+monto,codigo1+monto1 separados por coma
+                .Add("@listaItems", SqlDbType.NVarChar, -1).Value = obj.ListaItems 'XML: <items><i etapa="" id="" concepto="" monto="" calculado=""/></items>
                 .Add("@msj", SqlDbType.VarChar, 100).Direction = 2
                 .Add("@coderror", SqlDbType.Int).Direction = 2
             End With
@@ -1669,6 +1669,46 @@ Public Class cdControlAnimal
                 .AddWithValue("@idGenetica", SqlDbType.Int).Value = obj.IdGenetica
                 .AddWithValue("@tipo", SqlDbType.VarChar).Value = obj.TipoControl
                 .AddWithValue("@idUsuario", SqlDbType.Int).Value = obj.IdUsuario
+                .Add("@msj", SqlDbType.VarChar, 100).Direction = 2
+                .Add("@coderror", SqlDbType.Int).Direction = 2
+            End With
+            cmd.ExecuteNonQuery()
+            mensaje = cmd.Parameters("@msj").Value.ToString
+            obj.Coderror = cmd.Parameters("@coderror").Value.ToString
+            con.Salir()
+            Return mensaje
+        Catch ex As Exception
+            Throw ex
+        End Try
+    End Function
+
+    Public Function Cd_ConsultarCampañaLoteDt(name As String, obj As coControlAnimal) As DataTable
+        Dim dt As New DataTable
+        Try
+            con.Abrir()
+            Dim da As New SqlDataAdapter(name, con.con)
+            da.SelectCommand.CommandType = 4
+            da.SelectCommand.Parameters.AddWithValue("@idCampaña", obj.IdCampaña)
+            da.SelectCommand.Parameters.AddWithValue("@idLote", obj.IdLote)
+            da.SelectCommand.Parameters.AddWithValue("@idProducto", obj.IdProducto)
+            da.Fill(dt)
+        Catch ex As Exception
+            Throw ex
+        End Try
+        con.Salir()
+        Return dt
+    End Function
+
+    Public Function Cd_ActualizarCostoSalida(name As String, obj As coControlAnimal) As String
+        Dim mensaje As String
+        Dim cmd As New SqlCommand(name, con.con)
+        Try
+            con.Abrir()
+            cmd.CommandType = 4
+
+            With cmd.Parameters
+                .Add("@listaItems", SqlDbType.VarChar, -1).Value = obj.ListaItems 'idSalida+costo,idSalida1+costo1 separados por coma
+                .Add("@idUsuario", SqlDbType.Int).Value = obj.IdUsuario
                 .Add("@msj", SqlDbType.VarChar, 100).Direction = 2
                 .Add("@coderror", SqlDbType.Int).Direction = 2
             End With

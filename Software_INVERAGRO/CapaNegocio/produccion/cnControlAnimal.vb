@@ -472,4 +472,12 @@ Public Class cnControlAnimal
     Public Function Cn_EnlaceGeneticaProducto(ByRef obj As coControlAnimal) As String
         Return cls_at.Cd_EnlaceGeneticaProducto("[w_pa_crear_productos_desde_genetica]", obj)
     End Function
+
+    Public Function Cn_ConsultarCostoDespachoRaciones(obj As coControlAnimal) As DataTable
+        Return cls_at.Cd_ConsultarCampañaLoteDt("[w_pa_listar_costos_salida_lote]", obj)
+    End Function
+
+    Public Function Cn_ActualizarCostoSalida(obj As coControlAnimal) As String
+        Return cls_at.Cd_ActualizarCostoSalida("[w_pa_actualizar_costos_salida]", obj)
+    End Function
 End Class
