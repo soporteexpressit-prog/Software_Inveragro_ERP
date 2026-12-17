@@ -117,7 +117,7 @@ Public Class FrmControlAlimentoCerda
             ds.DataSetName = "tmp"
             Dim relation1 As New DataRelation("tb_relacion1", ds.Tables(0).Columns(0), ds.Tables(1).Columns(0), False)
             ds.Relations.Add(relation1)
-            ds.Tables(0).Columns(0).ColumnMapping = MappingType.Hidden
+            'ds.Tables(0).Columns(0).ColumnMapping = MappingType.Hidden
             ds.Tables(0).Columns("Plantel").ColumnMapping = MappingType.Hidden
             ds.Tables(0).Columns("idUbicacion").ColumnMapping = MappingType.Hidden
             ds.Tables(1).Columns(0).ColumnMapping = MappingType.Hidden
