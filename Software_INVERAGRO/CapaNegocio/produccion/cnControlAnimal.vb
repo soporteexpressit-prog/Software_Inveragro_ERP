@@ -457,6 +457,10 @@ Public Class cnControlAnimal
         Return cls_at.Cd_ConsultarPersonaxArea("[w_pa_personal_x_ubicacion]", obj)
     End Function
 
+    Public Function Cn_MantPersonalExtraCampana(ByRef obj As coControlAnimal) As String
+        Return cls_at.Cd_MantPersonalExtraCampana("[w_pa_mant_personal_extra_campana]", obj)
+    End Function
+
     Public Function Cn_ConsultarGenetica(ByRef obj As coControlAnimal) As DataTable
         Return cls_at.Cd_ConsultarGenetica("[w_pa_cons_genetica]", obj)
     End Function

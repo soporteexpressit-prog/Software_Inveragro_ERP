@@ -1226,19 +1226,47 @@ Public Class FrmReporteCostoxKiloCerdo
         Try
             Dim frm As New FrmRkcTrabajadoresxArea With {
                 .IdCampaña = CmbCampaña.Value,
-                .IdsArea = "11,2" 'Area de Gestación y chanchilla
+                .IdsArea = "11,2", 'Area de Gestación y chanchilla
+                .Etapa = "REPRODUCCION"
             }
             frm.ShowDialog()
+            If frm.HuboCambios Then ActualizarPersonalReproduccion(frm.IdCampaña)
         Catch ex As Exception
             clsBasicas.controlException(Name, ex)
         End Try
+    End Sub
+
+    'Trae el nuevo costo de personal (RP10) después de agregar o quitar trabajadores.
+    'Solo cambia esa fila y sus totales: así no se pierde lo que el usuario escribió y aún no guarda.
+    Private Sub ActualizarPersonalReproduccion(idCampaña As Integer)
+        If dtgListado1.Rows.Count = 0 OrElse campañaCargada1 <> idCampaña Then Return
+
+        Dim costo As Object
+        Cursor = Cursors.WaitCursor
+        Try
+            Dim dsPersonal As DataSet = cn.Cn_CostoxKiloLechonRP10Detallado(New coControlAnimal With {.IdCampaña = idCampaña})
+            costo = dsPersonal.Tables(3).Rows(0)("CostoPersonal_XLechon")
+        Finally
+            Cursor = Cursors.Default
+        End Try
+
+        If IsDBNull(costo) Then
+            msj_advert("No se pudo calcular el costo de personal: la campaña no tiene lechones destetados o planillas en el rango.")
+            Return
+        End If
+
+        EscribirMonto(dtgListado1, "RP10", CDec(costo))
+        RecalcularReproduccion()
+        msj_ok("PERSONAL EN AREA ahora es S/ " & CDec(costo).ToString("N4") & "." & vbCrLf &
+               "Presione Guardar para conservar el nuevo costo.")
     End Sub
 
     Private Sub BtnTrabajadores2_Click(sender As Object, e As EventArgs) Handles BtnTrabajadores2.Click
         Try
             Dim frm As New FrmRkcTrabajadoresxArea With {
                 .IdCampaña = CmbCampaña.Value,
-                .IdsArea = "1" 'Area de Maternidad
+                .IdsArea = "1", 'Area de Maternidad
+                .Etapa = "MATERNIDAD"
             }
             frm.ShowDialog()
         Catch ex As Exception
@@ -1250,7 +1278,8 @@ Public Class FrmReporteCostoxKiloCerdo
         Try
             Dim frm As New FrmRkcTrabajadoresxArea With {
                 .IdCampaña = CmbCampaña.Value,
-                .IdsArea = "3" 'Area de Recría
+                .IdsArea = "3", 'Area de Recría
+                .Etapa = "RECRIA"
             }
             frm.ShowDialog()
         Catch ex As Exception
@@ -1262,7 +1291,8 @@ Public Class FrmReporteCostoxKiloCerdo
         Try
             Dim frm As New FrmRkcTrabajadoresxArea With {
                 .IdCampaña = CmbCampaña.Value,
-                .IdsArea = "4" 'Area de Engorde
+                .IdsArea = "4", 'Area de Engorde
+                .Etapa = "ENGORDE"
             }
             frm.ShowDialog()
         Catch ex As Exception

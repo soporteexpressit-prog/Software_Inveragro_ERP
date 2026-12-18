@@ -1594,12 +1594,39 @@ Public Class cdControlAnimal
             da.SelectCommand.CommandType = 4
             da.SelectCommand.Parameters.AddWithValue("@idCampana", obj.IdCampaña)
             da.SelectCommand.Parameters.AddWithValue("@idArea", obj.ListaItems)
+            da.SelectCommand.Parameters.AddWithValue("@etapa", If(String.IsNullOrEmpty(obj.EtapaReproductiva), CObj(DBNull.Value), obj.EtapaReproductiva))
             da.Fill(dt)
         Catch ex As Exception
             Throw ex
         End Try
         con.Salir()
         Return dt
+    End Function
+
+    'Agrega o quita trabajadores añadidos al costo de personal de una campaña y etapa
+    Public Function Cd_MantPersonalExtraCampana(name As String, obj As coControlAnimal) As String
+        Dim mensaje As String
+        Dim cmd As New SqlCommand(name, con.con)
+        Try
+            con.Abrir()
+            cmd.CommandType = CommandType.StoredProcedure
+
+            With cmd.Parameters
+                .Add("@idCampaña", SqlDbType.Int).Value = obj.IdCampaña
+                .Add("@etapa", SqlDbType.VarChar, 20).Value = obj.EtapaReproductiva
+                .Add("@idsPersona", SqlDbType.VarChar, -1).Value = obj.ListaItems 'IDs separados por coma
+                .Add("@accion", SqlDbType.VarChar, 10).Value = obj.TipoControl 'AGREGAR o QUITAR
+                .Add("@idUsuario", SqlDbType.Int).Value = obj.IdUsuario
+                .Add("@msj", SqlDbType.VarChar, 200).Direction = ParameterDirection.Output
+                .Add("@coderror", SqlDbType.Int).Direction = ParameterDirection.Output
+            End With
+            cmd.ExecuteNonQuery()
+            mensaje = cmd.Parameters("@msj").Value.ToString
+            obj.Coderror = CInt(cmd.Parameters("@coderror").Value)
+        Finally
+            con.Salir()
+        End Try
+        Return mensaje
     End Function
 
     Public Function Cd_ConsultarGenetica(name As String, obj As coControlAnimal) As DataTable

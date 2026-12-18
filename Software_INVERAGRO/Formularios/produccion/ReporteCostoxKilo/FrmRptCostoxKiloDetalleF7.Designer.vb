@@ -1,9 +1,9 @@
-﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()>
+﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()> _
 Partial Class FrmRptCostoxKiloDetalleF7
     Inherits System.Windows.Forms.Form
 
     'Form reemplaza a Dispose para limpiar la lista de componentes.
-    <System.Diagnostics.DebuggerNonUserCode()>
+    <System.Diagnostics.DebuggerNonUserCode()> _
     Protected Overrides Sub Dispose(ByVal disposing As Boolean)
         Try
             If disposing AndAlso components IsNot Nothing Then
@@ -18,380 +18,256 @@ Partial Class FrmRptCostoxKiloDetalleF7
     Private components As System.ComponentModel.IContainer
 
     'NOTA: el Diseñador de Windows Forms necesita el siguiente procedimiento
-    'Se puede modificar usando el Diseñador de Windows Forms.  
+    'Se puede modificar usando el Diseñador de Windows Forms.
     'No lo modifique con el editor de código.
-    <System.Diagnostics.DebuggerStepThrough()>
+    <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
-        Dim Appearance1 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance2 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance3 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance4 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance5 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance6 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance7 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance8 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance9 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance10 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance11 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance12 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance13 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance14 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance15 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance16 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance17 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance18 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance19 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance20 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance21 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance22 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance23 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance24 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance25 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance26 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance27 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance28 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance29 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance30 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Me.Panel2 = New System.Windows.Forms.Panel()
-        Me.LblFinDestete = New System.Windows.Forms.Label()
-        Me.LblInicioDestete = New System.Windows.Forms.Label()
-        Me.LblFinMaternidad = New System.Windows.Forms.Label()
-        Me.LblInicioMaternidad = New System.Windows.Forms.Label()
-        Me.LblFinCampana = New System.Windows.Forms.Label()
-        Me.LblInicioCampana = New System.Windows.Forms.Label()
-        Me.Label9 = New System.Windows.Forms.Label()
-        Me.Label2 = New System.Windows.Forms.Label()
-        Me.Label7 = New System.Windows.Forms.Label()
-        Me.Label8 = New System.Windows.Forms.Label()
-        Me.Label3 = New System.Windows.Forms.Label()
-        Me.Label5 = New System.Windows.Forms.Label()
-        Me.LblTotal = New System.Windows.Forms.Label()
-        Me.Label11 = New System.Windows.Forms.Label()
-        Me.LblLotesInvolucrados = New System.Windows.Forms.Label()
-        Me.Label1 = New System.Windows.Forms.Label()
-        Me.LblTotalDestetados = New System.Windows.Forms.Label()
-        Me.LblSubTotalParvo = New System.Windows.Forms.Label()
-        Me.Label10 = New System.Windows.Forms.Label()
-        Me.Label4 = New System.Windows.Forms.Label()
+        Me.components = New System.ComponentModel.Container()
+        Me.PnlCabecera = New System.Windows.Forms.Panel()
+        Me.LblSubtitulo = New System.Windows.Forms.Label()
         Me.LblTitle = New System.Windows.Forms.Label()
+        Me.FlpLineaTiempo = New System.Windows.Forms.FlowLayoutPanel()
+        Me.PnlResultado = New System.Windows.Forms.Panel()
+        Me.PnlDesglose = New System.Windows.Forms.Panel()
+        Me.LblNota = New System.Windows.Forms.Label()
+        Me.PnlCostoLechon = New System.Windows.Forms.Panel()
+        Me.LblCostoLechonNota = New System.Windows.Forms.Label()
+        Me.LblCostoLechon = New System.Windows.Forms.Label()
+        Me.LblCostoLechonTitulo = New System.Windows.Forms.Label()
+        Me.TabResultados = New System.Windows.Forms.TabControl()
+        Me.TabVacunaciones = New System.Windows.Forms.TabPage()
+        Me.dtgVacunaciones = New Infragistics.Win.UltraWinGrid.UltraGrid()
+        Me.LblAyudaVacunaciones = New System.Windows.Forms.Label()
+        Me.TabGuia = New System.Windows.Forms.TabPage()
+        Me.RtbGuia = New System.Windows.Forms.RichTextBox()
         Me.BarraOpciones = New System.Windows.Forms.ToolStrip()
         Me.BtnCerrar = New System.Windows.Forms.ToolStripButton()
+        Me.BtnExportar = New System.Windows.Forms.ToolStripButton()
+        Me.BtnComoSeCalcula = New System.Windows.Forms.ToolStripButton()
         Me.Ptbx_Cargando = New System.Windows.Forms.PictureBox()
-        Me.dtgListado1 = New Infragistics.Win.UltraWinGrid.UltraGrid()
-        Me.dtgListado2 = New Infragistics.Win.UltraWinGrid.UltraGrid()
         Me.BackgroundWorker1 = New System.ComponentModel.BackgroundWorker()
-        Me.Panel2.SuspendLayout()
+        Me.ToolTip1 = New System.Windows.Forms.ToolTip(Me.components)
+        Me.PnlCabecera.SuspendLayout()
+        Me.PnlResultado.SuspendLayout()
+        Me.PnlDesglose.SuspendLayout()
+        Me.PnlCostoLechon.SuspendLayout()
+        Me.TabResultados.SuspendLayout()
+        Me.TabVacunaciones.SuspendLayout()
+        CType(Me.dtgVacunaciones, System.ComponentModel.ISupportInitialize).BeginInit()
+        Me.TabGuia.SuspendLayout()
         Me.BarraOpciones.SuspendLayout()
         CType(Me.Ptbx_Cargando, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Me.dtgListado1, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Me.dtgListado2, System.ComponentModel.ISupportInitialize).BeginInit()
         Me.SuspendLayout()
         '
-        'Panel2
+        'PnlCabecera
         '
-        Me.Panel2.BackColor = System.Drawing.Color.FromArgb(CType(CType(242, Byte), Integer), CType(CType(242, Byte), Integer), CType(CType(233, Byte), Integer))
-        Me.Panel2.Controls.Add(Me.LblFinDestete)
-        Me.Panel2.Controls.Add(Me.LblInicioDestete)
-        Me.Panel2.Controls.Add(Me.LblFinMaternidad)
-        Me.Panel2.Controls.Add(Me.LblInicioMaternidad)
-        Me.Panel2.Controls.Add(Me.LblFinCampana)
-        Me.Panel2.Controls.Add(Me.LblInicioCampana)
-        Me.Panel2.Controls.Add(Me.Label9)
-        Me.Panel2.Controls.Add(Me.Label2)
-        Me.Panel2.Controls.Add(Me.Label7)
-        Me.Panel2.Controls.Add(Me.Label8)
-        Me.Panel2.Controls.Add(Me.Label3)
-        Me.Panel2.Controls.Add(Me.Label5)
-        Me.Panel2.Controls.Add(Me.LblTotal)
-        Me.Panel2.Controls.Add(Me.Label11)
-        Me.Panel2.Controls.Add(Me.LblLotesInvolucrados)
-        Me.Panel2.Controls.Add(Me.Label1)
-        Me.Panel2.Controls.Add(Me.LblTotalDestetados)
-        Me.Panel2.Controls.Add(Me.LblSubTotalParvo)
-        Me.Panel2.Controls.Add(Me.Label10)
-        Me.Panel2.Controls.Add(Me.Label4)
-        Me.Panel2.Controls.Add(Me.LblTitle)
-        Me.Panel2.Controls.Add(Me.BarraOpciones)
-        Me.Panel2.Dock = System.Windows.Forms.DockStyle.Top
-        Me.Panel2.Location = New System.Drawing.Point(0, 0)
-        Me.Panel2.Margin = New System.Windows.Forms.Padding(2, 1, 2, 1)
-        Me.Panel2.Name = "Panel2"
-        Me.Panel2.Size = New System.Drawing.Size(1131, 257)
-        Me.Panel2.TabIndex = 11
+        Me.PnlCabecera.BackColor = System.Drawing.Color.FromArgb(CType(CType(242, Byte), Integer), CType(CType(242, Byte), Integer), CType(CType(233, Byte), Integer))
+        Me.PnlCabecera.Controls.Add(Me.LblSubtitulo)
+        Me.PnlCabecera.Controls.Add(Me.LblTitle)
+        Me.PnlCabecera.Dock = System.Windows.Forms.DockStyle.Top
+        Me.PnlCabecera.Location = New System.Drawing.Point(0, 0)
+        Me.PnlCabecera.Name = "PnlCabecera"
+        Me.PnlCabecera.Size = New System.Drawing.Size(1200, 62)
+        Me.PnlCabecera.TabIndex = 0
         '
-        'LblFinDestete
+        'LblSubtitulo
         '
-        Me.LblFinDestete.AutoSize = True
-        Me.LblFinDestete.BackColor = System.Drawing.Color.Yellow
-        Me.LblFinDestete.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.LblFinDestete.ForeColor = System.Drawing.Color.Black
-        Me.LblFinDestete.Location = New System.Drawing.Point(914, 89)
-        Me.LblFinDestete.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
-        Me.LblFinDestete.Name = "LblFinDestete"
-        Me.LblFinDestete.Size = New System.Drawing.Size(48, 13)
-        Me.LblFinDestete.TabIndex = 226
-        Me.LblFinDestete.Text = "- / - / -"
-        '
-        'LblInicioDestete
-        '
-        Me.LblInicioDestete.AutoSize = True
-        Me.LblInicioDestete.BackColor = System.Drawing.Color.Transparent
-        Me.LblInicioDestete.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.LblInicioDestete.ForeColor = System.Drawing.Color.Black
-        Me.LblInicioDestete.Location = New System.Drawing.Point(914, 59)
-        Me.LblInicioDestete.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
-        Me.LblInicioDestete.Name = "LblInicioDestete"
-        Me.LblInicioDestete.Size = New System.Drawing.Size(48, 13)
-        Me.LblInicioDestete.TabIndex = 225
-        Me.LblInicioDestete.Text = "- / - / -"
-        '
-        'LblFinMaternidad
-        '
-        Me.LblFinMaternidad.AutoSize = True
-        Me.LblFinMaternidad.BackColor = System.Drawing.Color.Transparent
-        Me.LblFinMaternidad.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.LblFinMaternidad.ForeColor = System.Drawing.Color.Black
-        Me.LblFinMaternidad.Location = New System.Drawing.Point(567, 89)
-        Me.LblFinMaternidad.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
-        Me.LblFinMaternidad.Name = "LblFinMaternidad"
-        Me.LblFinMaternidad.Size = New System.Drawing.Size(48, 13)
-        Me.LblFinMaternidad.TabIndex = 224
-        Me.LblFinMaternidad.Text = "- / - / -"
-        '
-        'LblInicioMaternidad
-        '
-        Me.LblInicioMaternidad.AutoSize = True
-        Me.LblInicioMaternidad.BackColor = System.Drawing.Color.Yellow
-        Me.LblInicioMaternidad.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.LblInicioMaternidad.ForeColor = System.Drawing.Color.Black
-        Me.LblInicioMaternidad.Location = New System.Drawing.Point(567, 59)
-        Me.LblInicioMaternidad.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
-        Me.LblInicioMaternidad.Name = "LblInicioMaternidad"
-        Me.LblInicioMaternidad.Size = New System.Drawing.Size(48, 13)
-        Me.LblInicioMaternidad.TabIndex = 223
-        Me.LblInicioMaternidad.Text = "- / - / -"
-        '
-        'LblFinCampana
-        '
-        Me.LblFinCampana.AutoSize = True
-        Me.LblFinCampana.BackColor = System.Drawing.Color.Transparent
-        Me.LblFinCampana.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.LblFinCampana.ForeColor = System.Drawing.Color.Black
-        Me.LblFinCampana.Location = New System.Drawing.Point(212, 89)
-        Me.LblFinCampana.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
-        Me.LblFinCampana.Name = "LblFinCampana"
-        Me.LblFinCampana.Size = New System.Drawing.Size(48, 13)
-        Me.LblFinCampana.TabIndex = 222
-        Me.LblFinCampana.Text = "- / - / -"
-        '
-        'LblInicioCampana
-        '
-        Me.LblInicioCampana.AutoSize = True
-        Me.LblInicioCampana.BackColor = System.Drawing.Color.Transparent
-        Me.LblInicioCampana.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.LblInicioCampana.ForeColor = System.Drawing.Color.Black
-        Me.LblInicioCampana.Location = New System.Drawing.Point(212, 59)
-        Me.LblInicioCampana.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
-        Me.LblInicioCampana.Name = "LblInicioCampana"
-        Me.LblInicioCampana.Size = New System.Drawing.Size(48, 13)
-        Me.LblInicioCampana.TabIndex = 221
-        Me.LblInicioCampana.Text = "- / - / -"
-        '
-        'Label9
-        '
-        Me.Label9.AutoSize = True
-        Me.Label9.BackColor = System.Drawing.Color.Transparent
-        Me.Label9.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label9.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
-        Me.Label9.Location = New System.Drawing.Point(815, 88)
-        Me.Label9.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
-        Me.Label9.Name = "Label9"
-        Me.Label9.Size = New System.Drawing.Size(91, 14)
-        Me.Label9.TabIndex = 220
-        Me.Label9.Text = "Fin Destete :"
-        '
-        'Label2
-        '
-        Me.Label2.AutoSize = True
-        Me.Label2.BackColor = System.Drawing.Color.Transparent
-        Me.Label2.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label2.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
-        Me.Label2.Location = New System.Drawing.Point(798, 58)
-        Me.Label2.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
-        Me.Label2.Name = "Label2"
-        Me.Label2.Size = New System.Drawing.Size(108, 14)
-        Me.Label2.TabIndex = 219
-        Me.Label2.Text = "Inicio Destete :"
-        '
-        'Label7
-        '
-        Me.Label7.AutoSize = True
-        Me.Label7.BackColor = System.Drawing.Color.Transparent
-        Me.Label7.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label7.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
-        Me.Label7.Location = New System.Drawing.Point(445, 88)
-        Me.Label7.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
-        Me.Label7.Name = "Label7"
-        Me.Label7.Size = New System.Drawing.Size(114, 14)
-        Me.Label7.TabIndex = 218
-        Me.Label7.Text = "Fin Maternidad :"
-        '
-        'Label8
-        '
-        Me.Label8.AutoSize = True
-        Me.Label8.BackColor = System.Drawing.Color.Transparent
-        Me.Label8.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label8.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
-        Me.Label8.Location = New System.Drawing.Point(428, 58)
-        Me.Label8.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
-        Me.Label8.Name = "Label8"
-        Me.Label8.Size = New System.Drawing.Size(131, 14)
-        Me.Label8.TabIndex = 217
-        Me.Label8.Text = "Inicio Maternidad :"
-        '
-        'Label3
-        '
-        Me.Label3.AutoSize = True
-        Me.Label3.BackColor = System.Drawing.Color.Transparent
-        Me.Label3.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label3.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
-        Me.Label3.Location = New System.Drawing.Point(103, 88)
-        Me.Label3.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
-        Me.Label3.Name = "Label3"
-        Me.Label3.Size = New System.Drawing.Size(101, 14)
-        Me.Label3.TabIndex = 216
-        Me.Label3.Text = "Fin Campaña :"
-        '
-        'Label5
-        '
-        Me.Label5.AutoSize = True
-        Me.Label5.BackColor = System.Drawing.Color.Transparent
-        Me.Label5.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label5.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
-        Me.Label5.Location = New System.Drawing.Point(86, 58)
-        Me.Label5.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
-        Me.Label5.Name = "Label5"
-        Me.Label5.Size = New System.Drawing.Size(118, 14)
-        Me.Label5.TabIndex = 215
-        Me.Label5.Text = "Inicio Campaña :"
-        '
-        'LblTotal
-        '
-        Me.LblTotal.AutoSize = True
-        Me.LblTotal.BackColor = System.Drawing.Color.GreenYellow
-        Me.LblTotal.Font = New System.Drawing.Font("Verdana", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.LblTotal.ForeColor = System.Drawing.Color.Black
-        Me.LblTotal.Location = New System.Drawing.Point(933, 185)
-        Me.LblTotal.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
-        Me.LblTotal.Name = "LblTotal"
-        Me.LblTotal.Size = New System.Drawing.Size(16, 16)
-        Me.LblTotal.TabIndex = 214
-        Me.LblTotal.Text = "0"
-        '
-        'Label11
-        '
-        Me.Label11.AutoSize = True
-        Me.Label11.BackColor = System.Drawing.Color.GreenYellow
-        Me.Label11.Font = New System.Drawing.Font("Verdana", 9.75!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label11.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
-        Me.Label11.Location = New System.Drawing.Point(865, 185)
-        Me.Label11.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
-        Me.Label11.Name = "Label11"
-        Me.Label11.Size = New System.Drawing.Size(61, 16)
-        Me.Label11.TabIndex = 213
-        Me.Label11.Text = "TOTAL :"
-        '
-        'LblLotesInvolucrados
-        '
-        Me.LblLotesInvolucrados.AutoSize = True
-        Me.LblLotesInvolucrados.BackColor = System.Drawing.Color.Transparent
-        Me.LblLotesInvolucrados.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.LblLotesInvolucrados.ForeColor = System.Drawing.Color.Black
-        Me.LblLotesInvolucrados.Location = New System.Drawing.Point(212, 162)
-        Me.LblLotesInvolucrados.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
-        Me.LblLotesInvolucrados.Name = "LblLotesInvolucrados"
-        Me.LblLotesInvolucrados.Size = New System.Drawing.Size(14, 13)
-        Me.LblLotesInvolucrados.TabIndex = 210
-        Me.LblLotesInvolucrados.Text = "0"
-        '
-        'Label1
-        '
-        Me.Label1.AutoSize = True
-        Me.Label1.BackColor = System.Drawing.Color.Transparent
-        Me.Label1.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label1.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
-        Me.Label1.Location = New System.Drawing.Point(62, 161)
-        Me.Label1.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
-        Me.Label1.Name = "Label1"
-        Me.Label1.Size = New System.Drawing.Size(142, 14)
-        Me.Label1.TabIndex = 207
-        Me.Label1.Text = "Lotes Involucrados :"
-        '
-        'LblTotalDestetados
-        '
-        Me.LblTotalDestetados.AutoSize = True
-        Me.LblTotalDestetados.BackColor = System.Drawing.Color.Transparent
-        Me.LblTotalDestetados.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.LblTotalDestetados.ForeColor = System.Drawing.Color.Black
-        Me.LblTotalDestetados.Location = New System.Drawing.Point(567, 122)
-        Me.LblTotalDestetados.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
-        Me.LblTotalDestetados.Name = "LblTotalDestetados"
-        Me.LblTotalDestetados.Size = New System.Drawing.Size(14, 13)
-        Me.LblTotalDestetados.TabIndex = 205
-        Me.LblTotalDestetados.Text = "0"
-        '
-        'LblSubTotalParvo
-        '
-        Me.LblSubTotalParvo.AutoSize = True
-        Me.LblSubTotalParvo.BackColor = System.Drawing.Color.Transparent
-        Me.LblSubTotalParvo.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.LblSubTotalParvo.ForeColor = System.Drawing.Color.Black
-        Me.LblSubTotalParvo.Location = New System.Drawing.Point(212, 122)
-        Me.LblSubTotalParvo.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
-        Me.LblSubTotalParvo.Name = "LblSubTotalParvo"
-        Me.LblSubTotalParvo.RightToLeft = System.Windows.Forms.RightToLeft.No
-        Me.LblSubTotalParvo.Size = New System.Drawing.Size(12, 13)
-        Me.LblSubTotalParvo.TabIndex = 202
-        Me.LblSubTotalParvo.Text = "-"
-        '
-        'Label10
-        '
-        Me.Label10.AutoSize = True
-        Me.Label10.BackColor = System.Drawing.Color.Transparent
-        Me.Label10.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label10.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
-        Me.Label10.Location = New System.Drawing.Point(432, 121)
-        Me.Label10.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
-        Me.Label10.Name = "Label10"
-        Me.Label10.Size = New System.Drawing.Size(127, 14)
-        Me.Label10.TabIndex = 199
-        Me.Label10.Text = "Total Destetados :"
-        '
-        'Label4
-        '
-        Me.Label4.AutoSize = True
-        Me.Label4.BackColor = System.Drawing.Color.Transparent
-        Me.Label4.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label4.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
-        Me.Label4.Location = New System.Drawing.Point(83, 121)
-        Me.Label4.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
-        Me.Label4.Name = "Label4"
-        Me.Label4.Size = New System.Drawing.Size(121, 14)
-        Me.Label4.TabIndex = 196
-        Me.Label4.Text = "Sub Total Parvo :"
+        Me.LblSubtitulo.AutoSize = True
+        Me.LblSubtitulo.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.LblSubtitulo.ForeColor = System.Drawing.Color.FromArgb(CType(CType(64, Byte), Integer), CType(CType(64, Byte), Integer), CType(CType(64, Byte), Integer))
+        Me.LblSubtitulo.Location = New System.Drawing.Point(23, 38)
+        Me.LblSubtitulo.Name = "LblSubtitulo"
+        Me.LblSubtitulo.Size = New System.Drawing.Size(120, 14)
+        Me.LblSubtitulo.TabIndex = 1
+        Me.LblSubtitulo.Text = "Cargando campaña..."
         '
         'LblTitle
         '
         Me.LblTitle.AutoSize = True
-        Me.LblTitle.BackColor = System.Drawing.Color.FromArgb(CType(CType(242, Byte), Integer), CType(CType(242, Byte), Integer), CType(CType(233, Byte), Integer))
         Me.LblTitle.Font = New System.Drawing.Font("Verdana", 12.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.LblTitle.ForeColor = System.Drawing.Color.FromArgb(CType(CType(38, Byte), Integer), CType(CType(64, Byte), Integer), CType(CType(49, Byte), Integer))
-        Me.LblTitle.Location = New System.Drawing.Point(21, 20)
-        Me.LblTitle.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
+        Me.LblTitle.Location = New System.Drawing.Point(21, 12)
         Me.LblTitle.Name = "LblTitle"
-        Me.LblTitle.Size = New System.Drawing.Size(252, 18)
-        Me.LblTitle.TabIndex = 128
-        Me.LblTitle.Text = "Reporte detallado (PARVO)"
+        Me.LblTitle.Size = New System.Drawing.Size(480, 18)
+        Me.LblTitle.TabIndex = 0
+        Me.LblTitle.Text = "COSTO DE VACUNA PARVO POR LECHÓN - MATERNIDAD"
+        '
+        'FlpLineaTiempo
+        '
+        Me.FlpLineaTiempo.BackColor = System.Drawing.Color.FromArgb(CType(CType(242, Byte), Integer), CType(CType(242, Byte), Integer), CType(CType(233, Byte), Integer))
+        Me.FlpLineaTiempo.Dock = System.Windows.Forms.DockStyle.Top
+        Me.FlpLineaTiempo.Location = New System.Drawing.Point(0, 62)
+        Me.FlpLineaTiempo.Name = "FlpLineaTiempo"
+        Me.FlpLineaTiempo.Padding = New System.Windows.Forms.Padding(16, 0, 16, 4)
+        Me.FlpLineaTiempo.Size = New System.Drawing.Size(1200, 76)
+        Me.FlpLineaTiempo.TabIndex = 1
+        Me.FlpLineaTiempo.WrapContents = False
+        '
+        'PnlResultado
+        '
+        Me.PnlResultado.BackColor = System.Drawing.Color.FromArgb(CType(CType(242, Byte), Integer), CType(CType(242, Byte), Integer), CType(CType(233, Byte), Integer))
+        Me.PnlResultado.Controls.Add(Me.PnlDesglose)
+        Me.PnlResultado.Controls.Add(Me.PnlCostoLechon)
+        Me.PnlResultado.Dock = System.Windows.Forms.DockStyle.Top
+        Me.PnlResultado.Location = New System.Drawing.Point(0, 138)
+        Me.PnlResultado.Name = "PnlResultado"
+        Me.PnlResultado.Padding = New System.Windows.Forms.Padding(20, 4, 20, 8)
+        Me.PnlResultado.Size = New System.Drawing.Size(1200, 150)
+        Me.PnlResultado.TabIndex = 2
+        '
+        'PnlDesglose
+        '
+        Me.PnlDesglose.BackColor = System.Drawing.Color.White
+        Me.PnlDesglose.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.PnlDesglose.Controls.Add(Me.LblNota)
+        Me.PnlDesglose.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.PnlDesglose.Location = New System.Drawing.Point(370, 4)
+        Me.PnlDesglose.Name = "PnlDesglose"
+        Me.PnlDesglose.Padding = New System.Windows.Forms.Padding(14, 8, 14, 6)
+        Me.PnlDesglose.Size = New System.Drawing.Size(810, 138)
+        Me.PnlDesglose.TabIndex = 1
+        '
+        'LblNota
+        '
+        Me.LblNota.Dock = System.Windows.Forms.DockStyle.Bottom
+        Me.LblNota.Font = New System.Drawing.Font("Verdana", 7.5!, System.Drawing.FontStyle.Italic, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.LblNota.ForeColor = System.Drawing.Color.Gray
+        Me.LblNota.Location = New System.Drawing.Point(14, 86)
+        Me.LblNota.Name = "LblNota"
+        Me.LblNota.Size = New System.Drawing.Size(780, 44)
+        Me.LblNota.TabIndex = 0
+        Me.LblNota.Text = "-"
+        '
+        'PnlCostoLechon
+        '
+        Me.PnlCostoLechon.BackColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
+        Me.PnlCostoLechon.Controls.Add(Me.LblCostoLechonNota)
+        Me.PnlCostoLechon.Controls.Add(Me.LblCostoLechon)
+        Me.PnlCostoLechon.Controls.Add(Me.LblCostoLechonTitulo)
+        Me.PnlCostoLechon.Dock = System.Windows.Forms.DockStyle.Left
+        Me.PnlCostoLechon.Location = New System.Drawing.Point(20, 4)
+        Me.PnlCostoLechon.Name = "PnlCostoLechon"
+        Me.PnlCostoLechon.Padding = New System.Windows.Forms.Padding(12, 8, 12, 8)
+        Me.PnlCostoLechon.Size = New System.Drawing.Size(350, 138)
+        Me.PnlCostoLechon.TabIndex = 0
+        '
+        'LblCostoLechonNota
+        '
+        Me.LblCostoLechonNota.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.LblCostoLechonNota.Font = New System.Drawing.Font("Verdana", 8.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.LblCostoLechonNota.ForeColor = System.Drawing.Color.FromArgb(CType(CType(226, Byte), Integer), CType(CType(242, Byte), Integer), CType(CType(167, Byte), Integer))
+        Me.LblCostoLechonNota.Location = New System.Drawing.Point(12, 92)
+        Me.LblCostoLechonNota.Name = "LblCostoLechonNota"
+        Me.LblCostoLechonNota.Size = New System.Drawing.Size(326, 38)
+        Me.LblCostoLechonNota.TabIndex = 2
+        Me.LblCostoLechonNota.Text = "-"
+        Me.LblCostoLechonNota.TextAlign = System.Drawing.ContentAlignment.TopCenter
+        '
+        'LblCostoLechon
+        '
+        Me.LblCostoLechon.Dock = System.Windows.Forms.DockStyle.Top
+        Me.LblCostoLechon.Font = New System.Drawing.Font("Verdana", 26.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.LblCostoLechon.ForeColor = System.Drawing.Color.White
+        Me.LblCostoLechon.Location = New System.Drawing.Point(12, 32)
+        Me.LblCostoLechon.Name = "LblCostoLechon"
+        Me.LblCostoLechon.Size = New System.Drawing.Size(326, 60)
+        Me.LblCostoLechon.TabIndex = 1
+        Me.LblCostoLechon.Text = "-"
+        Me.LblCostoLechon.TextAlign = System.Drawing.ContentAlignment.MiddleCenter
+        '
+        'LblCostoLechonTitulo
+        '
+        Me.LblCostoLechonTitulo.Dock = System.Windows.Forms.DockStyle.Top
+        Me.LblCostoLechonTitulo.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.LblCostoLechonTitulo.ForeColor = System.Drawing.Color.White
+        Me.LblCostoLechonTitulo.Location = New System.Drawing.Point(12, 8)
+        Me.LblCostoLechonTitulo.Name = "LblCostoLechonTitulo"
+        Me.LblCostoLechonTitulo.Size = New System.Drawing.Size(326, 24)
+        Me.LblCostoLechonTitulo.TabIndex = 0
+        Me.LblCostoLechonTitulo.Text = "COSTO DE PARVO POR LECHÓN"
+        Me.LblCostoLechonTitulo.TextAlign = System.Drawing.ContentAlignment.MiddleCenter
+        '
+        'TabResultados
+        '
+        Me.TabResultados.Controls.Add(Me.TabVacunaciones)
+        Me.TabResultados.Controls.Add(Me.TabGuia)
+        Me.TabResultados.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.TabResultados.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.TabResultados.Location = New System.Drawing.Point(0, 288)
+        Me.TabResultados.Name = "TabResultados"
+        Me.TabResultados.Padding = New System.Drawing.Point(12, 5)
+        Me.TabResultados.SelectedIndex = 0
+        Me.TabResultados.Size = New System.Drawing.Size(1200, 394)
+        Me.TabResultados.TabIndex = 3
+        '
+        'TabVacunaciones
+        '
+        Me.TabVacunaciones.Controls.Add(Me.dtgVacunaciones)
+        Me.TabVacunaciones.Controls.Add(Me.LblAyudaVacunaciones)
+        Me.TabVacunaciones.Location = New System.Drawing.Point(4, 26)
+        Me.TabVacunaciones.Name = "TabVacunaciones"
+        Me.TabVacunaciones.Padding = New System.Windows.Forms.Padding(3)
+        Me.TabVacunaciones.Size = New System.Drawing.Size(1192, 364)
+        Me.TabVacunaciones.TabIndex = 0
+        Me.TabVacunaciones.Text = "Vacunaciones"
+        Me.TabVacunaciones.UseVisualStyleBackColor = True
+        '
+        'dtgVacunaciones
+        '
+        Me.dtgVacunaciones.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.dtgVacunaciones.Font = New System.Drawing.Font("Arial", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.dtgVacunaciones.Location = New System.Drawing.Point(3, 41)
+        Me.dtgVacunaciones.Name = "dtgVacunaciones"
+        Me.dtgVacunaciones.Size = New System.Drawing.Size(1186, 320)
+        Me.dtgVacunaciones.TabIndex = 1
+        '
+        'LblAyudaVacunaciones
+        '
+        Me.LblAyudaVacunaciones.BackColor = System.Drawing.Color.FromArgb(CType(CType(255, Byte), Integer), CType(CType(250, Byte), Integer), CType(CType(230, Byte), Integer))
+        Me.LblAyudaVacunaciones.Dock = System.Windows.Forms.DockStyle.Top
+        Me.LblAyudaVacunaciones.Font = New System.Drawing.Font("Verdana", 7.5!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.LblAyudaVacunaciones.Location = New System.Drawing.Point(3, 3)
+        Me.LblAyudaVacunaciones.Name = "LblAyudaVacunaciones"
+        Me.LblAyudaVacunaciones.Padding = New System.Windows.Forms.Padding(6, 3, 6, 3)
+        Me.LblAyudaVacunaciones.Size = New System.Drawing.Size(1186, 38)
+        Me.LblAyudaVacunaciones.TabIndex = 0
+        Me.LblAyudaVacunaciones.Text = "Cada fila es una vacunación de parvo aplicada en Maternidad a los lotes de la campaña. La columna Cálculo muestra cómo sale su costo." & Global.Microsoft.VisualBasic.ChrW(13) & Global.Microsoft.VisualBasic.ChrW(10) & "Rojo = no suma al costo.  Amarillo = suma, pero hay un dato por revisar."
+        '
+        '
+        '
+        '
+        '
+        '
+        '
+        '
+        '
+        '
+        '
+        '
+        '
+        'TabGuia
+        '
+        Me.TabGuia.Controls.Add(Me.RtbGuia)
+        Me.TabGuia.Location = New System.Drawing.Point(4, 26)
+        Me.TabGuia.Name = "TabGuia"
+        Me.TabGuia.Padding = New System.Windows.Forms.Padding(3)
+        Me.TabGuia.Size = New System.Drawing.Size(1192, 364)
+        Me.TabGuia.TabIndex = 3
+        Me.TabGuia.Text = "¿Cómo se calcula?"
+        Me.TabGuia.UseVisualStyleBackColor = True
+        '
+        'RtbGuia
+        '
+        Me.RtbGuia.BackColor = System.Drawing.Color.White
+        Me.RtbGuia.BorderStyle = System.Windows.Forms.BorderStyle.None
+        Me.RtbGuia.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.RtbGuia.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.RtbGuia.Location = New System.Drawing.Point(3, 3)
+        Me.RtbGuia.Name = "RtbGuia"
+        Me.RtbGuia.ReadOnly = True
+        Me.RtbGuia.Size = New System.Drawing.Size(1186, 358)
+        Me.RtbGuia.TabIndex = 0
+        Me.RtbGuia.Text = ""
         '
         'BarraOpciones
         '
@@ -399,13 +275,12 @@ Partial Class FrmRptCostoxKiloDetalleF7
         Me.BarraOpciones.Dock = System.Windows.Forms.DockStyle.Bottom
         Me.BarraOpciones.GripStyle = System.Windows.Forms.ToolStripGripStyle.Hidden
         Me.BarraOpciones.ImageScalingSize = New System.Drawing.Size(20, 20)
-        Me.BarraOpciones.Items.AddRange(New System.Windows.Forms.ToolStripItem() {Me.BtnCerrar})
-        Me.BarraOpciones.Location = New System.Drawing.Point(0, 219)
-        Me.BarraOpciones.Margin = New System.Windows.Forms.Padding(2, 1, 2, 1)
+        Me.BarraOpciones.Items.AddRange(New System.Windows.Forms.ToolStripItem() {Me.BtnCerrar, Me.BtnExportar, Me.BtnComoSeCalcula})
+        Me.BarraOpciones.Location = New System.Drawing.Point(0, 682)
         Me.BarraOpciones.Name = "BarraOpciones"
         Me.BarraOpciones.Padding = New System.Windows.Forms.Padding(0, 0, 2, 0)
-        Me.BarraOpciones.Size = New System.Drawing.Size(1131, 38)
-        Me.BarraOpciones.TabIndex = 52
+        Me.BarraOpciones.Size = New System.Drawing.Size(1200, 38)
+        Me.BarraOpciones.TabIndex = 4
         Me.BarraOpciones.Text = "ToolStrip1"
         '
         'BtnCerrar
@@ -420,228 +295,107 @@ Partial Class FrmRptCostoxKiloDetalleF7
         Me.BtnCerrar.Size = New System.Drawing.Size(66, 28)
         Me.BtnCerrar.Text = "Salir"
         '
+        'BtnExportar
+        '
+        Me.BtnExportar.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.BtnExportar.ForeColor = System.Drawing.Color.White
+        Me.BtnExportar.Image = Global.Formularios.My.Resources.Resources.exportar2
+        Me.BtnExportar.ImageTransparentColor = System.Drawing.Color.Magenta
+        Me.BtnExportar.Margin = New System.Windows.Forms.Padding(5)
+        Me.BtnExportar.Name = "BtnExportar"
+        Me.BtnExportar.Padding = New System.Windows.Forms.Padding(2)
+        Me.BtnExportar.Size = New System.Drawing.Size(150, 28)
+        Me.BtnExportar.Text = "Exportar pestaña"
+        Me.BtnExportar.ToolTipText = "Exporta a Excel la tabla de la pestaña que está viendo"
+        '
+        'BtnComoSeCalcula
+        '
+        Me.BtnComoSeCalcula.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.BtnComoSeCalcula.ForeColor = System.Drawing.Color.White
+        Me.BtnComoSeCalcula.Margin = New System.Windows.Forms.Padding(5)
+        Me.BtnComoSeCalcula.Name = "BtnComoSeCalcula"
+        Me.BtnComoSeCalcula.Padding = New System.Windows.Forms.Padding(2)
+        Me.BtnComoSeCalcula.Size = New System.Drawing.Size(140, 28)
+        Me.BtnComoSeCalcula.Text = "¿Cómo se calcula?"
+        Me.BtnComoSeCalcula.ToolTipText = "Explicación del cálculo y de los casos que se pueden presentar"
+        '
         'Ptbx_Cargando
         '
         Me.Ptbx_Cargando.Anchor = System.Windows.Forms.AnchorStyles.None
         Me.Ptbx_Cargando.Image = Global.Formularios.My.Resources.Resources.loader
-        Me.Ptbx_Cargando.Location = New System.Drawing.Point(569, 449)
+        Me.Ptbx_Cargando.Location = New System.Drawing.Point(578, 470)
         Me.Ptbx_Cargando.Name = "Ptbx_Cargando"
         Me.Ptbx_Cargando.Size = New System.Drawing.Size(43, 37)
         Me.Ptbx_Cargando.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage
-        Me.Ptbx_Cargando.TabIndex = 32
+        Me.Ptbx_Cargando.TabIndex = 35
         Me.Ptbx_Cargando.TabStop = False
         Me.Ptbx_Cargando.Visible = False
         '
-        'dtgListado1
-        '
-        Appearance1.BackColor = System.Drawing.Color.White
-        Appearance1.BorderColor = System.Drawing.SystemColors.InactiveCaption
-        Appearance1.FontData.Name = "Verdana"
-        Me.dtgListado1.DisplayLayout.Appearance = Appearance1
-        Me.dtgListado1.DisplayLayout.BorderStyle = Infragistics.Win.UIElementBorderStyle.Solid
-        Me.dtgListado1.DisplayLayout.CaptionVisible = Infragistics.Win.DefaultableBoolean.[False]
-        Appearance2.BackColor = System.Drawing.SystemColors.ActiveBorder
-        Appearance2.BackColor2 = System.Drawing.SystemColors.ControlDark
-        Appearance2.BackGradientStyle = Infragistics.Win.GradientStyle.Vertical
-        Appearance2.BorderColor = System.Drawing.SystemColors.Window
-        Me.dtgListado1.DisplayLayout.GroupByBox.Appearance = Appearance2
-        Appearance3.ForeColor = System.Drawing.SystemColors.GrayText
-        Me.dtgListado1.DisplayLayout.GroupByBox.BandLabelAppearance = Appearance3
-        Me.dtgListado1.DisplayLayout.GroupByBox.BorderStyle = Infragistics.Win.UIElementBorderStyle.Solid
-        Me.dtgListado1.DisplayLayout.GroupByBox.Hidden = True
-        Appearance4.BackColor = System.Drawing.SystemColors.ControlLightLight
-        Appearance4.BackColor2 = System.Drawing.SystemColors.Control
-        Appearance4.BackGradientStyle = Infragistics.Win.GradientStyle.Horizontal
-        Appearance4.ForeColor = System.Drawing.SystemColors.GrayText
-        Me.dtgListado1.DisplayLayout.GroupByBox.PromptAppearance = Appearance4
-        Me.dtgListado1.DisplayLayout.MaxColScrollRegions = 1
-        Me.dtgListado1.DisplayLayout.MaxRowScrollRegions = 1
-        Appearance5.BackColor = System.Drawing.Color.White
-        Appearance5.ForeColor = System.Drawing.SystemColors.ControlText
-        Me.dtgListado1.DisplayLayout.Override.ActiveCellAppearance = Appearance5
-        Appearance6.BackColor = System.Drawing.Color.Navy
-        Appearance6.ForeColor = System.Drawing.Color.White
-        Me.dtgListado1.DisplayLayout.Override.ActiveRowAppearance = Appearance6
-        Me.dtgListado1.DisplayLayout.Override.BorderStyleCell = Infragistics.Win.UIElementBorderStyle.Dotted
-        Me.dtgListado1.DisplayLayout.Override.BorderStyleRow = Infragistics.Win.UIElementBorderStyle.Dotted
-        Appearance7.BackColor = System.Drawing.SystemColors.Window
-        Me.dtgListado1.DisplayLayout.Override.CardAreaAppearance = Appearance7
-        Appearance8.BorderColor = System.Drawing.Color.Silver
-        Appearance8.TextTrimming = Infragistics.Win.TextTrimming.EllipsisCharacter
-        Me.dtgListado1.DisplayLayout.Override.CellAppearance = Appearance8
-        Me.dtgListado1.DisplayLayout.Override.CellClickAction = Infragistics.Win.UltraWinGrid.CellClickAction.EditAndSelectText
-        Me.dtgListado1.DisplayLayout.Override.CellPadding = 0
-        Me.dtgListado1.DisplayLayout.Override.FilterOperatorDefaultValue = Infragistics.Win.UltraWinGrid.FilterOperatorDefaultValue.Contains
-        Me.dtgListado1.DisplayLayout.Override.FilterUIType = Infragistics.Win.UltraWinGrid.FilterUIType.FilterRow
-        Appearance9.BackColor = System.Drawing.SystemColors.Control
-        Appearance9.BackColor2 = System.Drawing.SystemColors.ControlDark
-        Appearance9.BackGradientAlignment = Infragistics.Win.GradientAlignment.Element
-        Appearance9.BackGradientStyle = Infragistics.Win.GradientStyle.Horizontal
-        Appearance9.BorderColor = System.Drawing.SystemColors.Window
-        Me.dtgListado1.DisplayLayout.Override.GroupByRowAppearance = Appearance9
-        Appearance10.BackColor = System.Drawing.Color.AliceBlue
-        Appearance10.BackColor2 = System.Drawing.Color.Silver
-        Appearance10.BackGradientStyle = Infragistics.Win.GradientStyle.Vertical
-        Appearance10.ForeColor = System.Drawing.Color.Black
-        Appearance10.TextHAlignAsString = "Left"
-        Me.dtgListado1.DisplayLayout.Override.HeaderAppearance = Appearance10
-        Me.dtgListado1.DisplayLayout.Override.HeaderClickAction = Infragistics.Win.UltraWinGrid.HeaderClickAction.SortMulti
-        Me.dtgListado1.DisplayLayout.Override.HeaderStyle = Infragistics.Win.HeaderStyle.WindowsXPCommand
-        Appearance11.BackColor = System.Drawing.SystemColors.Window
-        Appearance11.BorderColor = System.Drawing.Color.Silver
-        Me.dtgListado1.DisplayLayout.Override.RowAppearance = Appearance11
-        Appearance12.BackColor = System.Drawing.Color.White
-        Me.dtgListado1.DisplayLayout.Override.RowPreviewAppearance = Appearance12
-        Appearance13.BackColor = System.Drawing.Color.White
-        Me.dtgListado1.DisplayLayout.Override.RowSelectorAppearance = Appearance13
-        Appearance14.BackColor = System.Drawing.Color.Navy
-        Me.dtgListado1.DisplayLayout.Override.RowSelectorHeaderAppearance = Appearance14
-        Me.dtgListado1.DisplayLayout.Override.RowSelectors = Infragistics.Win.DefaultableBoolean.[False]
-        Appearance15.BackColor = System.Drawing.SystemColors.ControlLight
-        Me.dtgListado1.DisplayLayout.Override.TemplateAddRowAppearance = Appearance15
-        Me.dtgListado1.DisplayLayout.ScrollBounds = Infragistics.Win.UltraWinGrid.ScrollBounds.ScrollToFill
-        Me.dtgListado1.DisplayLayout.ScrollStyle = Infragistics.Win.UltraWinGrid.ScrollStyle.Immediate
-        Me.dtgListado1.DisplayLayout.ViewStyleBand = Infragistics.Win.UltraWinGrid.ViewStyleBand.OutlookGroupBy
-        Me.dtgListado1.Dock = System.Windows.Forms.DockStyle.Fill
-        Me.dtgListado1.Font = New System.Drawing.Font("Arial", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.dtgListado1.Location = New System.Drawing.Point(0, 257)
-        Me.dtgListado1.Name = "dtgListado1"
-        Me.dtgListado1.Size = New System.Drawing.Size(801, 465)
-        Me.dtgListado1.TabIndex = 31
-        Me.dtgListado1.Text = "UltraGrid1"
-        '
-        'dtgListado2
-        '
-        Appearance16.BackColor = System.Drawing.Color.White
-        Appearance16.BorderColor = System.Drawing.SystemColors.InactiveCaption
-        Appearance16.FontData.Name = "Verdana"
-        Me.dtgListado2.DisplayLayout.Appearance = Appearance16
-        Me.dtgListado2.DisplayLayout.BorderStyle = Infragistics.Win.UIElementBorderStyle.Solid
-        Me.dtgListado2.DisplayLayout.CaptionVisible = Infragistics.Win.DefaultableBoolean.[False]
-        Appearance17.BackColor = System.Drawing.SystemColors.ActiveBorder
-        Appearance17.BackColor2 = System.Drawing.SystemColors.ControlDark
-        Appearance17.BackGradientStyle = Infragistics.Win.GradientStyle.Vertical
-        Appearance17.BorderColor = System.Drawing.SystemColors.Window
-        Me.dtgListado2.DisplayLayout.GroupByBox.Appearance = Appearance17
-        Appearance18.ForeColor = System.Drawing.SystemColors.GrayText
-        Me.dtgListado2.DisplayLayout.GroupByBox.BandLabelAppearance = Appearance18
-        Me.dtgListado2.DisplayLayout.GroupByBox.BorderStyle = Infragistics.Win.UIElementBorderStyle.Solid
-        Me.dtgListado2.DisplayLayout.GroupByBox.Hidden = True
-        Appearance19.BackColor = System.Drawing.SystemColors.ControlLightLight
-        Appearance19.BackColor2 = System.Drawing.SystemColors.Control
-        Appearance19.BackGradientStyle = Infragistics.Win.GradientStyle.Horizontal
-        Appearance19.ForeColor = System.Drawing.SystemColors.GrayText
-        Me.dtgListado2.DisplayLayout.GroupByBox.PromptAppearance = Appearance19
-        Me.dtgListado2.DisplayLayout.MaxColScrollRegions = 1
-        Me.dtgListado2.DisplayLayout.MaxRowScrollRegions = 1
-        Appearance20.BackColor = System.Drawing.Color.White
-        Appearance20.ForeColor = System.Drawing.SystemColors.ControlText
-        Me.dtgListado2.DisplayLayout.Override.ActiveCellAppearance = Appearance20
-        Appearance21.BackColor = System.Drawing.Color.Navy
-        Appearance21.ForeColor = System.Drawing.Color.White
-        Me.dtgListado2.DisplayLayout.Override.ActiveRowAppearance = Appearance21
-        Me.dtgListado2.DisplayLayout.Override.BorderStyleCell = Infragistics.Win.UIElementBorderStyle.Dotted
-        Me.dtgListado2.DisplayLayout.Override.BorderStyleRow = Infragistics.Win.UIElementBorderStyle.Dotted
-        Appearance22.BackColor = System.Drawing.SystemColors.Window
-        Me.dtgListado2.DisplayLayout.Override.CardAreaAppearance = Appearance22
-        Appearance23.BorderColor = System.Drawing.Color.Silver
-        Appearance23.TextTrimming = Infragistics.Win.TextTrimming.EllipsisCharacter
-        Me.dtgListado2.DisplayLayout.Override.CellAppearance = Appearance23
-        Me.dtgListado2.DisplayLayout.Override.CellClickAction = Infragistics.Win.UltraWinGrid.CellClickAction.EditAndSelectText
-        Me.dtgListado2.DisplayLayout.Override.CellPadding = 0
-        Me.dtgListado2.DisplayLayout.Override.FilterOperatorDefaultValue = Infragistics.Win.UltraWinGrid.FilterOperatorDefaultValue.Contains
-        Me.dtgListado2.DisplayLayout.Override.FilterUIType = Infragistics.Win.UltraWinGrid.FilterUIType.FilterRow
-        Appearance24.BackColor = System.Drawing.SystemColors.Control
-        Appearance24.BackColor2 = System.Drawing.SystemColors.ControlDark
-        Appearance24.BackGradientAlignment = Infragistics.Win.GradientAlignment.Element
-        Appearance24.BackGradientStyle = Infragistics.Win.GradientStyle.Horizontal
-        Appearance24.BorderColor = System.Drawing.SystemColors.Window
-        Me.dtgListado2.DisplayLayout.Override.GroupByRowAppearance = Appearance24
-        Appearance25.BackColor = System.Drawing.Color.AliceBlue
-        Appearance25.BackColor2 = System.Drawing.Color.Silver
-        Appearance25.BackGradientStyle = Infragistics.Win.GradientStyle.Vertical
-        Appearance25.ForeColor = System.Drawing.Color.Black
-        Appearance25.TextHAlignAsString = "Left"
-        Me.dtgListado2.DisplayLayout.Override.HeaderAppearance = Appearance25
-        Me.dtgListado2.DisplayLayout.Override.HeaderClickAction = Infragistics.Win.UltraWinGrid.HeaderClickAction.SortMulti
-        Me.dtgListado2.DisplayLayout.Override.HeaderStyle = Infragistics.Win.HeaderStyle.WindowsXPCommand
-        Appearance26.BackColor = System.Drawing.SystemColors.Window
-        Appearance26.BorderColor = System.Drawing.Color.Silver
-        Me.dtgListado2.DisplayLayout.Override.RowAppearance = Appearance26
-        Appearance27.BackColor = System.Drawing.Color.White
-        Me.dtgListado2.DisplayLayout.Override.RowPreviewAppearance = Appearance27
-        Appearance28.BackColor = System.Drawing.Color.White
-        Me.dtgListado2.DisplayLayout.Override.RowSelectorAppearance = Appearance28
-        Appearance29.BackColor = System.Drawing.Color.Navy
-        Me.dtgListado2.DisplayLayout.Override.RowSelectorHeaderAppearance = Appearance29
-        Me.dtgListado2.DisplayLayout.Override.RowSelectors = Infragistics.Win.DefaultableBoolean.[False]
-        Appearance30.BackColor = System.Drawing.SystemColors.ControlLight
-        Me.dtgListado2.DisplayLayout.Override.TemplateAddRowAppearance = Appearance30
-        Me.dtgListado2.DisplayLayout.ScrollBounds = Infragistics.Win.UltraWinGrid.ScrollBounds.ScrollToFill
-        Me.dtgListado2.DisplayLayout.ScrollStyle = Infragistics.Win.UltraWinGrid.ScrollStyle.Immediate
-        Me.dtgListado2.DisplayLayout.ViewStyleBand = Infragistics.Win.UltraWinGrid.ViewStyleBand.OutlookGroupBy
-        Me.dtgListado2.Dock = System.Windows.Forms.DockStyle.Right
-        Me.dtgListado2.Font = New System.Drawing.Font("Arial", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.dtgListado2.Location = New System.Drawing.Point(801, 257)
-        Me.dtgListado2.Name = "dtgListado2"
-        Me.dtgListado2.Size = New System.Drawing.Size(330, 465)
-        Me.dtgListado2.TabIndex = 33
-        Me.dtgListado2.Text = "UltraGrid1"
-        '
         'BackgroundWorker1
         '
+        '
+        'ToolTip1
+        '
+        Me.ToolTip1.AutoPopDelay = 15000
+        Me.ToolTip1.InitialDelay = 300
+        Me.ToolTip1.ReshowDelay = 100
         '
         'FrmRptCostoxKiloDetalleF7
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.ClientSize = New System.Drawing.Size(1131, 722)
+        Me.ClientSize = New System.Drawing.Size(1200, 720)
         Me.Controls.Add(Me.Ptbx_Cargando)
-        Me.Controls.Add(Me.dtgListado1)
-        Me.Controls.Add(Me.dtgListado2)
-        Me.Controls.Add(Me.Panel2)
-        Me.MaximizeBox = False
+        Me.Controls.Add(Me.TabResultados)
+        Me.Controls.Add(Me.PnlResultado)
+        Me.Controls.Add(Me.FlpLineaTiempo)
+        Me.Controls.Add(Me.PnlCabecera)
+        Me.Controls.Add(Me.BarraOpciones)
+        Me.MaximizeBox = True
         Me.MinimizeBox = False
+        Me.MinimumSize = New System.Drawing.Size(1000, 680)
         Me.Name = "FrmRptCostoxKiloDetalleF7"
         Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen
-        Me.Text = "REPORTE DETALLADO"
-        Me.Panel2.ResumeLayout(False)
-        Me.Panel2.PerformLayout()
+        Me.Text = "REPORTE DETALLADO - VACUNA PARVO (MATERNIDAD)"
+        Me.PnlCabecera.ResumeLayout(False)
+        Me.PnlCabecera.PerformLayout()
+        Me.PnlResultado.ResumeLayout(False)
+        Me.PnlDesglose.ResumeLayout(False)
+        Me.PnlCostoLechon.ResumeLayout(False)
+        Me.TabResultados.ResumeLayout(False)
+        Me.TabVacunaciones.ResumeLayout(False)
+        CType(Me.dtgVacunaciones, System.ComponentModel.ISupportInitialize).EndInit()
+        Me.TabGuia.ResumeLayout(False)
         Me.BarraOpciones.ResumeLayout(False)
         Me.BarraOpciones.PerformLayout()
         CType(Me.Ptbx_Cargando, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Me.dtgListado1, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Me.dtgListado2, System.ComponentModel.ISupportInitialize).EndInit()
         Me.ResumeLayout(False)
+        Me.PerformLayout()
 
     End Sub
 
-    Friend WithEvents Panel2 As Panel
-    Friend WithEvents LblTotal As Label
-    Friend WithEvents Label11 As Label
-    Friend WithEvents LblLotesInvolucrados As Label
-    Friend WithEvents Label1 As Label
-    Friend WithEvents LblTotalDestetados As Label
-    Friend WithEvents LblSubTotalParvo As Label
-    Friend WithEvents Label10 As Label
-    Friend WithEvents Label4 As Label
+    Friend WithEvents PnlCabecera As Panel
     Friend WithEvents LblTitle As Label
+    Friend WithEvents LblSubtitulo As Label
+    Friend WithEvents FlpLineaTiempo As FlowLayoutPanel
+    Friend WithEvents PnlResultado As Panel
+    Friend WithEvents PnlCostoLechon As Panel
+    Friend WithEvents LblCostoLechonTitulo As Label
+    Friend WithEvents LblCostoLechon As Label
+    Friend WithEvents LblCostoLechonNota As Label
+    Friend WithEvents PnlDesglose As Panel
+    Friend WithEvents LblNota As Label
+    Friend WithEvents TabResultados As TabControl
+    Friend WithEvents TabVacunaciones As TabPage
+    Friend WithEvents dtgVacunaciones As Infragistics.Win.UltraWinGrid.UltraGrid
+    Friend WithEvents LblAyudaVacunaciones As Label
+    Friend WithEvents TabGuia As TabPage
+    Friend WithEvents RtbGuia As RichTextBox
     Friend WithEvents BarraOpciones As ToolStrip
     Friend WithEvents BtnCerrar As ToolStripButton
+    Friend WithEvents BtnExportar As ToolStripButton
+    Friend WithEvents BtnComoSeCalcula As ToolStripButton
     Friend WithEvents Ptbx_Cargando As PictureBox
-    Friend WithEvents dtgListado1 As Infragistics.Win.UltraWinGrid.UltraGrid
-    Friend WithEvents dtgListado2 As Infragistics.Win.UltraWinGrid.UltraGrid
     Friend WithEvents BackgroundWorker1 As System.ComponentModel.BackgroundWorker
-    Friend WithEvents LblFinDestete As Label
-    Friend WithEvents LblInicioDestete As Label
-    Friend WithEvents LblFinMaternidad As Label
-    Friend WithEvents LblInicioMaternidad As Label
-    Friend WithEvents LblFinCampana As Label
-    Friend WithEvents LblInicioCampana As Label
-    Friend WithEvents Label9 As Label
-    Friend WithEvents Label2 As Label
-    Friend WithEvents Label7 As Label
-    Friend WithEvents Label8 As Label
-    Friend WithEvents Label3 As Label
-    Friend WithEvents Label5 As Label
+    Friend WithEvents ToolTip1 As ToolTip
 End Class

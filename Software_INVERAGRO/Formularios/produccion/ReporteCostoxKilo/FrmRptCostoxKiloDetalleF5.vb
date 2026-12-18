@@ -14,8 +14,8 @@ Imports Infragistics.Win.UltraWinGrid
 '''   1 RS2 Personal considerado (una persona puede salir en varias filas)
 '''   2 RS3 Detalle por planilla
 '''   3 RS4 Totales (1 fila)
-'''   4 RS5 Resumen por persona agregada   (solo si se enviaron extras)
-'''   5 RS6 Detalle/avisos por agregado    (solo si se enviaron extras)
+'''   4 RS5 Resumen por persona agregada   (solo si la campaña tiene añadidos)
+'''   5 RS6 Detalle/avisos por agregado    (solo si la campaña tiene añadidos)
 ''' </summary>
 Public Class FrmRptCostoxKiloDetalleF5
     Dim cn As New cnControlAnimal
@@ -140,7 +140,7 @@ Public Class FrmRptCostoxKiloDetalleF5
             MostrarPersonal(ds.Tables(1))
             MostrarPlanillas(ds.Tables(2))
 
-            ' RS5 y RS6 solo existen cuando se enviaron trabajadores extra
+            ' RS5 y RS6 solo existen cuando la campaña tiene trabajadores añadidos
             If ds.Tables.Count >= 6 Then
                 MostrarAgregados(ds.Tables(4), ds.Tables(5))
             End If
@@ -627,6 +627,7 @@ Public Class FrmRptCostoxKiloDetalleF5
         GuiaTexto("Importante: las planillas son por UBICACIÓN (Plantel 01, Plantel 02, Oficina...), no por área. El área de cada persona se toma de su asignación.")
 
         GuiaTitulo("3. TRABAJADORES AGREGADOS (solo si se agregan)")
+        GuiaTexto("Se agregan o quitan con el botón de trabajadores de la etapa Reproducción, en el reporte principal. Quedan guardados solo para esa campaña.")
         GuiaItem("Agregado de planilla: se abre la planilla donde cobra (puede ser Oficina, Molino, etc.) y se suma SU parte proporcional con la misma fórmula. " &
                  "No es su sueldo individual, y los demás de esa planilla no entran.")
         GuiaItem("Agregado eventual: Monto de la planilla eventual x días pagados a la persona dentro del rango / días pagados en la planilla. " &
