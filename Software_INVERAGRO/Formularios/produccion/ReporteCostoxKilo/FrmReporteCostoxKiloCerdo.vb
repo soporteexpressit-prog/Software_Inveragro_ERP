@@ -1269,9 +1269,46 @@ Public Class FrmReporteCostoxKiloCerdo
                 .Etapa = "MATERNIDAD"
             }
             frm.ShowDialog()
+            If frm.HuboCambios Then ActualizarPersonalMaternidad(frm.IdCampaña)
         Catch ex As Exception
             clsBasicas.controlException(Name, ex)
         End Try
+    End Sub
+
+    'Trae el nuevo costo de personal (RP16) después de agregar o quitar trabajadores.
+    'Solo cambia esa fila y el total: así no se pierde lo que el usuario escribió y aún no guarda.
+    Private Sub ActualizarPersonalMaternidad(idCampaña As Integer)
+        If dtgListado2.Rows.Count = 0 OrElse campañaCargada2 <> idCampaña Then Return
+
+        Dim costo As Object
+        Cursor = Cursors.WaitCursor
+        Try
+            Dim dsPersonal As DataSet = cn.Cn_CostoxKiloLechonRP16Detallado(New coControlAnimal With {.IdCampaña = idCampaña})
+            costo = dsPersonal.Tables(3).Rows(0)("CostoPersonal_XLechon")
+        Finally
+            Cursor = Cursors.Default
+        End Try
+
+        If IsDBNull(costo) Then
+            msj_advert("No se pudo calcular el costo de personal: la campaña no tiene lechones destetados o planillas en el rango.")
+            Return
+        End If
+
+        EscribirMonto(dtgListado2, "RP16", CDec(costo))
+        RecalcularMaternidad()
+        msj_ok("PERSONAL EN AREA ahora es S/ " & CDec(costo).ToString("N4") & "." & vbCrLf &
+               "Presione Guardar para conservar el nuevo costo.")
+    End Sub
+
+    'RP17 (costo del lechón destetado) = suma de los demás conceptos, igual que al cargar la etapa
+    Private Sub RecalcularMaternidad()
+        Dim suma As Decimal = 0D
+        For Each fila As UltraGridRow In dtgListado2.Rows
+            If fila.Cells("Id").Value.ToString() <> "RP17" Then suma += ObtenerMonto(dtgListado2, fila.Cells("Id").Value.ToString())
+        Next
+        EscribirMonto(dtgListado2, "RP17", suma)
+        acumMaternidad = acumReproduccion + suma
+        LblAcumuladoMaternidad.Text = acumMaternidad.ToString("F2")
     End Sub
 
     Private Sub BtnTrabajadores3_Click(sender As Object, e As EventArgs) Handles BtnTrabajadores3.Click
@@ -1282,9 +1319,46 @@ Public Class FrmReporteCostoxKiloCerdo
                 .Etapa = "RECRIA"
             }
             frm.ShowDialog()
+            If frm.HuboCambios Then ActualizarPersonalRecria(frm.IdCampaña)
         Catch ex As Exception
             clsBasicas.controlException(Name, ex)
         End Try
+    End Sub
+
+    'Trae el nuevo costo de personal (RP20) después de agregar o quitar trabajadores.
+    'Solo cambia esa fila y el total: así no se pierde lo que el usuario escribió y aún no guarda.
+    Private Sub ActualizarPersonalRecria(idCampaña As Integer)
+        If dtgListado3.Rows.Count = 0 OrElse campañaCargada3 <> idCampaña Then Return
+
+        Dim costo As Object
+        Cursor = Cursors.WaitCursor
+        Try
+            Dim dsPersonal As DataSet = cn.Cn_CostoxKiloLechonRP19Detallado(New coControlAnimal With {.IdCampaña = idCampaña})
+            costo = dsPersonal.Tables(3).Rows(0)("CostoPersonal_XVendido_ConPlantel")
+        Finally
+            Cursor = Cursors.Default
+        End Try
+
+        If IsDBNull(costo) Then
+            msj_advert("No se pudo calcular el costo de personal: la campaña no tiene cerdos vendidos en su plantel o planillas en el rango.")
+            Return
+        End If
+
+        EscribirMonto(dtgListado3, "RP20", CDec(costo))
+        RecalcularRecria()
+        msj_ok("PERSONAL EN AREA ahora es S/ " & CDec(costo).ToString("N4") & "." & vbCrLf &
+               "Presione Guardar para conservar el nuevo costo.")
+    End Sub
+
+    'RP21 = suma de los demás conceptos, igual que al cargar la etapa
+    Private Sub RecalcularRecria()
+        Dim suma As Decimal = 0D
+        For Each fila As UltraGridRow In dtgListado3.Rows
+            If fila.Cells("Id").Value.ToString() <> "RP21" Then suma += ObtenerMonto(dtgListado3, fila.Cells("Id").Value.ToString())
+        Next
+        EscribirMonto(dtgListado3, "RP21", suma)
+        acumRecria = acumMaternidad + suma
+        LblAcumuladoRecria.Text = acumRecria.ToString("F2")
     End Sub
 
     Private Sub BtnTrabajadores4_Click(sender As Object, e As EventArgs) Handles BtnTrabajadores4.Click
@@ -1295,8 +1369,45 @@ Public Class FrmReporteCostoxKiloCerdo
                 .Etapa = "ENGORDE"
             }
             frm.ShowDialog()
+            If frm.HuboCambios Then ActualizarPersonalEngorde(frm.IdCampaña)
         Catch ex As Exception
             clsBasicas.controlException(Name, ex)
         End Try
+    End Sub
+
+    'Trae el nuevo costo de personal (RP30) después de agregar o quitar trabajadores.
+    'Solo cambia esa fila y el total: así no se pierde lo que el usuario escribió y aún no guarda.
+    Private Sub ActualizarPersonalEngorde(idCampaña As Integer)
+        If dtgListado4.Rows.Count = 0 OrElse campañaCargada4 <> idCampaña Then Return
+
+        Dim costo As Object
+        Cursor = Cursors.WaitCursor
+        Try
+            Dim dsPersonal As DataSet = cn.Cn_CostoxKiloLechonRP22Detallado(New coControlAnimal With {.IdCampaña = idCampaña})
+            costo = dsPersonal.Tables(3).Rows(0)("CostoPersonal_XVendido_Reporte")
+        Finally
+            Cursor = Cursors.Default
+        End Try
+
+        If IsDBNull(costo) Then
+            msj_advert("No se pudo calcular el costo de personal: la campaña no tiene animales vendidos en su plantel o planillas en el rango.")
+            Return
+        End If
+
+        EscribirMonto(dtgListado4, "RP30", CDec(costo))
+        RecalcularEngorde()
+        msj_ok("PERSONAL EN AREA ahora es S/ " & CDec(costo).ToString("N4") & "." & vbCrLf &
+               "Presione Guardar para conservar el nuevo costo.")
+    End Sub
+
+    'RP31 = suma de los demás conceptos, igual que al cargar la etapa
+    Private Sub RecalcularEngorde()
+        Dim suma As Decimal = 0D
+        For Each fila As UltraGridRow In dtgListado4.Rows
+            If fila.Cells("Id").Value.ToString() <> "RP31" Then suma += ObtenerMonto(dtgListado4, fila.Cells("Id").Value.ToString())
+        Next
+        EscribirMonto(dtgListado4, "RP31", suma)
+        acumEngorde = acumRecria + suma
+        LblAcumuladoEngorde.Text = acumEngorde.ToString("F2")
     End Sub
 End Class

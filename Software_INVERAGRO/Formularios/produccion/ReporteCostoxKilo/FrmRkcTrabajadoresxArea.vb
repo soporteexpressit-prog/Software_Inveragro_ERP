@@ -21,7 +21,7 @@ Public Class FrmRkcTrabajadoresxArea
 
     'Etapas cuyo PA de costo ya toma los añadidos de la tabla.
     'Al adaptar el PA de otra etapa, basta con agregarla aquí.
-    Private Shared ReadOnly EtapasConAñadidos As String() = {"REPRODUCCION"}
+    Private Shared ReadOnly EtapasConAñadidos As String() = {"REPRODUCCION", "MATERNIDAD", "RECRIA", "ENGORDE"}
 
     Private Sub FrmRkcTrabajadoresxArea_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         Try
