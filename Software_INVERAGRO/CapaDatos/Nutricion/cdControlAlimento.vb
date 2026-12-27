@@ -751,6 +751,23 @@ Public Class cdControlAlimento
         Return dt
     End Function
 
+    'Igual que Cd_ConsultarCampañaGalpon, pero devuelve todas las tablas del procedimiento
+    Public Function Cd_ConsultarCampañaGalponTablas(name As String, obj As coControlAlimento) As DataSet
+        Dim ds As New DataSet
+        Try
+            con.Abrir()
+            Dim da As New SqlDataAdapter(name, con.con)
+            da.SelectCommand.CommandType = 4
+            da.SelectCommand.Parameters.AddWithValue("@idCampaña", obj.IdCampana)
+            da.SelectCommand.Parameters.AddWithValue("@idGalpon", obj.IdGalpon)
+            da.Fill(ds)
+        Catch ex As Exception
+            Throw ex
+        End Try
+        con.Salir()
+        Return ds
+    End Function
+
     Public Function Cd_ConsultarAlimentoAnual(name As String, obj As coControlAlimento) As DataTable
         Dim dt As New DataTable
         Try

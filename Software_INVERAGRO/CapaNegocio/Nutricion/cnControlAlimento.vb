@@ -174,8 +174,8 @@ Public Class cnControlAlimento
         Return cls_at.Cd_ConsultarCampañaGalpon("[w_pa_reporte_consumo_alimento_diario]", obj)
     End Function
 
-    Public Function Cn_ConsultarConsumoDiarioAlimento(ByRef obj As coControlAlimento) As DataTable
-        Return cls_at.Cd_ConsultarCampañaGalpon("[w_pa_plantel_engorde_consumo]", obj)
+    Public Function Cn_ConsultarConsumoDiarioAlimento(ByRef obj As coControlAlimento) As DataSet
+        Return cls_at.Cd_ConsultarCampañaGalponTablas("[w_pa_plantel_engorde_consumo]", obj)
     End Function
 
     Public Function Cn_ConsultarAlimentoAnual(ByRef obj As coControlAlimento) As DataTable

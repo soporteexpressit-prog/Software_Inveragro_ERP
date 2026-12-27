@@ -118,7 +118,7 @@ Public Class FrmRptCostoxKiloDetalleF14
         Dim dtProductos As DataTable = datos.Tables(1)
         PrepararProductos(dtProductos)
 
-        Dim racion As String = If(dtProductos.Rows.Count > 0, TextoValor(Valor(dtProductos.Rows(0), COL_PRODUCTO)).Trim(), "Sin despachos")
+        Dim racion As String = If(dtProductos.Rows.Count > 0, TextoValor(Valor(dtProductos.Rows(0), COL_PRODUCTO)).Trim(), "Sin alimento en el costo")
         lblTarjetaRacion.Text = racion
         If Convert.ToString(Valor(rs0, "EsRacion")) = "1" Then
             lblTarjetaPrecio.Text = "Promedio de sus salidas"
@@ -259,6 +259,9 @@ Public Class FrmRptCostoxKiloDetalleF14
             Dim precio As Decimal? = Dec(dtProductos.Rows(0), COL_PRECIO)
             lblDesglosePrecio.Text = If(precio.HasValue AndAlso precio.Value > 0, TextoPrecio(precio.Value), "Sin precio")
             lblConceptoPrecio.Text = "Precio por kilo"
+        ElseIf dtProductos.Rows.Count = 0 Then
+            lblDesglosePrecio.Text = "-"
+            lblConceptoPrecio.Text = "Precio por kilo"
         Else
             lblDesglosePrecio.Text = If(consumo > 0, TextoPrecio(costoCerdo / consumo), "-")
             lblConceptoPrecio.Text = "Precio por kilo  (promedio de los " & dtProductos.Rows.Count & " productos, ver tabla)"
@@ -268,13 +271,17 @@ Public Class FrmRptCostoxKiloDetalleF14
             lblDesgloseCerdo.Text = TextoPrecio(costoCerdo)
             LblCostoLechon.Text = TextoPrecio(costoCerdo)
             LblCostoLechonNota.Text = consumo.ToString("#,##0.0000") & " kg por cerdo  ×  " & lblDesglosePrecio.Text & " por kilo"
+        ElseIf dtProductos.Rows.Count = 0 Then
+            ' Sin plan de alimentación activo o sin entregas: el reporte también muestra 0
+            lblDesgloseCerdo.Text = TextoPrecio(0D)
+            LblCostoLechon.Text = TextoPrecio(0D)
+            LblCostoLechonNota.Text = "Sin plan de alimentación activo o sin entregas de esta ración."
         Else
             PnlCostoLechon.BackColor = Color.FromArgb(150, 90, 30)
             lblDesgloseCerdo.Text = "No se puede calcular"
             LblCostoLechon.Text = "Sin dato"
-            LblCostoLechonNota.Text = If(dtProductos.Rows.Count = 0, "No hay salidas de esta ración en la campaña.",
-                                         If(vendidos <= 0, "No hay cerdos vendidos desde el plantel de la campaña.",
-                                                           "La ración no tiene precio por kilo."))
+            LblCostoLechonNota.Text = If(vendidos <= 0, "No hay cerdos vendidos desde el plantel de la campaña.",
+                                                          "La ración no tiene precio por kilo.")
         End If
 
         Dim avisos As New List(Of String)
@@ -285,6 +292,9 @@ Public Class FrmRptCostoxKiloDetalleF14
         If avisos.Count > 0 Then
             LblNota.ForeColor = colorTextoAlerta
             LblNota.Text = "ATENCIÓN, faltan datos en: " & String.Join(", ", avisos) & ". El resultado puede no ser correcto."
+        ElseIf dtProductos.Rows.Count = 0 Then
+            LblNota.ForeColor = Color.Gray
+            LblNota.Text = "El costo solo cuenta raciones que estén en el plan de alimentación activo de la campaña y que se hayan entregado."
         Else
             LblNota.ForeColor = Color.Gray
             LblNota.Text = If(dtProductos.Rows.Count > 1,
@@ -349,6 +359,7 @@ Public Class FrmRptCostoxKiloDetalleF14
         GuiaTitulo("1. QUÉ ALIMENTO ENTRA")
         GuiaItem("Salidas ACTIVAS de alimento registradas a la campaña, sin importar la fecha.")
         GuiaItem("La ración de la fila del reporte y sus productos relacionados (agrupamiento ración - producto). Si no tiene relacionados, solo ella.")
+        GuiaItem("Solo cuenta si la ración está en el plan de alimentación ACTIVO de la campaña. Sin plan activo, el costo es 0, igual que en el reporte.")
         GuiaItem("Los productos en toneladas se pasan a kilos (× 1000).")
 
         GuiaTitulo("2. PRECIO POR KILO (cada producto el suyo)")
@@ -365,7 +376,7 @@ Public Class FrmRptCostoxKiloDetalleF14
         GuiaItem("Producto sin precio (rojo): su costo sale 0 y el resultado queda menor al real.")
         GuiaItem("Cerdos vendidos desde otro plantel: no se cuentan, y el costo por cerdo sale mayor.")
         GuiaItem("Como se divide entre los VENDIDOS, el alimento de los cerdos que murieron queda cargado a los vendidos.")
-        GuiaItem("Si la ración no tiene salidas en la campaña, el costo es 0.")
+        GuiaItem("Si la ración no tiene salidas en la campaña o no está en el plan activo, el costo es 0.")
         RtbGuia.SelectionStart = RtbGuia.TextLength
         RtbGuia.SelectionBullet = False ' evita una viñeta vacía al final
         RtbGuia.SelectionStart = 0

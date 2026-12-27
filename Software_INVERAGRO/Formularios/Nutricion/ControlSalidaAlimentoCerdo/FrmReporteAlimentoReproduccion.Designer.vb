@@ -18,404 +18,104 @@ Partial Class FrmReporteAlimentoReproduccion
     Private components As System.ComponentModel.IContainer
 
     'NOTA: el Diseñador de Windows Forms necesita el siguiente procedimiento
-    'Se puede modificar usando el Diseñador de Windows Forms.  
+    'Se puede modificar usando el Diseñador de Windows Forms.
     'No lo modifique con el editor de código.
     <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
-        Dim Appearance1 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance2 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance3 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance4 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance5 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance6 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance7 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance8 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance9 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance10 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance11 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance12 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance13 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance14 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance15 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance16 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance17 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance18 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance19 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance20 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance21 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance22 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance23 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance24 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance25 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance26 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance27 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance28 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance29 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance30 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(FrmReporteAlimentoReproduccion))
-        Dim Appearance31 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance32 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance33 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance34 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance35 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance36 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance37 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance38 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance39 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance40 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance41 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Dim Appearance42 As Infragistics.Win.Appearance = New Infragistics.Win.Appearance()
-        Me.Panel1 = New System.Windows.Forms.Panel()
-        Me.GroupBox2 = New System.Windows.Forms.GroupBox()
-        Me.Ptbx_Cargando = New System.Windows.Forms.PictureBox()
-        Me.DtgListado = New Infragistics.Win.UltraWinGrid.UltraGrid()
-        Me.GroupBox3 = New System.Windows.Forms.GroupBox()
-        Me.DtgListadoConsumoALimento = New Infragistics.Win.UltraWinGrid.UltraGrid()
-        Me.GroupBox1 = New System.Windows.Forms.GroupBox()
-        Me.CmbModalidad = New System.Windows.Forms.ComboBox()
-        Me.Label1 = New System.Windows.Forms.Label()
-        Me.DtpFechaDesde = New System.Windows.Forms.DateTimePicker()
-        Me.Label7 = New System.Windows.Forms.Label()
-        Me.Label9 = New System.Windows.Forms.Label()
-        Me.DtpFechaHasta = New System.Windows.Forms.DateTimePicker()
-        Me.btnBuscar = New System.Windows.Forms.Button()
-        Me.ToolStrip1 = New System.Windows.Forms.ToolStrip()
+        Me.components = New System.ComponentModel.Container()
+        Me.BtnExportarRaciones = New System.Windows.Forms.ToolStripButton()
         Me.BtnExportar = New System.Windows.Forms.ToolStripButton()
         Me.btncerrar = New System.Windows.Forms.ToolStripButton()
-        Me.BackgroundWorker1 = New System.ComponentModel.BackgroundWorker()
-        Me.cmbArea = New Infragistics.Win.UltraWinGrid.UltraCombo()
-        Me.LblArea = New System.Windows.Forms.Label()
+        Me.ToolStrip1 = New System.Windows.Forms.ToolStrip()
+        Me.Label1 = New System.Windows.Forms.Label()
+        Me.CmbModalidad = New System.Windows.Forms.ComboBox()
+        Me.Label7 = New System.Windows.Forms.Label()
+        Me.DtpFechaDesde = New System.Windows.Forms.DateTimePicker()
+        Me.Label9 = New System.Windows.Forms.Label()
+        Me.DtpFechaHasta = New System.Windows.Forms.DateTimePicker()
         Me.CbxOmitirArea = New System.Windows.Forms.CheckBox()
-        Me.Panel1.SuspendLayout()
-        Me.GroupBox2.SuspendLayout()
-        CType(Me.Ptbx_Cargando, System.ComponentModel.ISupportInitialize).BeginInit()
-        CType(Me.DtgListado, System.ComponentModel.ISupportInitialize).BeginInit()
-        Me.GroupBox3.SuspendLayout()
-        CType(Me.DtgListadoConsumoALimento, System.ComponentModel.ISupportInitialize).BeginInit()
-        Me.GroupBox1.SuspendLayout()
+        Me.LblArea = New System.Windows.Forms.Label()
+        Me.cmbArea = New Infragistics.Win.UltraWinGrid.UltraCombo()
+        Me.GrupoArea = New System.Windows.Forms.FlowLayoutPanel()
+        Me.btnBuscar = New System.Windows.Forms.Button()
+        Me.GrupoFiltros = New System.Windows.Forms.FlowLayoutPanel()
+        Me.BtnConsulta = New System.Windows.Forms.Button()
+        Me.PanelAyuda = New System.Windows.Forms.FlowLayoutPanel()
+        Me.PanelEncabezado = New System.Windows.Forms.Panel()
+        Me.TitPeriodo = New System.Windows.Forms.Label()
+        Me.LblPeriodo = New System.Windows.Forms.Label()
+        Me.TitPeriodoTn = New System.Windows.Forms.Label()
+        Me.LblPeriodoTn = New System.Windows.Forms.Label()
+        Me.TitSinDetalle = New System.Windows.Forms.Label()
+        Me.LblSinDetalle = New System.Windows.Forms.Label()
+        Me.TablaPeriodo = New System.Windows.Forms.TableLayoutPanel()
+        Me.TituloPeriodo = New System.Windows.Forms.Label()
+        Me.FranjaPeriodo = New System.Windows.Forms.Panel()
+        Me.TarjetaPeriodo = New System.Windows.Forms.Panel()
+        Me.TitMolino = New System.Windows.Forms.Label()
+        Me.LblMolino = New System.Windows.Forms.Label()
+        Me.TitMolinoTn = New System.Windows.Forms.Label()
+        Me.LblMolinoTn = New System.Windows.Forms.Label()
+        Me.TitOtroAlimento = New System.Windows.Forms.Label()
+        Me.LblOtroAlimento = New System.Windows.Forms.Label()
+        Me.TablaMolino = New System.Windows.Forms.TableLayoutPanel()
+        Me.TituloMolino = New System.Windows.Forms.Label()
+        Me.FranjaMolino = New System.Windows.Forms.Panel()
+        Me.TarjetaMolino = New System.Windows.Forms.Panel()
+        Me.TitDiferencia = New System.Windows.Forms.Label()
+        Me.LblDiferencia = New System.Windows.Forms.Label()
+        Me.TitPorcentaje = New System.Windows.Forms.Label()
+        Me.LblPorcentaje = New System.Windows.Forms.Label()
+        Me.TitExceso = New System.Windows.Forms.Label()
+        Me.LblExceso = New System.Windows.Forms.Label()
+        Me.TablaDiferencia = New System.Windows.Forms.TableLayoutPanel()
+        Me.TituloDiferencia = New System.Windows.Forms.Label()
+        Me.FranjaDiferencia = New System.Windows.Forms.Panel()
+        Me.TarjetaDiferencia = New System.Windows.Forms.Panel()
+        Me.TablaTarjetas = New System.Windows.Forms.TableLayoutPanel()
+        Me.LblNota = New System.Windows.Forms.Label()
+        Me.Panel2 = New System.Windows.Forms.Panel()
+        Me.DtgListadoConsumoALimento = New Infragistics.Win.UltraWinGrid.UltraGrid()
+        Me.LblTituloRacion = New System.Windows.Forms.Label()
+        Me.DtgListado = New Infragistics.Win.UltraWinGrid.UltraGrid()
+        Me.LblTituloDetalle = New System.Windows.Forms.Label()
+        Me.Division = New System.Windows.Forms.SplitContainer()
+        Me.Ptbx_Cargando = New System.Windows.Forms.PictureBox()
+        Me.BackgroundWorker1 = New System.ComponentModel.BackgroundWorker()
+        Me.Ayuda = New System.Windows.Forms.ToolTip(Me.components)
         Me.ToolStrip1.SuspendLayout()
+        Me.GrupoArea.SuspendLayout()
+        Me.GrupoFiltros.SuspendLayout()
+        Me.PanelAyuda.SuspendLayout()
+        Me.PanelEncabezado.SuspendLayout()
+        Me.TablaPeriodo.SuspendLayout()
+        Me.TarjetaPeriodo.SuspendLayout()
+        Me.TablaMolino.SuspendLayout()
+        Me.TarjetaMolino.SuspendLayout()
+        Me.TablaDiferencia.SuspendLayout()
+        Me.TarjetaDiferencia.SuspendLayout()
+        Me.TablaTarjetas.SuspendLayout()
+        Me.Panel2.SuspendLayout()
         CType(Me.cmbArea, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.DtgListadoConsumoALimento, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.DtgListado, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.Division, System.ComponentModel.ISupportInitialize).BeginInit()
+        CType(Me.Ptbx_Cargando, System.ComponentModel.ISupportInitialize).BeginInit()
+        Me.Division.Panel1.SuspendLayout()
+        Me.Division.Panel2.SuspendLayout()
+        Me.Division.SuspendLayout()
         Me.SuspendLayout()
         '
-        'Panel1
+        'BtnExportarRaciones
         '
-        Me.Panel1.BackColor = System.Drawing.Color.FromArgb(CType(CType(242, Byte), Integer), CType(CType(242, Byte), Integer), CType(CType(233, Byte), Integer))
-        Me.Panel1.Controls.Add(Me.GroupBox2)
-        Me.Panel1.Controls.Add(Me.GroupBox3)
-        Me.Panel1.Controls.Add(Me.GroupBox1)
-        Me.Panel1.Controls.Add(Me.ToolStrip1)
-        Me.Panel1.Dock = System.Windows.Forms.DockStyle.Fill
-        Me.Panel1.Location = New System.Drawing.Point(0, 0)
-        Me.Panel1.Margin = New System.Windows.Forms.Padding(3, 2, 3, 2)
-        Me.Panel1.Name = "Panel1"
-        Me.Panel1.Size = New System.Drawing.Size(983, 995)
-        Me.Panel1.TabIndex = 17
-        '
-        'GroupBox2
-        '
-        Me.GroupBox2.Controls.Add(Me.Ptbx_Cargando)
-        Me.GroupBox2.Controls.Add(Me.DtgListado)
-        Me.GroupBox2.Location = New System.Drawing.Point(19, 530)
-        Me.GroupBox2.Name = "GroupBox2"
-        Me.GroupBox2.Size = New System.Drawing.Size(949, 438)
-        Me.GroupBox2.TabIndex = 240
-        Me.GroupBox2.TabStop = False
-        Me.GroupBox2.Text = "Consumo detallado por Galpón"
-        '
-        'Ptbx_Cargando
-        '
-        Me.Ptbx_Cargando.Anchor = System.Windows.Forms.AnchorStyles.None
-        Me.Ptbx_Cargando.Image = Global.Formularios.My.Resources.Resources.loader
-        Me.Ptbx_Cargando.Location = New System.Drawing.Point(445, 177)
-        Me.Ptbx_Cargando.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
-        Me.Ptbx_Cargando.Name = "Ptbx_Cargando"
-        Me.Ptbx_Cargando.Size = New System.Drawing.Size(64, 57)
-        Me.Ptbx_Cargando.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage
-        Me.Ptbx_Cargando.TabIndex = 184
-        Me.Ptbx_Cargando.TabStop = False
-        Me.Ptbx_Cargando.Visible = False
-        '
-        'DtgListado
-        '
-        Appearance1.BackColor = System.Drawing.Color.White
-        Appearance1.BorderColor = System.Drawing.SystemColors.InactiveCaption
-        Appearance1.FontData.Name = "Verdana"
-        Me.DtgListado.DisplayLayout.Appearance = Appearance1
-        Me.DtgListado.DisplayLayout.BorderStyle = Infragistics.Win.UIElementBorderStyle.Solid
-        Me.DtgListado.DisplayLayout.CaptionVisible = Infragistics.Win.DefaultableBoolean.[False]
-        Appearance2.BackColor = System.Drawing.SystemColors.ActiveBorder
-        Appearance2.BackColor2 = System.Drawing.SystemColors.ControlDark
-        Appearance2.BackGradientStyle = Infragistics.Win.GradientStyle.Vertical
-        Appearance2.BorderColor = System.Drawing.SystemColors.Window
-        Me.DtgListado.DisplayLayout.GroupByBox.Appearance = Appearance2
-        Appearance3.ForeColor = System.Drawing.SystemColors.GrayText
-        Me.DtgListado.DisplayLayout.GroupByBox.BandLabelAppearance = Appearance3
-        Me.DtgListado.DisplayLayout.GroupByBox.BorderStyle = Infragistics.Win.UIElementBorderStyle.Solid
-        Me.DtgListado.DisplayLayout.GroupByBox.Hidden = True
-        Appearance4.BackColor = System.Drawing.SystemColors.ControlLightLight
-        Appearance4.BackColor2 = System.Drawing.SystemColors.Control
-        Appearance4.BackGradientStyle = Infragistics.Win.GradientStyle.Horizontal
-        Appearance4.ForeColor = System.Drawing.SystemColors.GrayText
-        Me.DtgListado.DisplayLayout.GroupByBox.PromptAppearance = Appearance4
-        Me.DtgListado.DisplayLayout.MaxColScrollRegions = 1
-        Me.DtgListado.DisplayLayout.MaxRowScrollRegions = 1
-        Appearance5.BackColor = System.Drawing.Color.White
-        Appearance5.ForeColor = System.Drawing.SystemColors.ControlText
-        Me.DtgListado.DisplayLayout.Override.ActiveCellAppearance = Appearance5
-        Appearance6.BackColor = System.Drawing.Color.Navy
-        Appearance6.ForeColor = System.Drawing.Color.White
-        Me.DtgListado.DisplayLayout.Override.ActiveRowAppearance = Appearance6
-        Me.DtgListado.DisplayLayout.Override.BorderStyleCell = Infragistics.Win.UIElementBorderStyle.Dotted
-        Me.DtgListado.DisplayLayout.Override.BorderStyleRow = Infragistics.Win.UIElementBorderStyle.Dotted
-        Appearance7.BackColor = System.Drawing.SystemColors.Window
-        Me.DtgListado.DisplayLayout.Override.CardAreaAppearance = Appearance7
-        Appearance8.BorderColor = System.Drawing.Color.Silver
-        Appearance8.TextTrimming = Infragistics.Win.TextTrimming.EllipsisCharacter
-        Me.DtgListado.DisplayLayout.Override.CellAppearance = Appearance8
-        Me.DtgListado.DisplayLayout.Override.CellClickAction = Infragistics.Win.UltraWinGrid.CellClickAction.EditAndSelectText
-        Me.DtgListado.DisplayLayout.Override.CellPadding = 0
-        Appearance9.BackColor = System.Drawing.SystemColors.Control
-        Appearance9.BackColor2 = System.Drawing.SystemColors.ControlDark
-        Appearance9.BackGradientAlignment = Infragistics.Win.GradientAlignment.Element
-        Appearance9.BackGradientStyle = Infragistics.Win.GradientStyle.Horizontal
-        Appearance9.BorderColor = System.Drawing.SystemColors.Window
-        Me.DtgListado.DisplayLayout.Override.GroupByRowAppearance = Appearance9
-        Appearance10.BackColor = System.Drawing.Color.AliceBlue
-        Appearance10.BackColor2 = System.Drawing.Color.Silver
-        Appearance10.BackGradientStyle = Infragistics.Win.GradientStyle.Vertical
-        Appearance10.ForeColor = System.Drawing.Color.Black
-        Appearance10.TextHAlignAsString = "Left"
-        Me.DtgListado.DisplayLayout.Override.HeaderAppearance = Appearance10
-        Me.DtgListado.DisplayLayout.Override.HeaderClickAction = Infragistics.Win.UltraWinGrid.HeaderClickAction.SortMulti
-        Me.DtgListado.DisplayLayout.Override.HeaderStyle = Infragistics.Win.HeaderStyle.WindowsXPCommand
-        Appearance11.BackColor = System.Drawing.SystemColors.Window
-        Appearance11.BorderColor = System.Drawing.Color.Silver
-        Me.DtgListado.DisplayLayout.Override.RowAppearance = Appearance11
-        Appearance12.BackColor = System.Drawing.Color.White
-        Me.DtgListado.DisplayLayout.Override.RowPreviewAppearance = Appearance12
-        Appearance13.BackColor = System.Drawing.Color.White
-        Me.DtgListado.DisplayLayout.Override.RowSelectorAppearance = Appearance13
-        Appearance14.BackColor = System.Drawing.Color.Navy
-        Me.DtgListado.DisplayLayout.Override.RowSelectorHeaderAppearance = Appearance14
-        Me.DtgListado.DisplayLayout.Override.RowSelectors = Infragistics.Win.DefaultableBoolean.[False]
-        Appearance15.BackColor = System.Drawing.SystemColors.ControlLight
-        Me.DtgListado.DisplayLayout.Override.TemplateAddRowAppearance = Appearance15
-        Me.DtgListado.DisplayLayout.ScrollBounds = Infragistics.Win.UltraWinGrid.ScrollBounds.ScrollToFill
-        Me.DtgListado.DisplayLayout.ScrollStyle = Infragistics.Win.UltraWinGrid.ScrollStyle.Immediate
-        Me.DtgListado.DisplayLayout.ViewStyleBand = Infragistics.Win.UltraWinGrid.ViewStyleBand.OutlookGroupBy
-        Me.DtgListado.Dock = System.Windows.Forms.DockStyle.Fill
-        Me.DtgListado.Font = New System.Drawing.Font("Arial", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.DtgListado.Location = New System.Drawing.Point(3, 22)
-        Me.DtgListado.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
-        Me.DtgListado.Name = "DtgListado"
-        Me.DtgListado.Size = New System.Drawing.Size(943, 413)
-        Me.DtgListado.TabIndex = 183
-        Me.DtgListado.Text = "UltraGrid1"
-        '
-        'GroupBox3
-        '
-        Me.GroupBox3.Controls.Add(Me.DtgListadoConsumoALimento)
-        Me.GroupBox3.Location = New System.Drawing.Point(16, 255)
-        Me.GroupBox3.Name = "GroupBox3"
-        Me.GroupBox3.Size = New System.Drawing.Size(955, 255)
-        Me.GroupBox3.TabIndex = 239
-        Me.GroupBox3.TabStop = False
-        Me.GroupBox3.Text = "Consumo general de plantel"
-        '
-        'DtgListadoConsumoALimento
-        '
-        Appearance16.BackColor = System.Drawing.Color.White
-        Appearance16.BorderColor = System.Drawing.SystemColors.InactiveCaption
-        Appearance16.FontData.Name = "Verdana"
-        Me.DtgListadoConsumoALimento.DisplayLayout.Appearance = Appearance16
-        Me.DtgListadoConsumoALimento.DisplayLayout.BorderStyle = Infragistics.Win.UIElementBorderStyle.Solid
-        Me.DtgListadoConsumoALimento.DisplayLayout.CaptionVisible = Infragistics.Win.DefaultableBoolean.[False]
-        Appearance17.BackColor = System.Drawing.SystemColors.ActiveBorder
-        Appearance17.BackColor2 = System.Drawing.SystemColors.ControlDark
-        Appearance17.BackGradientStyle = Infragistics.Win.GradientStyle.Vertical
-        Appearance17.BorderColor = System.Drawing.SystemColors.Window
-        Me.DtgListadoConsumoALimento.DisplayLayout.GroupByBox.Appearance = Appearance17
-        Appearance18.ForeColor = System.Drawing.SystemColors.GrayText
-        Me.DtgListadoConsumoALimento.DisplayLayout.GroupByBox.BandLabelAppearance = Appearance18
-        Me.DtgListadoConsumoALimento.DisplayLayout.GroupByBox.BorderStyle = Infragistics.Win.UIElementBorderStyle.Solid
-        Me.DtgListadoConsumoALimento.DisplayLayout.GroupByBox.Hidden = True
-        Appearance19.BackColor = System.Drawing.SystemColors.ControlLightLight
-        Appearance19.BackColor2 = System.Drawing.SystemColors.Control
-        Appearance19.BackGradientStyle = Infragistics.Win.GradientStyle.Horizontal
-        Appearance19.ForeColor = System.Drawing.SystemColors.GrayText
-        Me.DtgListadoConsumoALimento.DisplayLayout.GroupByBox.PromptAppearance = Appearance19
-        Me.DtgListadoConsumoALimento.DisplayLayout.MaxColScrollRegions = 1
-        Me.DtgListadoConsumoALimento.DisplayLayout.MaxRowScrollRegions = 1
-        Appearance20.BackColor = System.Drawing.Color.White
-        Appearance20.ForeColor = System.Drawing.SystemColors.ControlText
-        Me.DtgListadoConsumoALimento.DisplayLayout.Override.ActiveCellAppearance = Appearance20
-        Appearance21.BackColor = System.Drawing.Color.Navy
-        Appearance21.ForeColor = System.Drawing.Color.White
-        Me.DtgListadoConsumoALimento.DisplayLayout.Override.ActiveRowAppearance = Appearance21
-        Me.DtgListadoConsumoALimento.DisplayLayout.Override.BorderStyleCell = Infragistics.Win.UIElementBorderStyle.Dotted
-        Me.DtgListadoConsumoALimento.DisplayLayout.Override.BorderStyleRow = Infragistics.Win.UIElementBorderStyle.Dotted
-        Appearance22.BackColor = System.Drawing.SystemColors.Window
-        Me.DtgListadoConsumoALimento.DisplayLayout.Override.CardAreaAppearance = Appearance22
-        Appearance23.BorderColor = System.Drawing.Color.Silver
-        Appearance23.TextTrimming = Infragistics.Win.TextTrimming.EllipsisCharacter
-        Me.DtgListadoConsumoALimento.DisplayLayout.Override.CellAppearance = Appearance23
-        Me.DtgListadoConsumoALimento.DisplayLayout.Override.CellClickAction = Infragistics.Win.UltraWinGrid.CellClickAction.EditAndSelectText
-        Me.DtgListadoConsumoALimento.DisplayLayout.Override.CellPadding = 0
-        Appearance24.BackColor = System.Drawing.SystemColors.Control
-        Appearance24.BackColor2 = System.Drawing.SystemColors.ControlDark
-        Appearance24.BackGradientAlignment = Infragistics.Win.GradientAlignment.Element
-        Appearance24.BackGradientStyle = Infragistics.Win.GradientStyle.Horizontal
-        Appearance24.BorderColor = System.Drawing.SystemColors.Window
-        Me.DtgListadoConsumoALimento.DisplayLayout.Override.GroupByRowAppearance = Appearance24
-        Appearance25.BackColor = System.Drawing.Color.AliceBlue
-        Appearance25.BackColor2 = System.Drawing.Color.Silver
-        Appearance25.BackGradientStyle = Infragistics.Win.GradientStyle.Vertical
-        Appearance25.ForeColor = System.Drawing.Color.Black
-        Appearance25.TextHAlignAsString = "Left"
-        Me.DtgListadoConsumoALimento.DisplayLayout.Override.HeaderAppearance = Appearance25
-        Me.DtgListadoConsumoALimento.DisplayLayout.Override.HeaderClickAction = Infragistics.Win.UltraWinGrid.HeaderClickAction.SortMulti
-        Me.DtgListadoConsumoALimento.DisplayLayout.Override.HeaderStyle = Infragistics.Win.HeaderStyle.WindowsXPCommand
-        Appearance26.BackColor = System.Drawing.SystemColors.Window
-        Appearance26.BorderColor = System.Drawing.Color.Silver
-        Me.DtgListadoConsumoALimento.DisplayLayout.Override.RowAppearance = Appearance26
-        Appearance27.BackColor = System.Drawing.Color.White
-        Me.DtgListadoConsumoALimento.DisplayLayout.Override.RowPreviewAppearance = Appearance27
-        Appearance28.BackColor = System.Drawing.Color.White
-        Me.DtgListadoConsumoALimento.DisplayLayout.Override.RowSelectorAppearance = Appearance28
-        Appearance29.BackColor = System.Drawing.Color.Navy
-        Me.DtgListadoConsumoALimento.DisplayLayout.Override.RowSelectorHeaderAppearance = Appearance29
-        Me.DtgListadoConsumoALimento.DisplayLayout.Override.RowSelectors = Infragistics.Win.DefaultableBoolean.[False]
-        Appearance30.BackColor = System.Drawing.SystemColors.ControlLight
-        Me.DtgListadoConsumoALimento.DisplayLayout.Override.TemplateAddRowAppearance = Appearance30
-        Me.DtgListadoConsumoALimento.DisplayLayout.ScrollBounds = Infragistics.Win.UltraWinGrid.ScrollBounds.ScrollToFill
-        Me.DtgListadoConsumoALimento.DisplayLayout.ScrollStyle = Infragistics.Win.UltraWinGrid.ScrollStyle.Immediate
-        Me.DtgListadoConsumoALimento.DisplayLayout.ViewStyleBand = Infragistics.Win.UltraWinGrid.ViewStyleBand.OutlookGroupBy
-        Me.DtgListadoConsumoALimento.Dock = System.Windows.Forms.DockStyle.Fill
-        Me.DtgListadoConsumoALimento.Font = New System.Drawing.Font("Arial", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.DtgListadoConsumoALimento.Location = New System.Drawing.Point(3, 22)
-        Me.DtgListadoConsumoALimento.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
-        Me.DtgListadoConsumoALimento.Name = "DtgListadoConsumoALimento"
-        Me.DtgListadoConsumoALimento.Size = New System.Drawing.Size(949, 230)
-        Me.DtgListadoConsumoALimento.TabIndex = 184
-        Me.DtgListadoConsumoALimento.Text = "UltraGrid1"
-        '
-        'GroupBox1
-        '
-        Me.GroupBox1.Controls.Add(Me.CbxOmitirArea)
-        Me.GroupBox1.Controls.Add(Me.cmbArea)
-        Me.GroupBox1.Controls.Add(Me.LblArea)
-        Me.GroupBox1.Controls.Add(Me.CmbModalidad)
-        Me.GroupBox1.Controls.Add(Me.Label1)
-        Me.GroupBox1.Controls.Add(Me.DtpFechaDesde)
-        Me.GroupBox1.Controls.Add(Me.Label7)
-        Me.GroupBox1.Controls.Add(Me.Label9)
-        Me.GroupBox1.Controls.Add(Me.DtpFechaHasta)
-        Me.GroupBox1.Controls.Add(Me.btnBuscar)
-        Me.GroupBox1.Location = New System.Drawing.Point(19, 81)
-        Me.GroupBox1.Name = "GroupBox1"
-        Me.GroupBox1.Size = New System.Drawing.Size(952, 168)
-        Me.GroupBox1.TabIndex = 129
-        Me.GroupBox1.TabStop = False
-        Me.GroupBox1.Text = "Filtros de Búsqueda"
-        '
-        'CmbModalidad
-        '
-        Me.CmbModalidad.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList
-        Me.CmbModalidad.FormattingEnabled = True
-        Me.CmbModalidad.Items.AddRange(New Object() {"LOTE", "GALPÓN"})
-        Me.CmbModalidad.Location = New System.Drawing.Point(169, 102)
-        Me.CmbModalidad.Name = "CmbModalidad"
-        Me.CmbModalidad.Size = New System.Drawing.Size(192, 28)
-        Me.CmbModalidad.TabIndex = 179
-        '
-        'Label1
-        '
-        Me.Label1.AutoSize = True
-        Me.Label1.BackColor = System.Drawing.Color.Transparent
-        Me.Label1.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label1.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
-        Me.Label1.Location = New System.Drawing.Point(42, 105)
-        Me.Label1.Margin = New System.Windows.Forms.Padding(6, 0, 6, 0)
-        Me.Label1.Name = "Label1"
-        Me.Label1.Size = New System.Drawing.Size(127, 22)
-        Me.Label1.TabIndex = 178
-        Me.Label1.Text = "Modalidad :"
-        '
-        'DtpFechaDesde
-        '
-        Me.DtpFechaDesde.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.DtpFechaDesde.Format = System.Windows.Forms.DateTimePickerFormat.[Short]
-        Me.DtpFechaDesde.Location = New System.Drawing.Point(172, 49)
-        Me.DtpFechaDesde.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
-        Me.DtpFechaDesde.Name = "DtpFechaDesde"
-        Me.DtpFechaDesde.Size = New System.Drawing.Size(192, 28)
-        Me.DtpFechaDesde.TabIndex = 174
-        '
-        'Label7
-        '
-        Me.Label7.AutoSize = True
-        Me.Label7.BackColor = System.Drawing.Color.Transparent
-        Me.Label7.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label7.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
-        Me.Label7.Location = New System.Drawing.Point(17, 52)
-        Me.Label7.Margin = New System.Windows.Forms.Padding(6, 0, 6, 0)
-        Me.Label7.Name = "Label7"
-        Me.Label7.Size = New System.Drawing.Size(152, 22)
-        Me.Label7.TabIndex = 176
-        Me.Label7.Text = "Fecha Desde :"
-        '
-        'Label9
-        '
-        Me.Label9.AutoSize = True
-        Me.Label9.BackColor = System.Drawing.Color.Transparent
-        Me.Label9.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.Label9.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
-        Me.Label9.Location = New System.Drawing.Point(381, 52)
-        Me.Label9.Margin = New System.Windows.Forms.Padding(6, 0, 6, 0)
-        Me.Label9.Name = "Label9"
-        Me.Label9.Size = New System.Drawing.Size(147, 22)
-        Me.Label9.TabIndex = 177
-        Me.Label9.Text = "Fecha Hasta :"
-        '
-        'DtpFechaHasta
-        '
-        Me.DtpFechaHasta.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.DtpFechaHasta.Format = System.Windows.Forms.DateTimePickerFormat.[Short]
-        Me.DtpFechaHasta.Location = New System.Drawing.Point(543, 49)
-        Me.DtpFechaHasta.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
-        Me.DtpFechaHasta.Name = "DtpFechaHasta"
-        Me.DtpFechaHasta.Size = New System.Drawing.Size(192, 28)
-        Me.DtpFechaHasta.TabIndex = 175
-        '
-        'btnBuscar
-        '
-        Me.btnBuscar.Cursor = System.Windows.Forms.Cursors.Hand
-        Me.btnBuscar.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.btnBuscar.Image = CType(resources.GetObject("btnBuscar.Image"), System.Drawing.Image)
-        Me.btnBuscar.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft
-        Me.btnBuscar.Location = New System.Drawing.Point(779, 78)
-        Me.btnBuscar.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
-        Me.btnBuscar.Name = "btnBuscar"
-        Me.btnBuscar.Padding = New System.Windows.Forms.Padding(6, 0, 6, 0)
-        Me.btnBuscar.Size = New System.Drawing.Size(152, 62)
-        Me.btnBuscar.TabIndex = 169
-        Me.btnBuscar.Text = "Buscar"
-        Me.btnBuscar.TextAlign = System.Drawing.ContentAlignment.MiddleRight
-        Me.btnBuscar.UseVisualStyleBackColor = True
-        '
-        'ToolStrip1
-        '
-        Me.ToolStrip1.BackColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
-        Me.ToolStrip1.GripStyle = System.Windows.Forms.ToolStripGripStyle.Hidden
-        Me.ToolStrip1.ImageScalingSize = New System.Drawing.Size(20, 20)
-        Me.ToolStrip1.Items.AddRange(New System.Windows.Forms.ToolStripItem() {Me.BtnExportar, Me.btncerrar})
-        Me.ToolStrip1.Location = New System.Drawing.Point(0, 0)
-        Me.ToolStrip1.Margin = New System.Windows.Forms.Padding(3, 2, 3, 2)
-        Me.ToolStrip1.Name = "ToolStrip1"
-        Me.ToolStrip1.Padding = New System.Windows.Forms.Padding(0, 0, 3, 0)
-        Me.ToolStrip1.Size = New System.Drawing.Size(983, 40)
-        Me.ToolStrip1.TabIndex = 52
-        Me.ToolStrip1.Text = "Monitoreo"
+        Me.BtnExportarRaciones.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.BtnExportarRaciones.ForeColor = System.Drawing.Color.White
+        Me.BtnExportarRaciones.Image = Global.Formularios.My.Resources.Resources.exportar2
+        Me.BtnExportarRaciones.ImageTransparentColor = System.Drawing.Color.Magenta
+        Me.BtnExportarRaciones.Margin = New System.Windows.Forms.Padding(5)
+        Me.BtnExportarRaciones.Padding = New System.Windows.Forms.Padding(2)
+        Me.BtnExportarRaciones.Text = "Exportar Raciones"
+        Me.BtnExportarRaciones.Name = "BtnExportarRaciones"
         '
         'BtnExportar
         '
@@ -424,11 +124,9 @@ Partial Class FrmReporteAlimentoReproduccion
         Me.BtnExportar.Image = Global.Formularios.My.Resources.Resources.exportar2
         Me.BtnExportar.ImageTransparentColor = System.Drawing.Color.Magenta
         Me.BtnExportar.Margin = New System.Windows.Forms.Padding(5)
-        Me.BtnExportar.Name = "BtnExportar"
         Me.BtnExportar.Padding = New System.Windows.Forms.Padding(2)
-        Me.BtnExportar.Size = New System.Drawing.Size(125, 30)
-        Me.BtnExportar.Text = "Exportar"
-        Me.BtnExportar.ToolTipText = "Exportar"
+        Me.BtnExportar.Text = "Exportar Detalle"
+        Me.BtnExportar.Name = "BtnExportar"
         '
         'btncerrar
         '
@@ -437,146 +135,734 @@ Partial Class FrmReporteAlimentoReproduccion
         Me.btncerrar.Image = Global.Formularios.My.Resources.Resources.salir
         Me.btncerrar.ImageTransparentColor = System.Drawing.Color.Magenta
         Me.btncerrar.Margin = New System.Windows.Forms.Padding(5)
-        Me.btncerrar.Name = "btncerrar"
         Me.btncerrar.Padding = New System.Windows.Forms.Padding(2)
-        Me.btncerrar.Size = New System.Drawing.Size(84, 30)
         Me.btncerrar.Text = "Salir"
+        Me.btncerrar.Name = "btncerrar"
         '
-        'BackgroundWorker1
+        'ToolStrip1
         '
+        Me.ToolStrip1.BackColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
+        Me.ToolStrip1.Dock = System.Windows.Forms.DockStyle.Top
+        Me.ToolStrip1.GripStyle = System.Windows.Forms.ToolStripGripStyle.Hidden
+        Me.ToolStrip1.ImageScalingSize = New System.Drawing.Size(20, 20)
+        Me.ToolStrip1.Items.AddRange(New System.Windows.Forms.ToolStripItem() {Me.BtnExportarRaciones, Me.BtnExportar, Me.btncerrar})
+        Me.ToolStrip1.Size = New System.Drawing.Size(1284, 38)
+        Me.ToolStrip1.TabIndex = 9
+        Me.ToolStrip1.Name = "ToolStrip1"
         '
-        'cmbArea
+        'Label1
         '
-        Appearance31.BackColor = System.Drawing.SystemColors.Window
-        Appearance31.BorderColor = System.Drawing.SystemColors.InactiveCaption
-        Me.cmbArea.DisplayLayout.Appearance = Appearance31
-        Me.cmbArea.DisplayLayout.BorderStyle = Infragistics.Win.UIElementBorderStyle.Solid
-        Me.cmbArea.DisplayLayout.CaptionVisible = Infragistics.Win.DefaultableBoolean.[False]
-        Appearance32.BackColor = System.Drawing.SystemColors.ActiveBorder
-        Appearance32.BackColor2 = System.Drawing.SystemColors.ControlDark
-        Appearance32.BackGradientStyle = Infragistics.Win.GradientStyle.Vertical
-        Appearance32.BorderColor = System.Drawing.SystemColors.Window
-        Me.cmbArea.DisplayLayout.GroupByBox.Appearance = Appearance32
-        Appearance33.ForeColor = System.Drawing.SystemColors.GrayText
-        Me.cmbArea.DisplayLayout.GroupByBox.BandLabelAppearance = Appearance33
-        Me.cmbArea.DisplayLayout.GroupByBox.BorderStyle = Infragistics.Win.UIElementBorderStyle.Solid
-        Appearance34.BackColor = System.Drawing.SystemColors.ControlLightLight
-        Appearance34.BackColor2 = System.Drawing.SystemColors.Control
-        Appearance34.BackGradientStyle = Infragistics.Win.GradientStyle.Horizontal
-        Appearance34.ForeColor = System.Drawing.SystemColors.GrayText
-        Me.cmbArea.DisplayLayout.GroupByBox.PromptAppearance = Appearance34
-        Me.cmbArea.DisplayLayout.MaxColScrollRegions = 1
-        Me.cmbArea.DisplayLayout.MaxRowScrollRegions = 1
-        Appearance35.BackColor = System.Drawing.SystemColors.Window
-        Appearance35.ForeColor = System.Drawing.SystemColors.ControlText
-        Me.cmbArea.DisplayLayout.Override.ActiveCellAppearance = Appearance35
-        Appearance36.BackColor = System.Drawing.SystemColors.Highlight
-        Appearance36.ForeColor = System.Drawing.SystemColors.HighlightText
-        Me.cmbArea.DisplayLayout.Override.ActiveRowAppearance = Appearance36
-        Me.cmbArea.DisplayLayout.Override.BorderStyleCell = Infragistics.Win.UIElementBorderStyle.Dotted
-        Me.cmbArea.DisplayLayout.Override.BorderStyleRow = Infragistics.Win.UIElementBorderStyle.Dotted
-        Appearance37.BackColor = System.Drawing.SystemColors.Window
-        Me.cmbArea.DisplayLayout.Override.CardAreaAppearance = Appearance37
-        Appearance38.BorderColor = System.Drawing.Color.Silver
-        Appearance38.TextTrimming = Infragistics.Win.TextTrimming.EllipsisCharacter
-        Me.cmbArea.DisplayLayout.Override.CellAppearance = Appearance38
-        Me.cmbArea.DisplayLayout.Override.CellClickAction = Infragistics.Win.UltraWinGrid.CellClickAction.EditAndSelectText
-        Me.cmbArea.DisplayLayout.Override.CellPadding = 0
-        Appearance39.BackColor = System.Drawing.SystemColors.Control
-        Appearance39.BackColor2 = System.Drawing.SystemColors.ControlDark
-        Appearance39.BackGradientAlignment = Infragistics.Win.GradientAlignment.Element
-        Appearance39.BackGradientStyle = Infragistics.Win.GradientStyle.Horizontal
-        Appearance39.BorderColor = System.Drawing.SystemColors.Window
-        Me.cmbArea.DisplayLayout.Override.GroupByRowAppearance = Appearance39
-        Appearance40.TextHAlignAsString = "Left"
-        Me.cmbArea.DisplayLayout.Override.HeaderAppearance = Appearance40
-        Me.cmbArea.DisplayLayout.Override.HeaderClickAction = Infragistics.Win.UltraWinGrid.HeaderClickAction.SortMulti
-        Me.cmbArea.DisplayLayout.Override.HeaderStyle = Infragistics.Win.HeaderStyle.WindowsXPCommand
-        Appearance41.BackColor = System.Drawing.SystemColors.Window
-        Appearance41.BorderColor = System.Drawing.Color.Silver
-        Me.cmbArea.DisplayLayout.Override.RowAppearance = Appearance41
-        Me.cmbArea.DisplayLayout.Override.RowSelectors = Infragistics.Win.DefaultableBoolean.[False]
-        Appearance42.BackColor = System.Drawing.SystemColors.ControlLight
-        Me.cmbArea.DisplayLayout.Override.TemplateAddRowAppearance = Appearance42
-        Me.cmbArea.DisplayLayout.ScrollBounds = Infragistics.Win.UltraWinGrid.ScrollBounds.ScrollToFill
-        Me.cmbArea.DisplayLayout.ScrollStyle = Infragistics.Win.UltraWinGrid.ScrollStyle.Immediate
-        Me.cmbArea.DisplayLayout.ViewStyleBand = Infragistics.Win.UltraWinGrid.ViewStyleBand.OutlookGroupBy
-        Me.cmbArea.DropDownStyle = Infragistics.Win.UltraWinGrid.UltraComboStyle.DropDownList
-        Me.cmbArea.Location = New System.Drawing.Point(543, 102)
-        Me.cmbArea.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
-        Me.cmbArea.Name = "cmbArea"
-        Me.cmbArea.Size = New System.Drawing.Size(192, 29)
-        Me.cmbArea.TabIndex = 197
+        Me.Label1.AutoSize = True
+        Me.Label1.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label1.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
+        Me.Label1.Margin = New System.Windows.Forms.Padding(12, 19, 3, 0)
+        Me.Label1.Text = "Modalidad :"
+        Me.Label1.Name = "Label1"
         '
-        'LblArea
+        'CmbModalidad
         '
-        Me.LblArea.AutoSize = True
-        Me.LblArea.BackColor = System.Drawing.Color.Transparent
-        Me.LblArea.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.LblArea.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
-        Me.LblArea.Location = New System.Drawing.Point(458, 105)
-        Me.LblArea.Margin = New System.Windows.Forms.Padding(6, 0, 6, 0)
-        Me.LblArea.Name = "LblArea"
-        Me.LblArea.Size = New System.Drawing.Size(70, 22)
-        Me.LblArea.TabIndex = 196
-        Me.LblArea.Text = "Área :"
+        Me.CmbModalidad.DropDownStyle = System.Windows.Forms.ComboBoxStyle.DropDownList
+        Me.CmbModalidad.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.CmbModalidad.Items.AddRange(New Object() {"LOTE", "GALPÓN"})
+        Me.CmbModalidad.Margin = New System.Windows.Forms.Padding(0, 15, 0, 0)
+        Me.CmbModalidad.Size = New System.Drawing.Size(90, 24)
+        Me.CmbModalidad.TabIndex = 0
+        Me.CmbModalidad.Name = "CmbModalidad"
+        '
+        'Label7
+        '
+        Me.Label7.AutoSize = True
+        Me.Label7.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label7.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
+        Me.Label7.Margin = New System.Windows.Forms.Padding(12, 19, 3, 0)
+        Me.Label7.Text = "Desde :"
+        Me.Label7.Name = "Label7"
+        '
+        'DtpFechaDesde
+        '
+        Me.DtpFechaDesde.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.DtpFechaDesde.Format = System.Windows.Forms.DateTimePickerFormat.[Short]
+        Me.DtpFechaDesde.Margin = New System.Windows.Forms.Padding(0, 15, 0, 0)
+        Me.DtpFechaDesde.Size = New System.Drawing.Size(112, 24)
+        Me.DtpFechaDesde.TabIndex = 1
+        Me.DtpFechaDesde.Name = "DtpFechaDesde"
+        '
+        'Label9
+        '
+        Me.Label9.AutoSize = True
+        Me.Label9.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.Label9.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
+        Me.Label9.Margin = New System.Windows.Forms.Padding(12, 19, 3, 0)
+        Me.Label9.Text = "Hasta :"
+        Me.Label9.Name = "Label9"
+        '
+        'DtpFechaHasta
+        '
+        Me.DtpFechaHasta.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.DtpFechaHasta.Format = System.Windows.Forms.DateTimePickerFormat.[Short]
+        Me.DtpFechaHasta.Margin = New System.Windows.Forms.Padding(0, 15, 0, 0)
+        Me.DtpFechaHasta.Size = New System.Drawing.Size(112, 24)
+        Me.DtpFechaHasta.TabIndex = 2
+        Me.DtpFechaHasta.Name = "DtpFechaHasta"
         '
         'CbxOmitirArea
         '
         Me.CbxOmitirArea.AutoSize = True
-        Me.CbxOmitirArea.Location = New System.Drawing.Point(817, 32)
-        Me.CbxOmitirArea.Name = "CbxOmitirArea"
-        Me.CbxOmitirArea.Size = New System.Drawing.Size(114, 24)
-        Me.CbxOmitirArea.TabIndex = 198
+        Me.CbxOmitirArea.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.CbxOmitirArea.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
+        Me.CbxOmitirArea.Margin = New System.Windows.Forms.Padding(14, 18, 0, 0)
+        Me.CbxOmitirArea.TabIndex = 3
         Me.CbxOmitirArea.Text = "Omitir Área"
         Me.CbxOmitirArea.UseVisualStyleBackColor = True
+        Me.CbxOmitirArea.Name = "CbxOmitirArea"
+        '
+        'LblArea
+        '
+        Me.LblArea.AutoSize = True
+        Me.LblArea.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.LblArea.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
+        Me.LblArea.Margin = New System.Windows.Forms.Padding(12, 19, 3, 0)
+        Me.LblArea.Text = "Área :"
+        Me.LblArea.Name = "LblArea"
+        '
+        'cmbArea
+        '
+        Me.cmbArea.DropDownStyle = Infragistics.Win.UltraWinGrid.UltraComboStyle.DropDownList
+        Me.cmbArea.Font = New System.Drawing.Font("Microsoft Sans Serif", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.cmbArea.Margin = New System.Windows.Forms.Padding(0, 15, 0, 0)
+        Me.cmbArea.Size = New System.Drawing.Size(140, 24)
+        Me.cmbArea.TabIndex = 4
+        Me.cmbArea.Name = "cmbArea"
+        '
+        'GrupoArea
+        '
+        Me.GrupoArea.Controls.Add(Me.LblArea)
+        Me.GrupoArea.Controls.Add(Me.cmbArea)
+        Me.GrupoArea.AutoSize = True
+        Me.GrupoArea.Margin = New System.Windows.Forms.Padding(0, 0, 0, 0)
+        Me.GrupoArea.TabIndex = 4
+        Me.GrupoArea.WrapContents = False
+        Me.GrupoArea.Name = "GrupoArea"
+        '
+        'btnBuscar
+        '
+        Me.btnBuscar.Cursor = System.Windows.Forms.Cursors.Hand
+        Me.btnBuscar.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.btnBuscar.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
+        Me.btnBuscar.Image = Global.Formularios.My.Resources.Resources.buscar16px
+        Me.btnBuscar.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft
+        Me.btnBuscar.Margin = New System.Windows.Forms.Padding(14, 8, 0, 0)
+        Me.btnBuscar.Padding = New System.Windows.Forms.Padding(6, 0, 6, 0)
+        Me.btnBuscar.Size = New System.Drawing.Size(96, 36)
+        Me.btnBuscar.TabIndex = 5
+        Me.btnBuscar.Text = "Buscar"
+        Me.btnBuscar.TextAlign = System.Drawing.ContentAlignment.MiddleRight
+        Me.btnBuscar.UseVisualStyleBackColor = True
+        Me.btnBuscar.Name = "btnBuscar"
+        '
+        'GrupoFiltros
+        '
+        Me.GrupoFiltros.Controls.Add(Me.Label1)
+        Me.GrupoFiltros.Controls.Add(Me.CmbModalidad)
+        Me.GrupoFiltros.Controls.Add(Me.Label7)
+        Me.GrupoFiltros.Controls.Add(Me.DtpFechaDesde)
+        Me.GrupoFiltros.Controls.Add(Me.Label9)
+        Me.GrupoFiltros.Controls.Add(Me.DtpFechaHasta)
+        Me.GrupoFiltros.Controls.Add(Me.CbxOmitirArea)
+        Me.GrupoFiltros.Controls.Add(Me.GrupoArea)
+        Me.GrupoFiltros.Controls.Add(Me.btnBuscar)
+        Me.GrupoFiltros.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.GrupoFiltros.TabIndex = 0
+        Me.GrupoFiltros.WrapContents = False
+        Me.GrupoFiltros.Name = "GrupoFiltros"
+        '
+        'BtnConsulta
+        '
+        Me.BtnConsulta.Cursor = System.Windows.Forms.Cursors.Hand
+        Me.BtnConsulta.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.BtnConsulta.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
+        Me.BtnConsulta.Image = Global.Formularios.My.Resources.Resources.boton_de_informacion
+        Me.BtnConsulta.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft
+        Me.BtnConsulta.Margin = New System.Windows.Forms.Padding(8, 8, 8, 0)
+        Me.BtnConsulta.Padding = New System.Windows.Forms.Padding(4, 0, 4, 0)
+        Me.BtnConsulta.Size = New System.Drawing.Size(178, 36)
+        Me.BtnConsulta.TabIndex = 0
+        Me.BtnConsulta.Text = "¿Cómo se calcula?"
+        Me.BtnConsulta.TextAlign = System.Drawing.ContentAlignment.MiddleRight
+        Me.BtnConsulta.UseVisualStyleBackColor = True
+        Me.BtnConsulta.Name = "BtnConsulta"
+        '
+        'PanelAyuda
+        '
+        Me.PanelAyuda.Controls.Add(Me.BtnConsulta)
+        Me.PanelAyuda.AutoSize = True
+        Me.PanelAyuda.Dock = System.Windows.Forms.DockStyle.Right
+        Me.PanelAyuda.TabIndex = 1
+        Me.PanelAyuda.WrapContents = False
+        Me.PanelAyuda.Name = "PanelAyuda"
+        '
+        'PanelEncabezado
+        '
+        Me.PanelEncabezado.Controls.Add(Me.GrupoFiltros)
+        Me.PanelEncabezado.Controls.Add(Me.PanelAyuda)
+        Me.PanelEncabezado.Dock = System.Windows.Forms.DockStyle.Top
+        Me.PanelEncabezado.Size = New System.Drawing.Size(1284, 54)
+        Me.PanelEncabezado.TabIndex = 0
+        Me.PanelEncabezado.Name = "PanelEncabezado"
+        '
+        'TitPeriodo
+        '
+        Me.TitPeriodo.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.TitPeriodo.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.TitPeriodo.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
+        Me.TitPeriodo.Margin = New System.Windows.Forms.Padding(0)
+        Me.TitPeriodo.Text = "Distribuido a los cerdos:"
+        Me.TitPeriodo.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
+        Me.TitPeriodo.Name = "TitPeriodo"
+        '
+        'LblPeriodo
+        '
+        Me.LblPeriodo.AutoSize = True
+        Me.LblPeriodo.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.LblPeriodo.Font = New System.Drawing.Font("Verdana", 13.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.LblPeriodo.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
+        Me.LblPeriodo.Margin = New System.Windows.Forms.Padding(0)
+        Me.LblPeriodo.Text = "0"
+        Me.LblPeriodo.TextAlign = System.Drawing.ContentAlignment.MiddleRight
+        Me.LblPeriodo.Name = "LblPeriodo"
+        '
+        'TitPeriodoTn
+        '
+        Me.TitPeriodoTn.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.TitPeriodoTn.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.TitPeriodoTn.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
+        Me.TitPeriodoTn.Margin = New System.Windows.Forms.Padding(0)
+        Me.TitPeriodoTn.Text = "En toneladas:"
+        Me.TitPeriodoTn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
+        Me.TitPeriodoTn.Name = "TitPeriodoTn"
+        '
+        'LblPeriodoTn
+        '
+        Me.LblPeriodoTn.AutoSize = True
+        Me.LblPeriodoTn.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.LblPeriodoTn.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.LblPeriodoTn.ForeColor = System.Drawing.Color.Black
+        Me.LblPeriodoTn.Margin = New System.Windows.Forms.Padding(0)
+        Me.LblPeriodoTn.Text = "0"
+        Me.LblPeriodoTn.TextAlign = System.Drawing.ContentAlignment.MiddleRight
+        Me.LblPeriodoTn.Name = "LblPeriodoTn"
+        '
+        'TitSinDetalle
+        '
+        Me.TitSinDetalle.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.TitSinDetalle.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.TitSinDetalle.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
+        Me.TitSinDetalle.Margin = New System.Windows.Forms.Padding(0)
+        Me.TitSinDetalle.Text = "No sale en el detalle:"
+        Me.TitSinDetalle.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
+        Me.TitSinDetalle.Name = "TitSinDetalle"
+        '
+        'LblSinDetalle
+        '
+        Me.LblSinDetalle.AutoSize = True
+        Me.LblSinDetalle.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.LblSinDetalle.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.LblSinDetalle.ForeColor = System.Drawing.Color.Black
+        Me.LblSinDetalle.Margin = New System.Windows.Forms.Padding(0)
+        Me.LblSinDetalle.Text = "0"
+        Me.LblSinDetalle.TextAlign = System.Drawing.ContentAlignment.MiddleRight
+        Me.LblSinDetalle.Name = "LblSinDetalle"
+        '
+        'TablaPeriodo
+        '
+        Me.TablaPeriodo.ColumnCount = 2
+        Me.TablaPeriodo.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100.0!))
+        Me.TablaPeriodo.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle())
+        Me.TablaPeriodo.Controls.Add(Me.TitPeriodo, 0, 0)
+        Me.TablaPeriodo.Controls.Add(Me.LblPeriodo, 1, 0)
+        Me.TablaPeriodo.Controls.Add(Me.TitPeriodoTn, 0, 1)
+        Me.TablaPeriodo.Controls.Add(Me.LblPeriodoTn, 1, 1)
+        Me.TablaPeriodo.Controls.Add(Me.TitSinDetalle, 0, 2)
+        Me.TablaPeriodo.Controls.Add(Me.LblSinDetalle, 1, 2)
+        Me.TablaPeriodo.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.TablaPeriodo.Padding = New System.Windows.Forms.Padding(8, 0, 8, 2)
+        Me.TablaPeriodo.RowCount = 4
+        Me.TablaPeriodo.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 30.0!))
+        Me.TablaPeriodo.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 22.0!))
+        Me.TablaPeriodo.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 22.0!))
+        Me.TablaPeriodo.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100.0!))
+        Me.TablaPeriodo.Name = "TablaPeriodo"
+        '
+        'TituloPeriodo
+        '
+        Me.TituloPeriodo.Dock = System.Windows.Forms.DockStyle.Top
+        Me.TituloPeriodo.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.TituloPeriodo.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
+        Me.TituloPeriodo.Padding = New System.Windows.Forms.Padding(6, 0, 0, 0)
+        Me.TituloPeriodo.Size = New System.Drawing.Size(280, 24)
+        Me.TituloPeriodo.Text = "TOTAL PERÍODO"
+        Me.TituloPeriodo.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
+        Me.TituloPeriodo.Name = "TituloPeriodo"
+        '
+        'FranjaPeriodo
+        '
+        Me.FranjaPeriodo.BackColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
+        Me.FranjaPeriodo.Dock = System.Windows.Forms.DockStyle.Top
+        Me.FranjaPeriodo.Size = New System.Drawing.Size(280, 4)
+        Me.FranjaPeriodo.Name = "FranjaPeriodo"
+        '
+        'TarjetaPeriodo
+        '
+        Me.TarjetaPeriodo.Controls.Add(Me.TablaPeriodo)
+        Me.TarjetaPeriodo.Controls.Add(Me.TituloPeriodo)
+        Me.TarjetaPeriodo.Controls.Add(Me.FranjaPeriodo)
+        Me.TarjetaPeriodo.BackColor = System.Drawing.Color.White
+        Me.TarjetaPeriodo.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.TarjetaPeriodo.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.TarjetaPeriodo.Margin = New System.Windows.Forms.Padding(4)
+        Me.TarjetaPeriodo.Name = "TarjetaPeriodo"
+        '
+        'TitMolino
+        '
+        Me.TitMolino.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.TitMolino.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.TitMolino.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
+        Me.TitMolino.Margin = New System.Windows.Forms.Padding(0)
+        Me.TitMolino.Text = "Recibido del molino:"
+        Me.TitMolino.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
+        Me.TitMolino.Name = "TitMolino"
+        '
+        'LblMolino
+        '
+        Me.LblMolino.AutoSize = True
+        Me.LblMolino.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.LblMolino.Font = New System.Drawing.Font("Verdana", 13.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.LblMolino.ForeColor = System.Drawing.Color.FromArgb(CType(CType(42, Byte), Integer), CType(CType(120, Byte), Integer), CType(CType(214, Byte), Integer))
+        Me.LblMolino.Margin = New System.Windows.Forms.Padding(0)
+        Me.LblMolino.Text = "0"
+        Me.LblMolino.TextAlign = System.Drawing.ContentAlignment.MiddleRight
+        Me.LblMolino.Name = "LblMolino"
+        '
+        'TitMolinoTn
+        '
+        Me.TitMolinoTn.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.TitMolinoTn.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.TitMolinoTn.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
+        Me.TitMolinoTn.Margin = New System.Windows.Forms.Padding(0)
+        Me.TitMolinoTn.Text = "En toneladas:"
+        Me.TitMolinoTn.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
+        Me.TitMolinoTn.Name = "TitMolinoTn"
+        '
+        'LblMolinoTn
+        '
+        Me.LblMolinoTn.AutoSize = True
+        Me.LblMolinoTn.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.LblMolinoTn.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.LblMolinoTn.ForeColor = System.Drawing.Color.Black
+        Me.LblMolinoTn.Margin = New System.Windows.Forms.Padding(0)
+        Me.LblMolinoTn.Text = "0"
+        Me.LblMolinoTn.TextAlign = System.Drawing.ContentAlignment.MiddleRight
+        Me.LblMolinoTn.Name = "LblMolinoTn"
+        '
+        'TitOtroAlimento
+        '
+        Me.TitOtroAlimento.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.TitOtroAlimento.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.TitOtroAlimento.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
+        Me.TitOtroAlimento.Margin = New System.Windows.Forms.Padding(0)
+        Me.TitOtroAlimento.Text = "Distribuido que no es del molino:"
+        Me.TitOtroAlimento.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
+        Me.TitOtroAlimento.Name = "TitOtroAlimento"
+        '
+        'LblOtroAlimento
+        '
+        Me.LblOtroAlimento.AutoSize = True
+        Me.LblOtroAlimento.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.LblOtroAlimento.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.LblOtroAlimento.ForeColor = System.Drawing.Color.Black
+        Me.LblOtroAlimento.Margin = New System.Windows.Forms.Padding(0)
+        Me.LblOtroAlimento.Text = "0"
+        Me.LblOtroAlimento.TextAlign = System.Drawing.ContentAlignment.MiddleRight
+        Me.LblOtroAlimento.Name = "LblOtroAlimento"
+        '
+        'TablaMolino
+        '
+        Me.TablaMolino.ColumnCount = 2
+        Me.TablaMolino.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100.0!))
+        Me.TablaMolino.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle())
+        Me.TablaMolino.Controls.Add(Me.TitMolino, 0, 0)
+        Me.TablaMolino.Controls.Add(Me.LblMolino, 1, 0)
+        Me.TablaMolino.Controls.Add(Me.TitMolinoTn, 0, 1)
+        Me.TablaMolino.Controls.Add(Me.LblMolinoTn, 1, 1)
+        Me.TablaMolino.Controls.Add(Me.TitOtroAlimento, 0, 2)
+        Me.TablaMolino.Controls.Add(Me.LblOtroAlimento, 1, 2)
+        Me.TablaMolino.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.TablaMolino.Padding = New System.Windows.Forms.Padding(8, 0, 8, 2)
+        Me.TablaMolino.RowCount = 4
+        Me.TablaMolino.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 30.0!))
+        Me.TablaMolino.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 22.0!))
+        Me.TablaMolino.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 22.0!))
+        Me.TablaMolino.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100.0!))
+        Me.TablaMolino.Name = "TablaMolino"
+        '
+        'TituloMolino
+        '
+        Me.TituloMolino.Dock = System.Windows.Forms.DockStyle.Top
+        Me.TituloMolino.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.TituloMolino.ForeColor = System.Drawing.Color.FromArgb(CType(CType(42, Byte), Integer), CType(CType(120, Byte), Integer), CType(CType(214, Byte), Integer))
+        Me.TituloMolino.Padding = New System.Windows.Forms.Padding(6, 0, 0, 0)
+        Me.TituloMolino.Size = New System.Drawing.Size(280, 24)
+        Me.TituloMolino.Text = "TOTAL MOLINO"
+        Me.TituloMolino.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
+        Me.TituloMolino.Name = "TituloMolino"
+        '
+        'FranjaMolino
+        '
+        Me.FranjaMolino.BackColor = System.Drawing.Color.FromArgb(CType(CType(42, Byte), Integer), CType(CType(120, Byte), Integer), CType(CType(214, Byte), Integer))
+        Me.FranjaMolino.Dock = System.Windows.Forms.DockStyle.Top
+        Me.FranjaMolino.Size = New System.Drawing.Size(280, 4)
+        Me.FranjaMolino.Name = "FranjaMolino"
+        '
+        'TarjetaMolino
+        '
+        Me.TarjetaMolino.Controls.Add(Me.TablaMolino)
+        Me.TarjetaMolino.Controls.Add(Me.TituloMolino)
+        Me.TarjetaMolino.Controls.Add(Me.FranjaMolino)
+        Me.TarjetaMolino.BackColor = System.Drawing.Color.White
+        Me.TarjetaMolino.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.TarjetaMolino.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.TarjetaMolino.Margin = New System.Windows.Forms.Padding(4)
+        Me.TarjetaMolino.Name = "TarjetaMolino"
+        '
+        'TitDiferencia
+        '
+        Me.TitDiferencia.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.TitDiferencia.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.TitDiferencia.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
+        Me.TitDiferencia.Margin = New System.Windows.Forms.Padding(0)
+        Me.TitDiferencia.Text = "Total Molino - Total Período:"
+        Me.TitDiferencia.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
+        Me.TitDiferencia.Name = "TitDiferencia"
+        '
+        'LblDiferencia
+        '
+        Me.LblDiferencia.AutoSize = True
+        Me.LblDiferencia.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.LblDiferencia.Font = New System.Drawing.Font("Verdana", 13.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.LblDiferencia.ForeColor = System.Drawing.Color.FromArgb(CType(CType(214, Byte), Integer), CType(CType(110, Byte), Integer), CType(CType(0, Byte), Integer))
+        Me.LblDiferencia.Margin = New System.Windows.Forms.Padding(0)
+        Me.LblDiferencia.Text = "0"
+        Me.LblDiferencia.TextAlign = System.Drawing.ContentAlignment.MiddleRight
+        Me.LblDiferencia.Name = "LblDiferencia"
+        '
+        'TitPorcentaje
+        '
+        Me.TitPorcentaje.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.TitPorcentaje.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.TitPorcentaje.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
+        Me.TitPorcentaje.Margin = New System.Windows.Forms.Padding(0)
+        Me.TitPorcentaje.Text = "% distribuido de lo recibido:"
+        Me.TitPorcentaje.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
+        Me.TitPorcentaje.Name = "TitPorcentaje"
+        '
+        'LblPorcentaje
+        '
+        Me.LblPorcentaje.AutoSize = True
+        Me.LblPorcentaje.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.LblPorcentaje.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.LblPorcentaje.ForeColor = System.Drawing.Color.Black
+        Me.LblPorcentaje.Margin = New System.Windows.Forms.Padding(0)
+        Me.LblPorcentaje.Text = "0"
+        Me.LblPorcentaje.TextAlign = System.Drawing.ContentAlignment.MiddleRight
+        Me.LblPorcentaje.Name = "LblPorcentaje"
+        '
+        'TitExceso
+        '
+        Me.TitExceso.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.TitExceso.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.TitExceso.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
+        Me.TitExceso.Margin = New System.Windows.Forms.Padding(0)
+        Me.TitExceso.Text = "Raciones con más distribuido:"
+        Me.TitExceso.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
+        Me.TitExceso.Name = "TitExceso"
+        '
+        'LblExceso
+        '
+        Me.LblExceso.AutoSize = True
+        Me.LblExceso.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.LblExceso.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.LblExceso.ForeColor = System.Drawing.Color.Black
+        Me.LblExceso.Margin = New System.Windows.Forms.Padding(0)
+        Me.LblExceso.Text = "0"
+        Me.LblExceso.TextAlign = System.Drawing.ContentAlignment.MiddleRight
+        Me.LblExceso.Name = "LblExceso"
+        '
+        'TablaDiferencia
+        '
+        Me.TablaDiferencia.ColumnCount = 2
+        Me.TablaDiferencia.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 100.0!))
+        Me.TablaDiferencia.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle())
+        Me.TablaDiferencia.Controls.Add(Me.TitDiferencia, 0, 0)
+        Me.TablaDiferencia.Controls.Add(Me.LblDiferencia, 1, 0)
+        Me.TablaDiferencia.Controls.Add(Me.TitPorcentaje, 0, 1)
+        Me.TablaDiferencia.Controls.Add(Me.LblPorcentaje, 1, 1)
+        Me.TablaDiferencia.Controls.Add(Me.TitExceso, 0, 2)
+        Me.TablaDiferencia.Controls.Add(Me.LblExceso, 1, 2)
+        Me.TablaDiferencia.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.TablaDiferencia.Padding = New System.Windows.Forms.Padding(8, 0, 8, 2)
+        Me.TablaDiferencia.RowCount = 4
+        Me.TablaDiferencia.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 30.0!))
+        Me.TablaDiferencia.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 22.0!))
+        Me.TablaDiferencia.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 22.0!))
+        Me.TablaDiferencia.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100.0!))
+        Me.TablaDiferencia.Name = "TablaDiferencia"
+        '
+        'TituloDiferencia
+        '
+        Me.TituloDiferencia.Dock = System.Windows.Forms.DockStyle.Top
+        Me.TituloDiferencia.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.TituloDiferencia.ForeColor = System.Drawing.Color.FromArgb(CType(CType(214, Byte), Integer), CType(CType(110, Byte), Integer), CType(CType(0, Byte), Integer))
+        Me.TituloDiferencia.Padding = New System.Windows.Forms.Padding(6, 0, 0, 0)
+        Me.TituloDiferencia.Size = New System.Drawing.Size(280, 24)
+        Me.TituloDiferencia.Text = "DIFERENCIA"
+        Me.TituloDiferencia.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
+        Me.TituloDiferencia.Name = "TituloDiferencia"
+        '
+        'FranjaDiferencia
+        '
+        Me.FranjaDiferencia.BackColor = System.Drawing.Color.FromArgb(CType(CType(214, Byte), Integer), CType(CType(110, Byte), Integer), CType(CType(0, Byte), Integer))
+        Me.FranjaDiferencia.Dock = System.Windows.Forms.DockStyle.Top
+        Me.FranjaDiferencia.Size = New System.Drawing.Size(280, 4)
+        Me.FranjaDiferencia.Name = "FranjaDiferencia"
+        '
+        'TarjetaDiferencia
+        '
+        Me.TarjetaDiferencia.Controls.Add(Me.TablaDiferencia)
+        Me.TarjetaDiferencia.Controls.Add(Me.TituloDiferencia)
+        Me.TarjetaDiferencia.Controls.Add(Me.FranjaDiferencia)
+        Me.TarjetaDiferencia.BackColor = System.Drawing.Color.White
+        Me.TarjetaDiferencia.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.TarjetaDiferencia.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.TarjetaDiferencia.Margin = New System.Windows.Forms.Padding(4)
+        Me.TarjetaDiferencia.Name = "TarjetaDiferencia"
+        '
+        'TablaTarjetas
+        '
+        Me.TablaTarjetas.ColumnCount = 3
+        Me.TablaTarjetas.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 33.33!))
+        Me.TablaTarjetas.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 33.33!))
+        Me.TablaTarjetas.ColumnStyles.Add(New System.Windows.Forms.ColumnStyle(System.Windows.Forms.SizeType.Percent, 33.33!))
+        Me.TablaTarjetas.Controls.Add(Me.TarjetaPeriodo, 0, 0)
+        Me.TablaTarjetas.Controls.Add(Me.TarjetaMolino, 1, 0)
+        Me.TablaTarjetas.Controls.Add(Me.TarjetaDiferencia, 2, 0)
+        Me.TablaTarjetas.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.TablaTarjetas.Padding = New System.Windows.Forms.Padding(6, 0, 6, 4)
+        Me.TablaTarjetas.RowCount = 1
+        Me.TablaTarjetas.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100.0!))
+        Me.TablaTarjetas.TabIndex = 1
+        Me.TablaTarjetas.Name = "TablaTarjetas"
+        '
+        'LblNota
+        '
+        Me.LblNota.Dock = System.Windows.Forms.DockStyle.Bottom
+        Me.LblNota.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.LblNota.ForeColor = System.Drawing.Color.Black
+        Me.LblNota.Padding = New System.Windows.Forms.Padding(10, 0, 0, 0)
+        Me.LblNota.Size = New System.Drawing.Size(1284, 26)
+        Me.LblNota.Text = "Total Período = alimento distribuido a los cerdos entre las dos fechas.   Total Molino = alimento recepcionado de los pedidos de esas fechas.   Diferencia = Total Molino - Total Período."
+        Me.LblNota.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
+        Me.LblNota.Name = "LblNota"
+        '
+        'Panel2
+        '
+        Me.Panel2.Controls.Add(Me.TablaTarjetas)
+        Me.Panel2.Controls.Add(Me.LblNota)
+        Me.Panel2.Controls.Add(Me.PanelEncabezado)
+        Me.Panel2.BackColor = System.Drawing.Color.FromArgb(CType(CType(242, Byte), Integer), CType(CType(242, Byte), Integer), CType(CType(233, Byte), Integer))
+        Me.Panel2.Dock = System.Windows.Forms.DockStyle.Top
+        Me.Panel2.Size = New System.Drawing.Size(1284, 202)
+        Me.Panel2.TabIndex = 0
+        Me.Panel2.Name = "Panel2"
+        '
+        'DtgListadoConsumoALimento
+        '
+        Me.DtgListadoConsumoALimento.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.DtgListadoConsumoALimento.TabIndex = 0
+        Me.DtgListadoConsumoALimento.Name = "DtgListadoConsumoALimento"
+        '
+        'LblTituloRacion
+        '
+        Me.LblTituloRacion.BackColor = System.Drawing.Color.FromArgb(CType(CType(242, Byte), Integer), CType(CType(242, Byte), Integer), CType(CType(233, Byte), Integer))
+        Me.LblTituloRacion.Dock = System.Windows.Forms.DockStyle.Top
+        Me.LblTituloRacion.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.LblTituloRacion.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
+        Me.LblTituloRacion.Padding = New System.Windows.Forms.Padding(8, 0, 0, 0)
+        Me.LblTituloRacion.Size = New System.Drawing.Size(600, 28)
+        Me.LblTituloRacion.Text = "POR RACIÓN (KG)"
+        Me.LblTituloRacion.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
+        Me.LblTituloRacion.Name = "LblTituloRacion"
+        '
+        'DtgListado
+        '
+        Me.DtgListado.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.DtgListado.TabIndex = 0
+        Me.DtgListado.Name = "DtgListado"
+        '
+        'LblTituloDetalle
+        '
+        Me.LblTituloDetalle.BackColor = System.Drawing.Color.FromArgb(CType(CType(242, Byte), Integer), CType(CType(242, Byte), Integer), CType(CType(233, Byte), Integer))
+        Me.LblTituloDetalle.Dock = System.Windows.Forms.DockStyle.Top
+        Me.LblTituloDetalle.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+        Me.LblTituloDetalle.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
+        Me.LblTituloDetalle.Padding = New System.Windows.Forms.Padding(8, 0, 0, 0)
+        Me.LblTituloDetalle.Size = New System.Drawing.Size(600, 28)
+        Me.LblTituloDetalle.Text = "DETALLE POR LOTE  -  abre el [+] para ver sus raciones"
+        Me.LblTituloDetalle.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
+        Me.LblTituloDetalle.Name = "LblTituloDetalle"
+        '
+        'Division
+        '
+        Me.Division.Dock = System.Windows.Forms.DockStyle.Fill
+        Me.Division.Size = New System.Drawing.Size(1284, 461)
+        Me.Division.Panel1.Controls.Add(Me.DtgListadoConsumoALimento)
+        Me.Division.Panel1.Controls.Add(Me.LblTituloRacion)
+        Me.Division.Panel2.Controls.Add(Me.DtgListado)
+        Me.Division.Panel2.Controls.Add(Me.LblTituloDetalle)
+        Me.Division.SplitterDistance = 700
+        Me.Division.SplitterWidth = 6
+        Me.Division.TabIndex = 1
+        Me.Division.Name = "Division"
+        '
+        'Ptbx_Cargando
+        '
+        Me.Ptbx_Cargando.Anchor = System.Windows.Forms.AnchorStyles.None
+        Me.Ptbx_Cargando.Image = Global.Formularios.My.Resources.Resources.loader
+        Me.Ptbx_Cargando.Location = New System.Drawing.Point(621, 390)
+        Me.Ptbx_Cargando.Size = New System.Drawing.Size(43, 37)
+        Me.Ptbx_Cargando.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage
+        Me.Ptbx_Cargando.TabStop = False
+        Me.Ptbx_Cargando.Visible = False
+        Me.Ptbx_Cargando.Name = "Ptbx_Cargando"
+        '
+        'BackgroundWorker1
+        '
+        '
+        'Ayuda
+        '
+        Me.Ayuda.AutoPopDelay = 20000
+        Me.Ayuda.InitialDelay = 250
+        Me.Ayuda.ReshowDelay = 100
         '
         'FrmReporteAlimentoReproduccion
         '
-        Me.AutoScaleDimensions = New System.Drawing.SizeF(9.0!, 20.0!)
+        Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.ClientSize = New System.Drawing.Size(983, 995)
-        Me.Controls.Add(Me.Panel1)
-        Me.MaximizeBox = False
+        Me.ClientSize = New System.Drawing.Size(1284, 701)
+        Me.Controls.Add(Me.Ptbx_Cargando)
+        Me.Controls.Add(Me.Division)
+        Me.Controls.Add(Me.Panel2)
+        Me.Controls.Add(Me.ToolStrip1)
         Me.MinimizeBox = False
         Me.Name = "FrmReporteAlimentoReproduccion"
         Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen
-        Me.Text = "REPORTE DE ALIMENTO"
-        Me.Panel1.ResumeLayout(False)
-        Me.Panel1.PerformLayout()
-        Me.GroupBox2.ResumeLayout(False)
-        CType(Me.Ptbx_Cargando, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Me.DtgListado, System.ComponentModel.ISupportInitialize).EndInit()
-        Me.GroupBox3.ResumeLayout(False)
+        Me.Text = "REPORTE DE ALIMENTO DISTRIBUIDO - REPRODUCCIÓN"
+        Me.Division.Panel1.ResumeLayout(False)
+        Me.Division.Panel2.ResumeLayout(False)
+        CType(Me.cmbArea, System.ComponentModel.ISupportInitialize).EndInit()
         CType(Me.DtgListadoConsumoALimento, System.ComponentModel.ISupportInitialize).EndInit()
-        Me.GroupBox1.ResumeLayout(False)
-        Me.GroupBox1.PerformLayout()
+        CType(Me.DtgListado, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.Division, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.Ptbx_Cargando, System.ComponentModel.ISupportInitialize).EndInit()
         Me.ToolStrip1.ResumeLayout(False)
         Me.ToolStrip1.PerformLayout()
-        CType(Me.cmbArea, System.ComponentModel.ISupportInitialize).EndInit()
+        Me.GrupoArea.ResumeLayout(False)
+        Me.GrupoArea.PerformLayout()
+        Me.GrupoFiltros.ResumeLayout(False)
+        Me.GrupoFiltros.PerformLayout()
+        Me.PanelAyuda.ResumeLayout(False)
+        Me.PanelAyuda.PerformLayout()
+        Me.PanelEncabezado.ResumeLayout(False)
+        Me.PanelEncabezado.PerformLayout()
+        Me.TablaPeriodo.ResumeLayout(False)
+        Me.TablaPeriodo.PerformLayout()
+        Me.TarjetaPeriodo.ResumeLayout(False)
+        Me.TarjetaPeriodo.PerformLayout()
+        Me.TablaMolino.ResumeLayout(False)
+        Me.TablaMolino.PerformLayout()
+        Me.TarjetaMolino.ResumeLayout(False)
+        Me.TarjetaMolino.PerformLayout()
+        Me.TablaDiferencia.ResumeLayout(False)
+        Me.TablaDiferencia.PerformLayout()
+        Me.TarjetaDiferencia.ResumeLayout(False)
+        Me.TarjetaDiferencia.PerformLayout()
+        Me.TablaTarjetas.ResumeLayout(False)
+        Me.TablaTarjetas.PerformLayout()
+        Me.Panel2.ResumeLayout(False)
+        Me.Panel2.PerformLayout()
+        Me.Division.ResumeLayout(False)
         Me.ResumeLayout(False)
+        Me.PerformLayout()
 
     End Sub
 
-    Friend WithEvents Panel1 As Panel
-    Friend WithEvents GroupBox1 As GroupBox
-    Friend WithEvents btnBuscar As Button
-    Friend WithEvents ToolStrip1 As ToolStrip
-    Friend WithEvents BtnExportar As ToolStripButton
-    Friend WithEvents btncerrar As ToolStripButton
-    Friend WithEvents DtpFechaDesde As DateTimePicker
-    Friend WithEvents Label7 As Label
-    Friend WithEvents Label9 As Label
-    Friend WithEvents DtpFechaHasta As DateTimePicker
-    Friend WithEvents GroupBox2 As GroupBox
-    Friend WithEvents Ptbx_Cargando As PictureBox
-    Friend WithEvents DtgListado As Infragistics.Win.UltraWinGrid.UltraGrid
-    Friend WithEvents GroupBox3 As GroupBox
-    Friend WithEvents DtgListadoConsumoALimento As Infragistics.Win.UltraWinGrid.UltraGrid
-    Friend WithEvents BackgroundWorker1 As System.ComponentModel.BackgroundWorker
-    Friend WithEvents Label1 As Label
-    Friend WithEvents CmbModalidad As ComboBox
+    Friend WithEvents BtnExportarRaciones As System.Windows.Forms.ToolStripButton
+    Friend WithEvents BtnExportar As System.Windows.Forms.ToolStripButton
+    Friend WithEvents btncerrar As System.Windows.Forms.ToolStripButton
+    Friend WithEvents ToolStrip1 As System.Windows.Forms.ToolStrip
+    Friend WithEvents Label1 As System.Windows.Forms.Label
+    Friend WithEvents CmbModalidad As System.Windows.Forms.ComboBox
+    Friend WithEvents Label7 As System.Windows.Forms.Label
+    Friend WithEvents DtpFechaDesde As System.Windows.Forms.DateTimePicker
+    Friend WithEvents Label9 As System.Windows.Forms.Label
+    Friend WithEvents DtpFechaHasta As System.Windows.Forms.DateTimePicker
+    Friend WithEvents CbxOmitirArea As System.Windows.Forms.CheckBox
+    Friend WithEvents LblArea As System.Windows.Forms.Label
     Friend WithEvents cmbArea As Infragistics.Win.UltraWinGrid.UltraCombo
-    Friend WithEvents LblArea As Label
-    Friend WithEvents CbxOmitirArea As CheckBox
+    Friend WithEvents GrupoArea As System.Windows.Forms.FlowLayoutPanel
+    Friend WithEvents btnBuscar As System.Windows.Forms.Button
+    Friend WithEvents GrupoFiltros As System.Windows.Forms.FlowLayoutPanel
+    Friend WithEvents BtnConsulta As System.Windows.Forms.Button
+    Friend WithEvents PanelAyuda As System.Windows.Forms.FlowLayoutPanel
+    Friend WithEvents PanelEncabezado As System.Windows.Forms.Panel
+    Friend WithEvents TitPeriodo As System.Windows.Forms.Label
+    Friend WithEvents LblPeriodo As System.Windows.Forms.Label
+    Friend WithEvents TitPeriodoTn As System.Windows.Forms.Label
+    Friend WithEvents LblPeriodoTn As System.Windows.Forms.Label
+    Friend WithEvents TitSinDetalle As System.Windows.Forms.Label
+    Friend WithEvents LblSinDetalle As System.Windows.Forms.Label
+    Friend WithEvents TablaPeriodo As System.Windows.Forms.TableLayoutPanel
+    Friend WithEvents TituloPeriodo As System.Windows.Forms.Label
+    Friend WithEvents FranjaPeriodo As System.Windows.Forms.Panel
+    Friend WithEvents TarjetaPeriodo As System.Windows.Forms.Panel
+    Friend WithEvents TitMolino As System.Windows.Forms.Label
+    Friend WithEvents LblMolino As System.Windows.Forms.Label
+    Friend WithEvents TitMolinoTn As System.Windows.Forms.Label
+    Friend WithEvents LblMolinoTn As System.Windows.Forms.Label
+    Friend WithEvents TitOtroAlimento As System.Windows.Forms.Label
+    Friend WithEvents LblOtroAlimento As System.Windows.Forms.Label
+    Friend WithEvents TablaMolino As System.Windows.Forms.TableLayoutPanel
+    Friend WithEvents TituloMolino As System.Windows.Forms.Label
+    Friend WithEvents FranjaMolino As System.Windows.Forms.Panel
+    Friend WithEvents TarjetaMolino As System.Windows.Forms.Panel
+    Friend WithEvents TitDiferencia As System.Windows.Forms.Label
+    Friend WithEvents LblDiferencia As System.Windows.Forms.Label
+    Friend WithEvents TitPorcentaje As System.Windows.Forms.Label
+    Friend WithEvents LblPorcentaje As System.Windows.Forms.Label
+    Friend WithEvents TitExceso As System.Windows.Forms.Label
+    Friend WithEvents LblExceso As System.Windows.Forms.Label
+    Friend WithEvents TablaDiferencia As System.Windows.Forms.TableLayoutPanel
+    Friend WithEvents TituloDiferencia As System.Windows.Forms.Label
+    Friend WithEvents FranjaDiferencia As System.Windows.Forms.Panel
+    Friend WithEvents TarjetaDiferencia As System.Windows.Forms.Panel
+    Friend WithEvents TablaTarjetas As System.Windows.Forms.TableLayoutPanel
+    Friend WithEvents LblNota As System.Windows.Forms.Label
+    Friend WithEvents Panel2 As System.Windows.Forms.Panel
+    Friend WithEvents DtgListadoConsumoALimento As Infragistics.Win.UltraWinGrid.UltraGrid
+    Friend WithEvents LblTituloRacion As System.Windows.Forms.Label
+    Friend WithEvents DtgListado As Infragistics.Win.UltraWinGrid.UltraGrid
+    Friend WithEvents LblTituloDetalle As System.Windows.Forms.Label
+    Friend WithEvents Division As System.Windows.Forms.SplitContainer
+    Friend WithEvents Ptbx_Cargando As System.Windows.Forms.PictureBox
+    Friend WithEvents BackgroundWorker1 As System.ComponentModel.BackgroundWorker
+    Friend WithEvents Ayuda As System.Windows.Forms.ToolTip
 End Class

@@ -128,6 +128,7 @@ Partial Class FrmReporteAnimalesPlantel
         Me.BtnExportar.Margin = New System.Windows.Forms.Padding(5)
         Me.BtnExportar.Name = "BtnExportar"
         Me.BtnExportar.Padding = New System.Windows.Forms.Padding(2)
+        Me.BtnExportar.Size = New System.Drawing.Size(125, 30)
         Me.BtnExportar.Text = "Exportar"
         '
         'btnSalir
@@ -139,19 +140,20 @@ Partial Class FrmReporteAnimalesPlantel
         Me.btnSalir.Margin = New System.Windows.Forms.Padding(5)
         Me.btnSalir.Name = "btnSalir"
         Me.btnSalir.Padding = New System.Windows.Forms.Padding(2)
+        Me.btnSalir.Size = New System.Drawing.Size(84, 30)
         Me.btnSalir.Text = "Salir"
         '
         'ToolStrip1
         '
         Me.ToolStrip1.BackColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
-        Me.ToolStrip1.Dock = System.Windows.Forms.DockStyle.Top
         Me.ToolStrip1.GripStyle = System.Windows.Forms.ToolStripGripStyle.Hidden
         Me.ToolStrip1.ImageScalingSize = New System.Drawing.Size(20, 20)
         Me.ToolStrip1.Items.AddRange(New System.Windows.Forms.ToolStripItem() {Me.BtnExportar, Me.btnSalir})
         Me.ToolStrip1.Location = New System.Drawing.Point(0, 0)
-        Me.ToolStrip1.Size = New System.Drawing.Size(1484, 38)
-        Me.ToolStrip1.TabIndex = 3
         Me.ToolStrip1.Name = "ToolStrip1"
+        Me.ToolStrip1.Padding = New System.Windows.Forms.Padding(0, 0, 3, 0)
+        Me.ToolStrip1.Size = New System.Drawing.Size(2226, 40)
+        Me.ToolStrip1.TabIndex = 3
         '
         'LblCampaña
         '
@@ -159,9 +161,12 @@ Partial Class FrmReporteAnimalesPlantel
         Me.LblCampaña.AutoSize = True
         Me.LblCampaña.Font = New System.Drawing.Font("Verdana", 14.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.LblCampaña.ForeColor = System.Drawing.Color.FromArgb(CType(CType(230, Byte), Integer), CType(CType(110, Byte), Integer), CType(CType(0, Byte), Integer))
-        Me.LblCampaña.Margin = New System.Windows.Forms.Padding(14, 12, 24, 0)
-        Me.LblCampaña.Text = "-"
+        Me.LblCampaña.Location = New System.Drawing.Point(21, 18)
+        Me.LblCampaña.Margin = New System.Windows.Forms.Padding(21, 18, 36, 0)
         Me.LblCampaña.Name = "LblCampaña"
+        Me.LblCampaña.Size = New System.Drawing.Size(28, 34)
+        Me.LblCampaña.TabIndex = 0
+        Me.LblCampaña.Text = "-"
         '
         'Label3
         '
@@ -169,9 +174,12 @@ Partial Class FrmReporteAnimalesPlantel
         Me.Label3.AutoSize = True
         Me.Label3.Font = New System.Drawing.Font("Verdana", 10.5!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label3.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
-        Me.Label3.Margin = New System.Windows.Forms.Padding(0, 16, 4, 0)
-        Me.Label3.Text = "DISPONIBLES PARA VENTA :"
+        Me.Label3.Location = New System.Drawing.Point(85, 26)
+        Me.Label3.Margin = New System.Windows.Forms.Padding(0, 25, 6, 0)
         Me.Label3.Name = "Label3"
+        Me.Label3.Size = New System.Drawing.Size(312, 25)
+        Me.Label3.TabIndex = 1
+        Me.Label3.Text = "DISPONIBLES PARA VENTA :"
         '
         'LblTotalAnimales
         '
@@ -179,9 +187,12 @@ Partial Class FrmReporteAnimalesPlantel
         Me.LblTotalAnimales.AutoSize = True
         Me.LblTotalAnimales.Font = New System.Drawing.Font("Verdana", 14.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.LblTotalAnimales.ForeColor = System.Drawing.Color.Black
-        Me.LblTotalAnimales.Margin = New System.Windows.Forms.Padding(0, 12, 24, 0)
-        Me.LblTotalAnimales.Text = "0"
+        Me.LblTotalAnimales.Location = New System.Drawing.Point(403, 18)
+        Me.LblTotalAnimales.Margin = New System.Windows.Forms.Padding(0, 18, 36, 0)
         Me.LblTotalAnimales.Name = "LblTotalAnimales"
+        Me.LblTotalAnimales.Size = New System.Drawing.Size(35, 34)
+        Me.LblTotalAnimales.TabIndex = 2
+        Me.LblTotalAnimales.Text = "0"
         '
         'Label4
         '
@@ -189,9 +200,12 @@ Partial Class FrmReporteAnimalesPlantel
         Me.Label4.AutoSize = True
         Me.Label4.Font = New System.Drawing.Font("Verdana", 10.5!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label4.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
-        Me.Label4.Margin = New System.Windows.Forms.Padding(0, 16, 4, 0)
-        Me.Label4.Text = "CANT. APROX. VENTAS X SEMANA :"
+        Me.Label4.Location = New System.Drawing.Point(474, 26)
+        Me.Label4.Margin = New System.Windows.Forms.Padding(0, 25, 6, 0)
         Me.Label4.Name = "Label4"
+        Me.Label4.Size = New System.Drawing.Size(387, 25)
+        Me.Label4.TabIndex = 3
+        Me.Label4.Text = "CANT. APROX. VENTAS X SEMANA :"
         '
         'LblAproxVentaSemana
         '
@@ -199,9 +213,12 @@ Partial Class FrmReporteAnimalesPlantel
         Me.LblAproxVentaSemana.AutoSize = True
         Me.LblAproxVentaSemana.Font = New System.Drawing.Font("Verdana", 14.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.LblAproxVentaSemana.ForeColor = System.Drawing.Color.Black
-        Me.LblAproxVentaSemana.Margin = New System.Windows.Forms.Padding(0, 12, 0, 0)
-        Me.LblAproxVentaSemana.Text = "0"
+        Me.LblAproxVentaSemana.Location = New System.Drawing.Point(867, 18)
+        Me.LblAproxVentaSemana.Margin = New System.Windows.Forms.Padding(0, 18, 0, 0)
         Me.LblAproxVentaSemana.Name = "LblAproxVentaSemana"
+        Me.LblAproxVentaSemana.Size = New System.Drawing.Size(35, 34)
+        Me.LblAproxVentaSemana.TabIndex = 4
+        Me.LblAproxVentaSemana.Text = "0"
         '
         'PanelTitulo
         '
@@ -211,8 +228,12 @@ Partial Class FrmReporteAnimalesPlantel
         Me.PanelTitulo.Controls.Add(Me.Label4)
         Me.PanelTitulo.Controls.Add(Me.LblAproxVentaSemana)
         Me.PanelTitulo.Dock = System.Windows.Forms.DockStyle.Fill
-        Me.PanelTitulo.WrapContents = False
+        Me.PanelTitulo.Location = New System.Drawing.Point(0, 0)
+        Me.PanelTitulo.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
         Me.PanelTitulo.Name = "PanelTitulo"
+        Me.PanelTitulo.Size = New System.Drawing.Size(1583, 80)
+        Me.PanelTitulo.TabIndex = 0
+        Me.PanelTitulo.WrapContents = False
         '
         'LblVer
         '
@@ -220,9 +241,12 @@ Partial Class FrmReporteAnimalesPlantel
         Me.LblVer.AutoSize = True
         Me.LblVer.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.LblVer.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
-        Me.LblVer.Margin = New System.Windows.Forms.Padding(0, 18, 4, 0)
-        Me.LblVer.Text = "Ver :"
+        Me.LblVer.Location = New System.Drawing.Point(0, 36)
+        Me.LblVer.Margin = New System.Windows.Forms.Padding(0, 28, 6, 0)
         Me.LblVer.Name = "LblVer"
+        Me.LblVer.Size = New System.Drawing.Size(58, 22)
+        Me.LblVer.TabIndex = 0
+        Me.LblVer.Text = "Ver :"
         '
         'RtnGeneral
         '
@@ -230,13 +254,14 @@ Partial Class FrmReporteAnimalesPlantel
         Me.RtnGeneral.Cursor = System.Windows.Forms.Cursors.Hand
         Me.RtnGeneral.FlatStyle = System.Windows.Forms.FlatStyle.Flat
         Me.RtnGeneral.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.RtnGeneral.Margin = New System.Windows.Forms.Padding(0, 10, 0, 0)
-        Me.RtnGeneral.Size = New System.Drawing.Size(90, 30)
+        Me.RtnGeneral.Location = New System.Drawing.Point(64, 15)
+        Me.RtnGeneral.Margin = New System.Windows.Forms.Padding(0, 15, 0, 0)
+        Me.RtnGeneral.Name = "RtnGeneral"
+        Me.RtnGeneral.Size = New System.Drawing.Size(135, 46)
         Me.RtnGeneral.TabIndex = 0
         Me.RtnGeneral.Text = "General"
         Me.RtnGeneral.TextAlign = System.Drawing.ContentAlignment.MiddleCenter
         Me.RtnGeneral.UseVisualStyleBackColor = False
-        Me.RtnGeneral.Name = "RtnGeneral"
         '
         'RtnMortalidad
         '
@@ -244,13 +269,14 @@ Partial Class FrmReporteAnimalesPlantel
         Me.RtnMortalidad.Cursor = System.Windows.Forms.Cursors.Hand
         Me.RtnMortalidad.FlatStyle = System.Windows.Forms.FlatStyle.Flat
         Me.RtnMortalidad.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.RtnMortalidad.Margin = New System.Windows.Forms.Padding(0, 10, 0, 0)
-        Me.RtnMortalidad.Size = New System.Drawing.Size(90, 30)
+        Me.RtnMortalidad.Location = New System.Drawing.Point(199, 15)
+        Me.RtnMortalidad.Margin = New System.Windows.Forms.Padding(0, 15, 0, 0)
+        Me.RtnMortalidad.Name = "RtnMortalidad"
+        Me.RtnMortalidad.Size = New System.Drawing.Size(135, 46)
         Me.RtnMortalidad.TabIndex = 1
         Me.RtnMortalidad.Text = "Mortalidad"
         Me.RtnMortalidad.TextAlign = System.Drawing.ContentAlignment.MiddleCenter
         Me.RtnMortalidad.UseVisualStyleBackColor = False
-        Me.RtnMortalidad.Name = "RtnMortalidad"
         '
         'BtnConsulta
         '
@@ -259,14 +285,15 @@ Partial Class FrmReporteAnimalesPlantel
         Me.BtnConsulta.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
         Me.BtnConsulta.Image = Global.Formularios.My.Resources.Resources.boton_de_informacion
         Me.BtnConsulta.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft
-        Me.BtnConsulta.Margin = New System.Windows.Forms.Padding(20, 7, 8, 0)
-        Me.BtnConsulta.Padding = New System.Windows.Forms.Padding(4, 0, 4, 0)
-        Me.BtnConsulta.Size = New System.Drawing.Size(178, 36)
+        Me.BtnConsulta.Location = New System.Drawing.Point(364, 11)
+        Me.BtnConsulta.Margin = New System.Windows.Forms.Padding(30, 11, 12, 0)
+        Me.BtnConsulta.Name = "BtnConsulta"
+        Me.BtnConsulta.Padding = New System.Windows.Forms.Padding(6, 0, 6, 0)
+        Me.BtnConsulta.Size = New System.Drawing.Size(267, 55)
         Me.BtnConsulta.TabIndex = 2
         Me.BtnConsulta.Text = "¿Cómo se calcula?"
         Me.BtnConsulta.TextAlign = System.Drawing.ContentAlignment.MiddleRight
         Me.BtnConsulta.UseVisualStyleBackColor = True
-        Me.BtnConsulta.Name = "BtnConsulta"
         '
         'PanelVista
         '
@@ -276,27 +303,36 @@ Partial Class FrmReporteAnimalesPlantel
         Me.PanelVista.Controls.Add(Me.RtnMortalidad)
         Me.PanelVista.Controls.Add(Me.BtnConsulta)
         Me.PanelVista.Dock = System.Windows.Forms.DockStyle.Right
-        Me.PanelVista.WrapContents = False
+        Me.PanelVista.Location = New System.Drawing.Point(1583, 0)
+        Me.PanelVista.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
         Me.PanelVista.Name = "PanelVista"
+        Me.PanelVista.Size = New System.Drawing.Size(643, 80)
+        Me.PanelVista.TabIndex = 1
+        Me.PanelVista.WrapContents = False
         '
         'PanelEncabezado
         '
         Me.PanelEncabezado.Controls.Add(Me.PanelTitulo)
         Me.PanelEncabezado.Controls.Add(Me.PanelVista)
         Me.PanelEncabezado.Dock = System.Windows.Forms.DockStyle.Top
-        Me.PanelEncabezado.Size = New System.Drawing.Size(1484, 52)
-        Me.PanelEncabezado.TabIndex = 0
+        Me.PanelEncabezado.Location = New System.Drawing.Point(0, 0)
+        Me.PanelEncabezado.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
         Me.PanelEncabezado.Name = "PanelEncabezado"
+        Me.PanelEncabezado.Size = New System.Drawing.Size(2226, 80)
+        Me.PanelEncabezado.TabIndex = 0
         '
         'Label10
         '
         Me.Label10.Dock = System.Windows.Forms.DockStyle.Fill
         Me.Label10.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label10.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
+        Me.Label10.Location = New System.Drawing.Point(12, 0)
         Me.Label10.Margin = New System.Windows.Forms.Padding(0)
+        Me.Label10.Name = "Label10"
+        Me.Label10.Size = New System.Drawing.Size(292, 34)
+        Me.Label10.TabIndex = 0
         Me.Label10.Text = "Total Ingreso:"
         Me.Label10.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
-        Me.Label10.Name = "Label10"
         '
         'LblIngreso
         '
@@ -304,20 +340,26 @@ Partial Class FrmReporteAnimalesPlantel
         Me.LblIngreso.Dock = System.Windows.Forms.DockStyle.Fill
         Me.LblIngreso.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.LblIngreso.ForeColor = System.Drawing.Color.Black
+        Me.LblIngreso.Location = New System.Drawing.Point(304, 0)
         Me.LblIngreso.Margin = New System.Windows.Forms.Padding(0)
+        Me.LblIngreso.Name = "LblIngreso"
+        Me.LblIngreso.Size = New System.Drawing.Size(23, 34)
+        Me.LblIngreso.TabIndex = 1
         Me.LblIngreso.Text = "0"
         Me.LblIngreso.TextAlign = System.Drawing.ContentAlignment.MiddleRight
-        Me.LblIngreso.Name = "LblIngreso"
         '
         'Label5
         '
         Me.Label5.Dock = System.Windows.Forms.DockStyle.Fill
         Me.Label5.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label5.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
+        Me.Label5.Location = New System.Drawing.Point(12, 34)
         Me.Label5.Margin = New System.Windows.Forms.Padding(0)
+        Me.Label5.Name = "Label5"
+        Me.Label5.Size = New System.Drawing.Size(292, 34)
+        Me.Label5.TabIndex = 2
         Me.Label5.Text = "Total Retorno:"
         Me.Label5.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
-        Me.Label5.Name = "Label5"
         '
         'LblRetorno
         '
@@ -325,20 +367,26 @@ Partial Class FrmReporteAnimalesPlantel
         Me.LblRetorno.Dock = System.Windows.Forms.DockStyle.Fill
         Me.LblRetorno.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.LblRetorno.ForeColor = System.Drawing.Color.Black
+        Me.LblRetorno.Location = New System.Drawing.Point(304, 34)
         Me.LblRetorno.Margin = New System.Windows.Forms.Padding(0)
+        Me.LblRetorno.Name = "LblRetorno"
+        Me.LblRetorno.Size = New System.Drawing.Size(23, 34)
+        Me.LblRetorno.TabIndex = 3
         Me.LblRetorno.Text = "0"
         Me.LblRetorno.TextAlign = System.Drawing.ContentAlignment.MiddleRight
-        Me.LblRetorno.Name = "LblRetorno"
         '
         'Label8
         '
         Me.Label8.Dock = System.Windows.Forms.DockStyle.Fill
         Me.Label8.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label8.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
+        Me.Label8.Location = New System.Drawing.Point(12, 68)
         Me.Label8.Margin = New System.Windows.Forms.Padding(0)
+        Me.Label8.Name = "Label8"
+        Me.Label8.Size = New System.Drawing.Size(292, 34)
+        Me.Label8.TabIndex = 4
         Me.Label8.Text = "Vendidos:"
         Me.Label8.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
-        Me.Label8.Name = "Label8"
         '
         'LblVendidos
         '
@@ -346,10 +394,13 @@ Partial Class FrmReporteAnimalesPlantel
         Me.LblVendidos.Dock = System.Windows.Forms.DockStyle.Fill
         Me.LblVendidos.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.LblVendidos.ForeColor = System.Drawing.Color.Green
+        Me.LblVendidos.Location = New System.Drawing.Point(304, 68)
         Me.LblVendidos.Margin = New System.Windows.Forms.Padding(0)
+        Me.LblVendidos.Name = "LblVendidos"
+        Me.LblVendidos.Size = New System.Drawing.Size(23, 34)
+        Me.LblVendidos.TabIndex = 5
         Me.LblVendidos.Text = "0"
         Me.LblVendidos.TextAlign = System.Drawing.ContentAlignment.MiddleRight
-        Me.LblVendidos.Name = "LblVendidos"
         '
         'TablaAnimales
         '
@@ -363,53 +414,69 @@ Partial Class FrmReporteAnimalesPlantel
         Me.TablaAnimales.Controls.Add(Me.Label8, 0, 2)
         Me.TablaAnimales.Controls.Add(Me.LblVendidos, 1, 2)
         Me.TablaAnimales.Dock = System.Windows.Forms.DockStyle.Fill
-        Me.TablaAnimales.Padding = New System.Windows.Forms.Padding(8, 0, 8, 2)
-        Me.TablaAnimales.RowCount = 5
-        Me.TablaAnimales.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 22.0!))
-        Me.TablaAnimales.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 22.0!))
-        Me.TablaAnimales.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 22.0!))
-        Me.TablaAnimales.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 22.0!))
-        Me.TablaAnimales.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100.0!))
+        Me.TablaAnimales.Location = New System.Drawing.Point(0, 43)
+        Me.TablaAnimales.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
         Me.TablaAnimales.Name = "TablaAnimales"
+        Me.TablaAnimales.Padding = New System.Windows.Forms.Padding(12, 0, 12, 3)
+        Me.TablaAnimales.RowCount = 5
+        Me.TablaAnimales.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 34.0!))
+        Me.TablaAnimales.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 34.0!))
+        Me.TablaAnimales.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 34.0!))
+        Me.TablaAnimales.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 34.0!))
+        Me.TablaAnimales.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100.0!))
+        Me.TablaAnimales.Size = New System.Drawing.Size(339, 149)
+        Me.TablaAnimales.TabIndex = 0
         '
         'TituloAnimales
         '
         Me.TituloAnimales.Dock = System.Windows.Forms.DockStyle.Top
         Me.TituloAnimales.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.TituloAnimales.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
-        Me.TituloAnimales.Padding = New System.Windows.Forms.Padding(6, 0, 0, 0)
-        Me.TituloAnimales.Size = New System.Drawing.Size(280, 24)
+        Me.TituloAnimales.Location = New System.Drawing.Point(0, 6)
+        Me.TituloAnimales.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
+        Me.TituloAnimales.Name = "TituloAnimales"
+        Me.TituloAnimales.Padding = New System.Windows.Forms.Padding(9, 0, 0, 0)
+        Me.TituloAnimales.Size = New System.Drawing.Size(339, 37)
+        Me.TituloAnimales.TabIndex = 1
         Me.TituloAnimales.Text = "ANIMALES"
         Me.TituloAnimales.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
-        Me.TituloAnimales.Name = "TituloAnimales"
         '
         'FranjaAnimales
         '
         Me.FranjaAnimales.BackColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
         Me.FranjaAnimales.Dock = System.Windows.Forms.DockStyle.Top
-        Me.FranjaAnimales.Size = New System.Drawing.Size(280, 4)
+        Me.FranjaAnimales.Location = New System.Drawing.Point(0, 0)
+        Me.FranjaAnimales.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
         Me.FranjaAnimales.Name = "FranjaAnimales"
+        Me.FranjaAnimales.Size = New System.Drawing.Size(339, 6)
+        Me.FranjaAnimales.TabIndex = 2
         '
         'TarjetaAnimales
         '
+        Me.TarjetaAnimales.BackColor = System.Drawing.Color.White
+        Me.TarjetaAnimales.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
         Me.TarjetaAnimales.Controls.Add(Me.TablaAnimales)
         Me.TarjetaAnimales.Controls.Add(Me.TituloAnimales)
         Me.TarjetaAnimales.Controls.Add(Me.FranjaAnimales)
-        Me.TarjetaAnimales.BackColor = System.Drawing.Color.White
-        Me.TarjetaAnimales.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
         Me.TarjetaAnimales.Dock = System.Windows.Forms.DockStyle.Fill
-        Me.TarjetaAnimales.Margin = New System.Windows.Forms.Padding(4)
+        Me.TarjetaAnimales.Location = New System.Drawing.Point(15, 6)
+        Me.TarjetaAnimales.Margin = New System.Windows.Forms.Padding(6, 6, 6, 6)
         Me.TarjetaAnimales.Name = "TarjetaAnimales"
+        Me.TarjetaAnimales.Size = New System.Drawing.Size(341, 194)
+        Me.TarjetaAnimales.TabIndex = 0
         '
         'Label1
         '
         Me.Label1.Dock = System.Windows.Forms.DockStyle.Fill
         Me.Label1.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label1.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
+        Me.Label1.Location = New System.Drawing.Point(12, 0)
         Me.Label1.Margin = New System.Windows.Forms.Padding(0)
+        Me.Label1.Name = "Label1"
+        Me.Label1.Size = New System.Drawing.Size(402, 34)
+        Me.Label1.TabIndex = 0
         Me.Label1.Text = "Mortalidad Total:"
         Me.Label1.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
-        Me.Label1.Name = "Label1"
         '
         'LblTotalMortalidad
         '
@@ -417,20 +484,26 @@ Partial Class FrmReporteAnimalesPlantel
         Me.LblTotalMortalidad.Dock = System.Windows.Forms.DockStyle.Fill
         Me.LblTotalMortalidad.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.LblTotalMortalidad.ForeColor = System.Drawing.Color.Red
+        Me.LblTotalMortalidad.Location = New System.Drawing.Point(414, 0)
         Me.LblTotalMortalidad.Margin = New System.Windows.Forms.Padding(0)
+        Me.LblTotalMortalidad.Name = "LblTotalMortalidad"
+        Me.LblTotalMortalidad.Size = New System.Drawing.Size(23, 34)
+        Me.LblTotalMortalidad.TabIndex = 1
         Me.LblTotalMortalidad.Text = "0"
         Me.LblTotalMortalidad.TextAlign = System.Drawing.ContentAlignment.MiddleRight
-        Me.LblTotalMortalidad.Name = "LblTotalMortalidad"
         '
         'Label2
         '
         Me.Label2.Dock = System.Windows.Forms.DockStyle.Fill
         Me.Label2.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label2.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
+        Me.Label2.Location = New System.Drawing.Point(12, 34)
         Me.Label2.Margin = New System.Windows.Forms.Padding(0)
+        Me.Label2.Name = "Label2"
+        Me.Label2.Size = New System.Drawing.Size(402, 34)
+        Me.Label2.TabIndex = 2
         Me.Label2.Text = "% Mortalidad Total:"
         Me.Label2.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
-        Me.Label2.Name = "Label2"
         '
         'PorcentajeMortalidadCampana
         '
@@ -438,20 +511,26 @@ Partial Class FrmReporteAnimalesPlantel
         Me.PorcentajeMortalidadCampana.Dock = System.Windows.Forms.DockStyle.Fill
         Me.PorcentajeMortalidadCampana.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.PorcentajeMortalidadCampana.ForeColor = System.Drawing.Color.Red
+        Me.PorcentajeMortalidadCampana.Location = New System.Drawing.Point(414, 34)
         Me.PorcentajeMortalidadCampana.Margin = New System.Windows.Forms.Padding(0)
+        Me.PorcentajeMortalidadCampana.Name = "PorcentajeMortalidadCampana"
+        Me.PorcentajeMortalidadCampana.Size = New System.Drawing.Size(23, 34)
+        Me.PorcentajeMortalidadCampana.TabIndex = 3
         Me.PorcentajeMortalidadCampana.Text = "0"
         Me.PorcentajeMortalidadCampana.TextAlign = System.Drawing.ContentAlignment.MiddleRight
-        Me.PorcentajeMortalidadCampana.Name = "PorcentajeMortalidadCampana"
         '
         'Label15
         '
         Me.Label15.Dock = System.Windows.Forms.DockStyle.Fill
         Me.Label15.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label15.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
+        Me.Label15.Location = New System.Drawing.Point(12, 68)
         Me.Label15.Margin = New System.Windows.Forms.Padding(0)
+        Me.Label15.Name = "Label15"
+        Me.Label15.Size = New System.Drawing.Size(402, 34)
+        Me.Label15.TabIndex = 4
         Me.Label15.Text = "Emergencia:"
         Me.Label15.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
-        Me.Label15.Name = "Label15"
         '
         'LblEmergencia
         '
@@ -459,20 +538,26 @@ Partial Class FrmReporteAnimalesPlantel
         Me.LblEmergencia.Dock = System.Windows.Forms.DockStyle.Fill
         Me.LblEmergencia.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.LblEmergencia.ForeColor = System.Drawing.Color.Green
+        Me.LblEmergencia.Location = New System.Drawing.Point(414, 68)
         Me.LblEmergencia.Margin = New System.Windows.Forms.Padding(0)
+        Me.LblEmergencia.Name = "LblEmergencia"
+        Me.LblEmergencia.Size = New System.Drawing.Size(23, 34)
+        Me.LblEmergencia.TabIndex = 5
         Me.LblEmergencia.Text = "0"
         Me.LblEmergencia.TextAlign = System.Drawing.ContentAlignment.MiddleRight
-        Me.LblEmergencia.Name = "LblEmergencia"
         '
         'Label6
         '
         Me.Label6.Dock = System.Windows.Forms.DockStyle.Fill
         Me.Label6.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label6.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
+        Me.Label6.Location = New System.Drawing.Point(12, 102)
         Me.Label6.Margin = New System.Windows.Forms.Padding(0)
+        Me.Label6.Name = "Label6"
+        Me.Label6.Size = New System.Drawing.Size(402, 34)
+        Me.Label6.TabIndex = 6
         Me.Label6.Text = "% Emergencia Total:"
         Me.Label6.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
-        Me.Label6.Name = "Label6"
         '
         'PorcentajeEmergenciaCampaña
         '
@@ -480,10 +565,13 @@ Partial Class FrmReporteAnimalesPlantel
         Me.PorcentajeEmergenciaCampaña.Dock = System.Windows.Forms.DockStyle.Fill
         Me.PorcentajeEmergenciaCampaña.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.PorcentajeEmergenciaCampaña.ForeColor = System.Drawing.Color.Green
+        Me.PorcentajeEmergenciaCampaña.Location = New System.Drawing.Point(414, 102)
         Me.PorcentajeEmergenciaCampaña.Margin = New System.Windows.Forms.Padding(0)
+        Me.PorcentajeEmergenciaCampaña.Name = "PorcentajeEmergenciaCampaña"
+        Me.PorcentajeEmergenciaCampaña.Size = New System.Drawing.Size(23, 34)
+        Me.PorcentajeEmergenciaCampaña.TabIndex = 7
         Me.PorcentajeEmergenciaCampaña.Text = "0"
         Me.PorcentajeEmergenciaCampaña.TextAlign = System.Drawing.ContentAlignment.MiddleRight
-        Me.PorcentajeEmergenciaCampaña.Name = "PorcentajeEmergenciaCampaña"
         '
         'TablaBajas
         '
@@ -499,53 +587,69 @@ Partial Class FrmReporteAnimalesPlantel
         Me.TablaBajas.Controls.Add(Me.Label6, 0, 3)
         Me.TablaBajas.Controls.Add(Me.PorcentajeEmergenciaCampaña, 1, 3)
         Me.TablaBajas.Dock = System.Windows.Forms.DockStyle.Fill
-        Me.TablaBajas.Padding = New System.Windows.Forms.Padding(8, 0, 8, 2)
-        Me.TablaBajas.RowCount = 5
-        Me.TablaBajas.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 22.0!))
-        Me.TablaBajas.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 22.0!))
-        Me.TablaBajas.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 22.0!))
-        Me.TablaBajas.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 22.0!))
-        Me.TablaBajas.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100.0!))
+        Me.TablaBajas.Location = New System.Drawing.Point(0, 43)
+        Me.TablaBajas.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
         Me.TablaBajas.Name = "TablaBajas"
+        Me.TablaBajas.Padding = New System.Windows.Forms.Padding(12, 0, 12, 3)
+        Me.TablaBajas.RowCount = 5
+        Me.TablaBajas.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 34.0!))
+        Me.TablaBajas.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 34.0!))
+        Me.TablaBajas.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 34.0!))
+        Me.TablaBajas.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 34.0!))
+        Me.TablaBajas.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100.0!))
+        Me.TablaBajas.Size = New System.Drawing.Size(449, 149)
+        Me.TablaBajas.TabIndex = 0
         '
         'TituloBajas
         '
         Me.TituloBajas.Dock = System.Windows.Forms.DockStyle.Top
         Me.TituloBajas.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.TituloBajas.ForeColor = System.Drawing.Color.FromArgb(CType(CType(200, Byte), Integer), CType(CType(60, Byte), Integer), CType(CType(50, Byte), Integer))
-        Me.TituloBajas.Padding = New System.Windows.Forms.Padding(6, 0, 0, 0)
-        Me.TituloBajas.Size = New System.Drawing.Size(280, 24)
+        Me.TituloBajas.Location = New System.Drawing.Point(0, 6)
+        Me.TituloBajas.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
+        Me.TituloBajas.Name = "TituloBajas"
+        Me.TituloBajas.Padding = New System.Windows.Forms.Padding(9, 0, 0, 0)
+        Me.TituloBajas.Size = New System.Drawing.Size(449, 37)
+        Me.TituloBajas.TabIndex = 1
         Me.TituloBajas.Text = "MORTALIDAD Y EMERGENCIA"
         Me.TituloBajas.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
-        Me.TituloBajas.Name = "TituloBajas"
         '
         'FranjaBajas
         '
         Me.FranjaBajas.BackColor = System.Drawing.Color.FromArgb(CType(CType(200, Byte), Integer), CType(CType(60, Byte), Integer), CType(CType(50, Byte), Integer))
         Me.FranjaBajas.Dock = System.Windows.Forms.DockStyle.Top
-        Me.FranjaBajas.Size = New System.Drawing.Size(280, 4)
+        Me.FranjaBajas.Location = New System.Drawing.Point(0, 0)
+        Me.FranjaBajas.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
         Me.FranjaBajas.Name = "FranjaBajas"
+        Me.FranjaBajas.Size = New System.Drawing.Size(449, 6)
+        Me.FranjaBajas.TabIndex = 2
         '
         'TarjetaBajas
         '
+        Me.TarjetaBajas.BackColor = System.Drawing.Color.White
+        Me.TarjetaBajas.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
         Me.TarjetaBajas.Controls.Add(Me.TablaBajas)
         Me.TarjetaBajas.Controls.Add(Me.TituloBajas)
         Me.TarjetaBajas.Controls.Add(Me.FranjaBajas)
-        Me.TarjetaBajas.BackColor = System.Drawing.Color.White
-        Me.TarjetaBajas.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
         Me.TarjetaBajas.Dock = System.Windows.Forms.DockStyle.Fill
-        Me.TarjetaBajas.Margin = New System.Windows.Forms.Padding(4)
+        Me.TarjetaBajas.Location = New System.Drawing.Point(368, 6)
+        Me.TarjetaBajas.Margin = New System.Windows.Forms.Padding(6, 6, 6, 6)
         Me.TarjetaBajas.Name = "TarjetaBajas"
+        Me.TarjetaBajas.Size = New System.Drawing.Size(451, 194)
+        Me.TarjetaBajas.TabIndex = 1
         '
         'Label9
         '
         Me.Label9.Dock = System.Windows.Forms.DockStyle.Fill
         Me.Label9.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label9.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
+        Me.Label9.Location = New System.Drawing.Point(12, 0)
         Me.Label9.Margin = New System.Windows.Forms.Padding(0)
+        Me.Label9.Name = "Label9"
+        Me.Label9.Size = New System.Drawing.Size(380, 34)
+        Me.Label9.TabIndex = 0
         Me.Label9.Text = "Peso Total Venta:"
         Me.Label9.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
-        Me.Label9.Name = "Label9"
         '
         'LblPesoVenta
         '
@@ -553,20 +657,26 @@ Partial Class FrmReporteAnimalesPlantel
         Me.LblPesoVenta.Dock = System.Windows.Forms.DockStyle.Fill
         Me.LblPesoVenta.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.LblPesoVenta.ForeColor = System.Drawing.Color.Green
+        Me.LblPesoVenta.Location = New System.Drawing.Point(392, 0)
         Me.LblPesoVenta.Margin = New System.Windows.Forms.Padding(0)
+        Me.LblPesoVenta.Name = "LblPesoVenta"
+        Me.LblPesoVenta.Size = New System.Drawing.Size(23, 34)
+        Me.LblPesoVenta.TabIndex = 1
         Me.LblPesoVenta.Text = "0"
         Me.LblPesoVenta.TextAlign = System.Drawing.ContentAlignment.MiddleRight
-        Me.LblPesoVenta.Name = "LblPesoVenta"
         '
         'Label11
         '
         Me.Label11.Dock = System.Windows.Forms.DockStyle.Fill
         Me.Label11.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label11.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
+        Me.Label11.Location = New System.Drawing.Point(12, 34)
         Me.Label11.Margin = New System.Windows.Forms.Padding(0)
+        Me.Label11.Name = "Label11"
+        Me.Label11.Size = New System.Drawing.Size(380, 34)
+        Me.Label11.TabIndex = 2
         Me.Label11.Text = "Peso Promedio Venta:"
         Me.Label11.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
-        Me.Label11.Name = "Label11"
         '
         'LblPromedioPesoVenta
         '
@@ -574,20 +684,26 @@ Partial Class FrmReporteAnimalesPlantel
         Me.LblPromedioPesoVenta.Dock = System.Windows.Forms.DockStyle.Fill
         Me.LblPromedioPesoVenta.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.LblPromedioPesoVenta.ForeColor = System.Drawing.Color.Green
+        Me.LblPromedioPesoVenta.Location = New System.Drawing.Point(392, 34)
         Me.LblPromedioPesoVenta.Margin = New System.Windows.Forms.Padding(0)
+        Me.LblPromedioPesoVenta.Name = "LblPromedioPesoVenta"
+        Me.LblPromedioPesoVenta.Size = New System.Drawing.Size(23, 34)
+        Me.LblPromedioPesoVenta.TabIndex = 3
         Me.LblPromedioPesoVenta.Text = "0"
         Me.LblPromedioPesoVenta.TextAlign = System.Drawing.ContentAlignment.MiddleRight
-        Me.LblPromedioPesoVenta.Name = "LblPromedioPesoVenta"
         '
         'Label13
         '
         Me.Label13.Dock = System.Windows.Forms.DockStyle.Fill
         Me.Label13.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label13.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
+        Me.Label13.Location = New System.Drawing.Point(12, 68)
         Me.Label13.Margin = New System.Windows.Forms.Padding(0)
+        Me.Label13.Name = "Label13"
+        Me.Label13.Size = New System.Drawing.Size(380, 34)
+        Me.Label13.TabIndex = 4
         Me.Label13.Text = "Edad Promedio Venta:"
         Me.Label13.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
-        Me.Label13.Name = "Label13"
         '
         'LblEdadPromedioLote
         '
@@ -595,10 +711,13 @@ Partial Class FrmReporteAnimalesPlantel
         Me.LblEdadPromedioLote.Dock = System.Windows.Forms.DockStyle.Fill
         Me.LblEdadPromedioLote.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.LblEdadPromedioLote.ForeColor = System.Drawing.Color.Green
+        Me.LblEdadPromedioLote.Location = New System.Drawing.Point(392, 68)
         Me.LblEdadPromedioLote.Margin = New System.Windows.Forms.Padding(0)
+        Me.LblEdadPromedioLote.Name = "LblEdadPromedioLote"
+        Me.LblEdadPromedioLote.Size = New System.Drawing.Size(23, 34)
+        Me.LblEdadPromedioLote.TabIndex = 5
         Me.LblEdadPromedioLote.Text = "0"
         Me.LblEdadPromedioLote.TextAlign = System.Drawing.ContentAlignment.MiddleRight
-        Me.LblEdadPromedioLote.Name = "LblEdadPromedioLote"
         '
         'TablaVenta
         '
@@ -612,53 +731,69 @@ Partial Class FrmReporteAnimalesPlantel
         Me.TablaVenta.Controls.Add(Me.Label13, 0, 2)
         Me.TablaVenta.Controls.Add(Me.LblEdadPromedioLote, 1, 2)
         Me.TablaVenta.Dock = System.Windows.Forms.DockStyle.Fill
-        Me.TablaVenta.Padding = New System.Windows.Forms.Padding(8, 0, 8, 2)
-        Me.TablaVenta.RowCount = 5
-        Me.TablaVenta.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 22.0!))
-        Me.TablaVenta.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 22.0!))
-        Me.TablaVenta.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 22.0!))
-        Me.TablaVenta.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 22.0!))
-        Me.TablaVenta.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100.0!))
+        Me.TablaVenta.Location = New System.Drawing.Point(0, 43)
+        Me.TablaVenta.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
         Me.TablaVenta.Name = "TablaVenta"
+        Me.TablaVenta.Padding = New System.Windows.Forms.Padding(12, 0, 12, 3)
+        Me.TablaVenta.RowCount = 5
+        Me.TablaVenta.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 34.0!))
+        Me.TablaVenta.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 34.0!))
+        Me.TablaVenta.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 34.0!))
+        Me.TablaVenta.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 34.0!))
+        Me.TablaVenta.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100.0!))
+        Me.TablaVenta.Size = New System.Drawing.Size(427, 149)
+        Me.TablaVenta.TabIndex = 0
         '
         'TituloVenta
         '
         Me.TituloVenta.Dock = System.Windows.Forms.DockStyle.Top
         Me.TituloVenta.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.TituloVenta.ForeColor = System.Drawing.Color.FromArgb(CType(CType(230, Byte), Integer), CType(CType(140, Byte), Integer), CType(CType(20, Byte), Integer))
-        Me.TituloVenta.Padding = New System.Windows.Forms.Padding(6, 0, 0, 0)
-        Me.TituloVenta.Size = New System.Drawing.Size(280, 24)
+        Me.TituloVenta.Location = New System.Drawing.Point(0, 6)
+        Me.TituloVenta.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
+        Me.TituloVenta.Name = "TituloVenta"
+        Me.TituloVenta.Padding = New System.Windows.Forms.Padding(9, 0, 0, 0)
+        Me.TituloVenta.Size = New System.Drawing.Size(427, 37)
+        Me.TituloVenta.TabIndex = 1
         Me.TituloVenta.Text = "VENTA"
         Me.TituloVenta.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
-        Me.TituloVenta.Name = "TituloVenta"
         '
         'FranjaVenta
         '
         Me.FranjaVenta.BackColor = System.Drawing.Color.FromArgb(CType(CType(230, Byte), Integer), CType(CType(140, Byte), Integer), CType(CType(20, Byte), Integer))
         Me.FranjaVenta.Dock = System.Windows.Forms.DockStyle.Top
-        Me.FranjaVenta.Size = New System.Drawing.Size(280, 4)
+        Me.FranjaVenta.Location = New System.Drawing.Point(0, 0)
+        Me.FranjaVenta.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
         Me.FranjaVenta.Name = "FranjaVenta"
+        Me.FranjaVenta.Size = New System.Drawing.Size(427, 6)
+        Me.FranjaVenta.TabIndex = 2
         '
         'TarjetaVenta
         '
+        Me.TarjetaVenta.BackColor = System.Drawing.Color.White
+        Me.TarjetaVenta.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
         Me.TarjetaVenta.Controls.Add(Me.TablaVenta)
         Me.TarjetaVenta.Controls.Add(Me.TituloVenta)
         Me.TarjetaVenta.Controls.Add(Me.FranjaVenta)
-        Me.TarjetaVenta.BackColor = System.Drawing.Color.White
-        Me.TarjetaVenta.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
         Me.TarjetaVenta.Dock = System.Windows.Forms.DockStyle.Fill
-        Me.TarjetaVenta.Margin = New System.Windows.Forms.Padding(4)
+        Me.TarjetaVenta.Location = New System.Drawing.Point(831, 6)
+        Me.TarjetaVenta.Margin = New System.Windows.Forms.Padding(6, 6, 6, 6)
         Me.TarjetaVenta.Name = "TarjetaVenta"
+        Me.TarjetaVenta.Size = New System.Drawing.Size(429, 194)
+        Me.TarjetaVenta.TabIndex = 2
         '
         'Label12
         '
         Me.Label12.Dock = System.Windows.Forms.DockStyle.Fill
         Me.Label12.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label12.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
+        Me.Label12.Location = New System.Drawing.Point(12, 0)
         Me.Label12.Margin = New System.Windows.Forms.Padding(0)
+        Me.Label12.Name = "Label12"
+        Me.Label12.Size = New System.Drawing.Size(424, 34)
+        Me.Label12.TabIndex = 0
         Me.Label12.Text = "Conversión Alimenticia:"
         Me.Label12.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
-        Me.Label12.Name = "Label12"
         '
         'LblConversionAlimenticia
         '
@@ -666,20 +801,26 @@ Partial Class FrmReporteAnimalesPlantel
         Me.LblConversionAlimenticia.Dock = System.Windows.Forms.DockStyle.Fill
         Me.LblConversionAlimenticia.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.LblConversionAlimenticia.ForeColor = System.Drawing.Color.Green
+        Me.LblConversionAlimenticia.Location = New System.Drawing.Point(436, 0)
         Me.LblConversionAlimenticia.Margin = New System.Windows.Forms.Padding(0)
+        Me.LblConversionAlimenticia.Name = "LblConversionAlimenticia"
+        Me.LblConversionAlimenticia.Size = New System.Drawing.Size(23, 34)
+        Me.LblConversionAlimenticia.TabIndex = 1
         Me.LblConversionAlimenticia.Text = "0"
         Me.LblConversionAlimenticia.TextAlign = System.Drawing.ContentAlignment.MiddleRight
-        Me.LblConversionAlimenticia.Name = "LblConversionAlimenticia"
         '
         'Label7
         '
         Me.Label7.Dock = System.Windows.Forms.DockStyle.Fill
         Me.Label7.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label7.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
+        Me.Label7.Location = New System.Drawing.Point(12, 34)
         Me.Label7.Margin = New System.Windows.Forms.Padding(0)
+        Me.Label7.Name = "Label7"
+        Me.Label7.Size = New System.Drawing.Size(424, 34)
+        Me.Label7.TabIndex = 2
         Me.Label7.Text = "Ganancia Diaria Peso:"
         Me.Label7.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
-        Me.Label7.Name = "Label7"
         '
         'GananciaDiariaPeso
         '
@@ -687,20 +828,26 @@ Partial Class FrmReporteAnimalesPlantel
         Me.GananciaDiariaPeso.Dock = System.Windows.Forms.DockStyle.Fill
         Me.GananciaDiariaPeso.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.GananciaDiariaPeso.ForeColor = System.Drawing.Color.Green
+        Me.GananciaDiariaPeso.Location = New System.Drawing.Point(436, 34)
         Me.GananciaDiariaPeso.Margin = New System.Windows.Forms.Padding(0)
+        Me.GananciaDiariaPeso.Name = "GananciaDiariaPeso"
+        Me.GananciaDiariaPeso.Size = New System.Drawing.Size(23, 34)
+        Me.GananciaDiariaPeso.TabIndex = 3
         Me.GananciaDiariaPeso.Text = "0"
         Me.GananciaDiariaPeso.TextAlign = System.Drawing.ContentAlignment.MiddleRight
-        Me.GananciaDiariaPeso.Name = "GananciaDiariaPeso"
         '
         'Label17
         '
         Me.Label17.Dock = System.Windows.Forms.DockStyle.Fill
         Me.Label17.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label17.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
+        Me.Label17.Location = New System.Drawing.Point(12, 68)
         Me.Label17.Margin = New System.Windows.Forms.Padding(0)
-        Me.Label17.Text = "Consumo Alimento Total:"
-        Me.Label17.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
         Me.Label17.Name = "Label17"
+        Me.Label17.Size = New System.Drawing.Size(424, 34)
+        Me.Label17.TabIndex = 4
+        Me.Label17.Text = "Consumo Alimento Total (Desp. Molino):"
+        Me.Label17.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
         '
         'LblConsumoAlimentoTotalCampaña
         '
@@ -708,20 +855,26 @@ Partial Class FrmReporteAnimalesPlantel
         Me.LblConsumoAlimentoTotalCampaña.Dock = System.Windows.Forms.DockStyle.Fill
         Me.LblConsumoAlimentoTotalCampaña.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.LblConsumoAlimentoTotalCampaña.ForeColor = System.Drawing.Color.Green
+        Me.LblConsumoAlimentoTotalCampaña.Location = New System.Drawing.Point(436, 68)
         Me.LblConsumoAlimentoTotalCampaña.Margin = New System.Windows.Forms.Padding(0)
+        Me.LblConsumoAlimentoTotalCampaña.Name = "LblConsumoAlimentoTotalCampaña"
+        Me.LblConsumoAlimentoTotalCampaña.Size = New System.Drawing.Size(23, 34)
+        Me.LblConsumoAlimentoTotalCampaña.TabIndex = 5
         Me.LblConsumoAlimentoTotalCampaña.Text = "0"
         Me.LblConsumoAlimentoTotalCampaña.TextAlign = System.Drawing.ContentAlignment.MiddleRight
-        Me.LblConsumoAlimentoTotalCampaña.Name = "LblConsumoAlimentoTotalCampaña"
         '
         'Label19
         '
         Me.Label19.Dock = System.Windows.Forms.DockStyle.Fill
         Me.Label19.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label19.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
+        Me.Label19.Location = New System.Drawing.Point(12, 102)
         Me.Label19.Margin = New System.Windows.Forms.Padding(0)
+        Me.Label19.Name = "Label19"
+        Me.Label19.Size = New System.Drawing.Size(424, 34)
+        Me.Label19.TabIndex = 6
         Me.Label19.Text = "Peso Total Bajada:"
         Me.Label19.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
-        Me.Label19.Name = "Label19"
         '
         'LblPesoTotalBajada
         '
@@ -729,10 +882,13 @@ Partial Class FrmReporteAnimalesPlantel
         Me.LblPesoTotalBajada.Dock = System.Windows.Forms.DockStyle.Fill
         Me.LblPesoTotalBajada.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.LblPesoTotalBajada.ForeColor = System.Drawing.Color.Green
+        Me.LblPesoTotalBajada.Location = New System.Drawing.Point(436, 102)
         Me.LblPesoTotalBajada.Margin = New System.Windows.Forms.Padding(0)
+        Me.LblPesoTotalBajada.Name = "LblPesoTotalBajada"
+        Me.LblPesoTotalBajada.Size = New System.Drawing.Size(23, 34)
+        Me.LblPesoTotalBajada.TabIndex = 7
         Me.LblPesoTotalBajada.Text = "0"
         Me.LblPesoTotalBajada.TextAlign = System.Drawing.ContentAlignment.MiddleRight
-        Me.LblPesoTotalBajada.Name = "LblPesoTotalBajada"
         '
         'TablaRendimiento
         '
@@ -748,53 +904,69 @@ Partial Class FrmReporteAnimalesPlantel
         Me.TablaRendimiento.Controls.Add(Me.Label19, 0, 3)
         Me.TablaRendimiento.Controls.Add(Me.LblPesoTotalBajada, 1, 3)
         Me.TablaRendimiento.Dock = System.Windows.Forms.DockStyle.Fill
-        Me.TablaRendimiento.Padding = New System.Windows.Forms.Padding(8, 0, 8, 2)
-        Me.TablaRendimiento.RowCount = 5
-        Me.TablaRendimiento.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 22.0!))
-        Me.TablaRendimiento.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 22.0!))
-        Me.TablaRendimiento.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 22.0!))
-        Me.TablaRendimiento.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 22.0!))
-        Me.TablaRendimiento.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100.0!))
+        Me.TablaRendimiento.Location = New System.Drawing.Point(0, 43)
+        Me.TablaRendimiento.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
         Me.TablaRendimiento.Name = "TablaRendimiento"
+        Me.TablaRendimiento.Padding = New System.Windows.Forms.Padding(12, 0, 12, 3)
+        Me.TablaRendimiento.RowCount = 5
+        Me.TablaRendimiento.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 34.0!))
+        Me.TablaRendimiento.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 34.0!))
+        Me.TablaRendimiento.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 34.0!))
+        Me.TablaRendimiento.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 34.0!))
+        Me.TablaRendimiento.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100.0!))
+        Me.TablaRendimiento.Size = New System.Drawing.Size(471, 149)
+        Me.TablaRendimiento.TabIndex = 0
         '
         'TituloRendimiento
         '
         Me.TituloRendimiento.Dock = System.Windows.Forms.DockStyle.Top
         Me.TituloRendimiento.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.TituloRendimiento.ForeColor = System.Drawing.Color.FromArgb(CType(CType(42, Byte), Integer), CType(CType(120, Byte), Integer), CType(CType(214, Byte), Integer))
-        Me.TituloRendimiento.Padding = New System.Windows.Forms.Padding(6, 0, 0, 0)
-        Me.TituloRendimiento.Size = New System.Drawing.Size(280, 24)
+        Me.TituloRendimiento.Location = New System.Drawing.Point(0, 6)
+        Me.TituloRendimiento.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
+        Me.TituloRendimiento.Name = "TituloRendimiento"
+        Me.TituloRendimiento.Padding = New System.Windows.Forms.Padding(9, 0, 0, 0)
+        Me.TituloRendimiento.Size = New System.Drawing.Size(471, 37)
+        Me.TituloRendimiento.TabIndex = 1
         Me.TituloRendimiento.Text = "ALIMENTO Y RENDIMIENTO"
         Me.TituloRendimiento.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
-        Me.TituloRendimiento.Name = "TituloRendimiento"
         '
         'FranjaRendimiento
         '
         Me.FranjaRendimiento.BackColor = System.Drawing.Color.FromArgb(CType(CType(42, Byte), Integer), CType(CType(120, Byte), Integer), CType(CType(214, Byte), Integer))
         Me.FranjaRendimiento.Dock = System.Windows.Forms.DockStyle.Top
-        Me.FranjaRendimiento.Size = New System.Drawing.Size(280, 4)
+        Me.FranjaRendimiento.Location = New System.Drawing.Point(0, 0)
+        Me.FranjaRendimiento.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
         Me.FranjaRendimiento.Name = "FranjaRendimiento"
+        Me.FranjaRendimiento.Size = New System.Drawing.Size(471, 6)
+        Me.FranjaRendimiento.TabIndex = 2
         '
         'TarjetaRendimiento
         '
+        Me.TarjetaRendimiento.BackColor = System.Drawing.Color.White
+        Me.TarjetaRendimiento.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
         Me.TarjetaRendimiento.Controls.Add(Me.TablaRendimiento)
         Me.TarjetaRendimiento.Controls.Add(Me.TituloRendimiento)
         Me.TarjetaRendimiento.Controls.Add(Me.FranjaRendimiento)
-        Me.TarjetaRendimiento.BackColor = System.Drawing.Color.White
-        Me.TarjetaRendimiento.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
         Me.TarjetaRendimiento.Dock = System.Windows.Forms.DockStyle.Fill
-        Me.TarjetaRendimiento.Margin = New System.Windows.Forms.Padding(4)
+        Me.TarjetaRendimiento.Location = New System.Drawing.Point(1272, 6)
+        Me.TarjetaRendimiento.Margin = New System.Windows.Forms.Padding(6, 6, 6, 6)
         Me.TarjetaRendimiento.Name = "TarjetaRendimiento"
+        Me.TarjetaRendimiento.Size = New System.Drawing.Size(473, 194)
+        Me.TarjetaRendimiento.TabIndex = 3
         '
         'Label18
         '
         Me.Label18.Dock = System.Windows.Forms.DockStyle.Fill
         Me.Label18.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label18.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
+        Me.Label18.Location = New System.Drawing.Point(12, 0)
         Me.Label18.Margin = New System.Windows.Forms.Padding(0)
+        Me.Label18.Name = "Label18"
+        Me.Label18.Size = New System.Drawing.Size(405, 34)
+        Me.Label18.TabIndex = 0
         Me.Label18.Text = "Total Cons. / Dona.:"
         Me.Label18.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
-        Me.Label18.Name = "Label18"
         '
         'LblTotalConsDona
         '
@@ -802,20 +974,26 @@ Partial Class FrmReporteAnimalesPlantel
         Me.LblTotalConsDona.Dock = System.Windows.Forms.DockStyle.Fill
         Me.LblTotalConsDona.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.LblTotalConsDona.ForeColor = System.Drawing.Color.Green
+        Me.LblTotalConsDona.Location = New System.Drawing.Point(417, 0)
         Me.LblTotalConsDona.Margin = New System.Windows.Forms.Padding(0)
+        Me.LblTotalConsDona.Name = "LblTotalConsDona"
+        Me.LblTotalConsDona.Size = New System.Drawing.Size(23, 34)
+        Me.LblTotalConsDona.TabIndex = 1
         Me.LblTotalConsDona.Text = "0"
         Me.LblTotalConsDona.TextAlign = System.Drawing.ContentAlignment.MiddleRight
-        Me.LblTotalConsDona.Name = "LblTotalConsDona"
         '
         'Label16
         '
         Me.Label16.Dock = System.Windows.Forms.DockStyle.Fill
         Me.Label16.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label16.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
+        Me.Label16.Location = New System.Drawing.Point(12, 34)
         Me.Label16.Margin = New System.Windows.Forms.Padding(0)
+        Me.Label16.Name = "Label16"
+        Me.Label16.Size = New System.Drawing.Size(405, 34)
+        Me.Label16.TabIndex = 2
         Me.Label16.Text = "Peso Total Cons. / Dona.:"
         Me.Label16.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
-        Me.Label16.Name = "Label16"
         '
         'LblPesoTotalConsDona
         '
@@ -823,20 +1001,26 @@ Partial Class FrmReporteAnimalesPlantel
         Me.LblPesoTotalConsDona.Dock = System.Windows.Forms.DockStyle.Fill
         Me.LblPesoTotalConsDona.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.LblPesoTotalConsDona.ForeColor = System.Drawing.Color.Green
+        Me.LblPesoTotalConsDona.Location = New System.Drawing.Point(417, 34)
         Me.LblPesoTotalConsDona.Margin = New System.Windows.Forms.Padding(0)
+        Me.LblPesoTotalConsDona.Name = "LblPesoTotalConsDona"
+        Me.LblPesoTotalConsDona.Size = New System.Drawing.Size(23, 34)
+        Me.LblPesoTotalConsDona.TabIndex = 3
         Me.LblPesoTotalConsDona.Text = "0"
         Me.LblPesoTotalConsDona.TextAlign = System.Drawing.ContentAlignment.MiddleRight
-        Me.LblPesoTotalConsDona.Name = "LblPesoTotalConsDona"
         '
         'Label14
         '
         Me.Label14.Dock = System.Windows.Forms.DockStyle.Fill
         Me.Label14.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label14.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
+        Me.Label14.Location = New System.Drawing.Point(12, 68)
         Me.Label14.Margin = New System.Windows.Forms.Padding(0)
+        Me.Label14.Name = "Label14"
+        Me.Label14.Size = New System.Drawing.Size(405, 34)
+        Me.Label14.TabIndex = 4
         Me.Label14.Text = "Peso Total Salida:"
         Me.Label14.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
-        Me.Label14.Name = "Label14"
         '
         'LblPesoTotalVentaConsDona
         '
@@ -844,10 +1028,13 @@ Partial Class FrmReporteAnimalesPlantel
         Me.LblPesoTotalVentaConsDona.Dock = System.Windows.Forms.DockStyle.Fill
         Me.LblPesoTotalVentaConsDona.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.LblPesoTotalVentaConsDona.ForeColor = System.Drawing.Color.Green
+        Me.LblPesoTotalVentaConsDona.Location = New System.Drawing.Point(417, 68)
         Me.LblPesoTotalVentaConsDona.Margin = New System.Windows.Forms.Padding(0)
+        Me.LblPesoTotalVentaConsDona.Name = "LblPesoTotalVentaConsDona"
+        Me.LblPesoTotalVentaConsDona.Size = New System.Drawing.Size(23, 34)
+        Me.LblPesoTotalVentaConsDona.TabIndex = 5
         Me.LblPesoTotalVentaConsDona.Text = "0"
         Me.LblPesoTotalVentaConsDona.TextAlign = System.Drawing.ContentAlignment.MiddleRight
-        Me.LblPesoTotalVentaConsDona.Name = "LblPesoTotalVentaConsDona"
         '
         'TablaConsumo
         '
@@ -861,43 +1048,56 @@ Partial Class FrmReporteAnimalesPlantel
         Me.TablaConsumo.Controls.Add(Me.Label14, 0, 2)
         Me.TablaConsumo.Controls.Add(Me.LblPesoTotalVentaConsDona, 1, 2)
         Me.TablaConsumo.Dock = System.Windows.Forms.DockStyle.Fill
-        Me.TablaConsumo.Padding = New System.Windows.Forms.Padding(8, 0, 8, 2)
-        Me.TablaConsumo.RowCount = 5
-        Me.TablaConsumo.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 22.0!))
-        Me.TablaConsumo.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 22.0!))
-        Me.TablaConsumo.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 22.0!))
-        Me.TablaConsumo.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 22.0!))
-        Me.TablaConsumo.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100.0!))
+        Me.TablaConsumo.Location = New System.Drawing.Point(0, 43)
+        Me.TablaConsumo.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
         Me.TablaConsumo.Name = "TablaConsumo"
+        Me.TablaConsumo.Padding = New System.Windows.Forms.Padding(12, 0, 12, 3)
+        Me.TablaConsumo.RowCount = 5
+        Me.TablaConsumo.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 34.0!))
+        Me.TablaConsumo.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 34.0!))
+        Me.TablaConsumo.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 34.0!))
+        Me.TablaConsumo.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Absolute, 34.0!))
+        Me.TablaConsumo.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100.0!))
+        Me.TablaConsumo.Size = New System.Drawing.Size(452, 149)
+        Me.TablaConsumo.TabIndex = 0
         '
         'TituloConsumo
         '
         Me.TituloConsumo.Dock = System.Windows.Forms.DockStyle.Top
         Me.TituloConsumo.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.TituloConsumo.ForeColor = System.Drawing.Color.FromArgb(CType(CType(110, Byte), Integer), CType(CType(110, Byte), Integer), CType(CType(105, Byte), Integer))
-        Me.TituloConsumo.Padding = New System.Windows.Forms.Padding(6, 0, 0, 0)
-        Me.TituloConsumo.Size = New System.Drawing.Size(280, 24)
+        Me.TituloConsumo.Location = New System.Drawing.Point(0, 6)
+        Me.TituloConsumo.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
+        Me.TituloConsumo.Name = "TituloConsumo"
+        Me.TituloConsumo.Padding = New System.Windows.Forms.Padding(9, 0, 0, 0)
+        Me.TituloConsumo.Size = New System.Drawing.Size(452, 37)
+        Me.TituloConsumo.TabIndex = 1
         Me.TituloConsumo.Text = "CONSUMO / DONACIÓN"
         Me.TituloConsumo.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
-        Me.TituloConsumo.Name = "TituloConsumo"
         '
         'FranjaConsumo
         '
         Me.FranjaConsumo.BackColor = System.Drawing.Color.FromArgb(CType(CType(110, Byte), Integer), CType(CType(110, Byte), Integer), CType(CType(105, Byte), Integer))
         Me.FranjaConsumo.Dock = System.Windows.Forms.DockStyle.Top
-        Me.FranjaConsumo.Size = New System.Drawing.Size(280, 4)
+        Me.FranjaConsumo.Location = New System.Drawing.Point(0, 0)
+        Me.FranjaConsumo.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
         Me.FranjaConsumo.Name = "FranjaConsumo"
+        Me.FranjaConsumo.Size = New System.Drawing.Size(452, 6)
+        Me.FranjaConsumo.TabIndex = 2
         '
         'TarjetaConsumo
         '
+        Me.TarjetaConsumo.BackColor = System.Drawing.Color.White
+        Me.TarjetaConsumo.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
         Me.TarjetaConsumo.Controls.Add(Me.TablaConsumo)
         Me.TarjetaConsumo.Controls.Add(Me.TituloConsumo)
         Me.TarjetaConsumo.Controls.Add(Me.FranjaConsumo)
-        Me.TarjetaConsumo.BackColor = System.Drawing.Color.White
-        Me.TarjetaConsumo.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
         Me.TarjetaConsumo.Dock = System.Windows.Forms.DockStyle.Fill
-        Me.TarjetaConsumo.Margin = New System.Windows.Forms.Padding(4)
+        Me.TarjetaConsumo.Location = New System.Drawing.Point(1757, 6)
+        Me.TarjetaConsumo.Margin = New System.Windows.Forms.Padding(6, 6, 6, 6)
         Me.TarjetaConsumo.Name = "TarjetaConsumo"
+        Me.TarjetaConsumo.Size = New System.Drawing.Size(454, 194)
+        Me.TarjetaConsumo.TabIndex = 4
         '
         'TablaTarjetas
         '
@@ -913,41 +1113,48 @@ Partial Class FrmReporteAnimalesPlantel
         Me.TablaTarjetas.Controls.Add(Me.TarjetaRendimiento, 3, 0)
         Me.TablaTarjetas.Controls.Add(Me.TarjetaConsumo, 4, 0)
         Me.TablaTarjetas.Dock = System.Windows.Forms.DockStyle.Fill
-        Me.TablaTarjetas.Padding = New System.Windows.Forms.Padding(6, 0, 6, 4)
+        Me.TablaTarjetas.Location = New System.Drawing.Point(0, 80)
+        Me.TablaTarjetas.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
+        Me.TablaTarjetas.Name = "TablaTarjetas"
+        Me.TablaTarjetas.Padding = New System.Windows.Forms.Padding(9, 0, 9, 6)
         Me.TablaTarjetas.RowCount = 1
         Me.TablaTarjetas.RowStyles.Add(New System.Windows.Forms.RowStyle(System.Windows.Forms.SizeType.Percent, 100.0!))
+        Me.TablaTarjetas.Size = New System.Drawing.Size(2226, 212)
         Me.TablaTarjetas.TabIndex = 1
-        Me.TablaTarjetas.Name = "TablaTarjetas"
         '
         'Panel2
         '
+        Me.Panel2.BackColor = System.Drawing.Color.FromArgb(CType(CType(242, Byte), Integer), CType(CType(242, Byte), Integer), CType(CType(233, Byte), Integer))
         Me.Panel2.Controls.Add(Me.TablaTarjetas)
         Me.Panel2.Controls.Add(Me.PanelEncabezado)
-        Me.Panel2.BackColor = System.Drawing.Color.FromArgb(CType(CType(242, Byte), Integer), CType(CType(242, Byte), Integer), CType(CType(233, Byte), Integer))
         Me.Panel2.Dock = System.Windows.Forms.DockStyle.Top
-        Me.Panel2.Location = New System.Drawing.Point(0, 38)
-        Me.Panel2.Size = New System.Drawing.Size(1484, 190)
-        Me.Panel2.TabIndex = 0
+        Me.Panel2.Location = New System.Drawing.Point(0, 40)
+        Me.Panel2.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
         Me.Panel2.Name = "Panel2"
+        Me.Panel2.Size = New System.Drawing.Size(2226, 292)
+        Me.Panel2.TabIndex = 0
         '
         'dtgListado
         '
         Me.dtgListado.Dock = System.Windows.Forms.DockStyle.Fill
-        Me.dtgListado.Location = New System.Drawing.Point(0, 228)
-        Me.dtgListado.Size = New System.Drawing.Size(1484, 433)
-        Me.dtgListado.TabIndex = 1
+        Me.dtgListado.Location = New System.Drawing.Point(0, 332)
+        Me.dtgListado.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
         Me.dtgListado.Name = "dtgListado"
+        Me.dtgListado.Size = New System.Drawing.Size(2226, 685)
+        Me.dtgListado.TabIndex = 1
         '
         'Ptbx_Cargando
         '
         Me.Ptbx_Cargando.Anchor = System.Windows.Forms.AnchorStyles.None
         Me.Ptbx_Cargando.Image = Global.Formularios.My.Resources.Resources.loader
-        Me.Ptbx_Cargando.Location = New System.Drawing.Point(720, 420)
-        Me.Ptbx_Cargando.Size = New System.Drawing.Size(43, 37)
+        Me.Ptbx_Cargando.Location = New System.Drawing.Point(1080, 646)
+        Me.Ptbx_Cargando.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
+        Me.Ptbx_Cargando.Name = "Ptbx_Cargando"
+        Me.Ptbx_Cargando.Size = New System.Drawing.Size(64, 57)
         Me.Ptbx_Cargando.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage
+        Me.Ptbx_Cargando.TabIndex = 0
         Me.Ptbx_Cargando.TabStop = False
         Me.Ptbx_Cargando.Visible = False
-        Me.Ptbx_Cargando.Name = "Ptbx_Cargando"
         '
         'BackgroundWorker1
         '
@@ -963,45 +1170,47 @@ Partial Class FrmReporteAnimalesPlantel
         '
         'FrmReporteAnimalesPlantel
         '
-        Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
+        Me.AutoScaleDimensions = New System.Drawing.SizeF(9.0!, 20.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.ClientSize = New System.Drawing.Size(1484, 661)
+        Me.ClientSize = New System.Drawing.Size(2226, 1017)
         Me.Controls.Add(Me.Ptbx_Cargando)
         Me.Controls.Add(Me.dtgListado)
         Me.Controls.Add(Me.Panel2)
         Me.Controls.Add(Me.ToolStrip1)
+        Me.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
         Me.MinimizeBox = False
         Me.Name = "FrmReporteAnimalesPlantel"
         Me.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen
         Me.Text = "REPORTE DE LOTES POR PLANTEL"
-        CType(Me.dtgListado, System.ComponentModel.ISupportInitialize).EndInit()
-        CType(Me.Ptbx_Cargando, System.ComponentModel.ISupportInitialize).EndInit()
         Me.ToolStrip1.ResumeLayout(False)
+        Me.ToolStrip1.PerformLayout()
         Me.PanelTitulo.ResumeLayout(False)
+        Me.PanelTitulo.PerformLayout()
         Me.PanelVista.ResumeLayout(False)
+        Me.PanelVista.PerformLayout()
         Me.PanelEncabezado.ResumeLayout(False)
+        Me.PanelEncabezado.PerformLayout()
         Me.TablaAnimales.ResumeLayout(False)
+        Me.TablaAnimales.PerformLayout()
         Me.TarjetaAnimales.ResumeLayout(False)
         Me.TablaBajas.ResumeLayout(False)
+        Me.TablaBajas.PerformLayout()
         Me.TarjetaBajas.ResumeLayout(False)
         Me.TablaVenta.ResumeLayout(False)
+        Me.TablaVenta.PerformLayout()
         Me.TarjetaVenta.ResumeLayout(False)
         Me.TablaRendimiento.ResumeLayout(False)
+        Me.TablaRendimiento.PerformLayout()
         Me.TarjetaRendimiento.ResumeLayout(False)
         Me.TablaConsumo.ResumeLayout(False)
+        Me.TablaConsumo.PerformLayout()
         Me.TarjetaConsumo.ResumeLayout(False)
         Me.TablaTarjetas.ResumeLayout(False)
         Me.Panel2.ResumeLayout(False)
-        Me.ToolStrip1.PerformLayout()
-        Me.PanelTitulo.PerformLayout()
-        Me.PanelVista.PerformLayout()
-        Me.PanelEncabezado.PerformLayout()
-        Me.TablaAnimales.PerformLayout()
-        Me.TablaBajas.PerformLayout()
-        Me.TablaVenta.PerformLayout()
-        Me.TablaRendimiento.PerformLayout()
-        Me.TablaConsumo.PerformLayout()
+        CType(Me.dtgListado, System.ComponentModel.ISupportInitialize).EndInit()
+        CType(Me.Ptbx_Cargando, System.ComponentModel.ISupportInitialize).EndInit()
         Me.ResumeLayout(False)
+        Me.PerformLayout()
 
     End Sub
 

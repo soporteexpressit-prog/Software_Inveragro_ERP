@@ -275,7 +275,7 @@ Public Class FrmReporteAnimalesPlantel
                    If(disponibles > 0, "Es provisional: aún hay " & disponibles.ToString("N0") & " animales sin vender. Su alimento ya se cuenta, pero su peso todavía no.", "")))
         agregar("Ganancia Diaria Peso", If(edadPromedio = 0, "-", Dividir(pesoPromedio, edadPromedio, "F3") & " kg"), "Kilos que ganó en promedio cada animal por día de vida.",
                 "Peso Promedio Venta ÷ Edad Promedio Venta  =  " & pesoPromedio.ToString("N2") & " ÷ " & edadPromedio.ToString("N2"), sinVentas)
-        agregar("Consumo Alimento Total", consumo.ToString("N0") & " kg", "Alimento que el molino envió para esta campaña, con sacos extra. Incluye lo que está en camino.", "",
+        agregar("Consumo Alimento Total (Desp. Molino)", consumo.ToString("N0") & " kg", "Alimento que el molino envió para esta campaña, con sacos extra. Incluye lo que está en camino.", "",
                 "No incluye las raciones compradas, porque no salen del molino.")
         agregar("Peso Total Bajada", pesoBajada.ToString("N2") & " kg", "Kilos que pesaban los animales cuando ingresaron al plantel.", "", "")
 

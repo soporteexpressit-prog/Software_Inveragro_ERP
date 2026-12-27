@@ -1,6 +1,7 @@
 ﻿Public Class FrmConsultarCalculoRpteLote
     'La lista llega armada desde el reporte, con los números de la campaña consultada
     Public Indicadores As List(Of IndicadorLote)
+    Public Subtitulo As String = ""
 
     Private Const ANCHO As Integer = 830
     Private Const ANCHO_TEXTO As Integer = 590
@@ -8,6 +9,7 @@
 
     Private Sub FrmConsultarCalculoRpteLote_Shown(sender As Object, e As EventArgs) Handles MyBase.Shown
         Try
+            If Subtitulo <> "" Then LblSubtitulo.Text = Subtitulo
             If Indicadores IsNot Nothing Then MostrarIndicadores()
         Catch ex As Exception
             clsBasicas.controlException(Name, ex)
@@ -85,6 +87,10 @@
             .Margin = New Padding(0, 2, 0, 1)
         }, 0, ficha.RowCount)
         ficha.RowCount += 1
+    End Sub
+
+    Private Sub FrmConsultarCalculoRpteLote_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+
     End Sub
 End Class
 

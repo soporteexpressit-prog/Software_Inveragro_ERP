@@ -34,50 +34,62 @@ Partial Class FrmConsultarCalculoRpteLote
         Me.Label6.Dock = System.Windows.Forms.DockStyle.Top
         Me.Label6.Font = New System.Drawing.Font("Verdana", 12.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label6.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
-        Me.Label6.Padding = New System.Windows.Forms.Padding(14, 0, 0, 0)
-        Me.Label6.Size = New System.Drawing.Size(884, 40)
+        Me.Label6.Location = New System.Drawing.Point(0, 0)
+        Me.Label6.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
+        Me.Label6.Name = "Label6"
+        Me.Label6.Padding = New System.Windows.Forms.Padding(21, 0, 0, 0)
+        Me.Label6.Size = New System.Drawing.Size(1326, 62)
+        Me.Label6.TabIndex = 2
         Me.Label6.Text = "¿CÓMO SE CALCULA CADA DATO?"
         Me.Label6.TextAlign = System.Drawing.ContentAlignment.BottomLeft
-        Me.Label6.Name = "Label6"
         '
         'LblSubtitulo
         '
         Me.LblSubtitulo.Dock = System.Windows.Forms.DockStyle.Top
         Me.LblSubtitulo.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.LblSubtitulo.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
-        Me.LblSubtitulo.Padding = New System.Windows.Forms.Padding(15, 0, 0, 0)
-        Me.LblSubtitulo.Size = New System.Drawing.Size(884, 26)
+        Me.LblSubtitulo.Location = New System.Drawing.Point(0, 62)
+        Me.LblSubtitulo.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
+        Me.LblSubtitulo.Name = "LblSubtitulo"
+        Me.LblSubtitulo.Padding = New System.Windows.Forms.Padding(22, 0, 0, 0)
+        Me.LblSubtitulo.Size = New System.Drawing.Size(1326, 40)
+        Me.LblSubtitulo.TabIndex = 1
         Me.LblSubtitulo.Text = "Las cuentas usan los números de la campaña que estás viendo."
         Me.LblSubtitulo.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
-        Me.LblSubtitulo.Name = "LblSubtitulo"
         '
         'PanelIndicadores
         '
         Me.PanelIndicadores.AutoScroll = True
         Me.PanelIndicadores.Dock = System.Windows.Forms.DockStyle.Fill
         Me.PanelIndicadores.FlowDirection = System.Windows.Forms.FlowDirection.TopDown
-        Me.PanelIndicadores.Padding = New System.Windows.Forms.Padding(12, 4, 0, 12)
+        Me.PanelIndicadores.Location = New System.Drawing.Point(0, 102)
+        Me.PanelIndicadores.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
+        Me.PanelIndicadores.Name = "PanelIndicadores"
+        Me.PanelIndicadores.Padding = New System.Windows.Forms.Padding(18, 6, 0, 18)
+        Me.PanelIndicadores.Size = New System.Drawing.Size(1326, 884)
         Me.PanelIndicadores.TabIndex = 0
         Me.PanelIndicadores.WrapContents = False
-        Me.PanelIndicadores.Name = "PanelIndicadores"
         '
         'Contenedor
         '
+        Me.Contenedor.BackColor = System.Drawing.Color.FromArgb(CType(CType(242, Byte), Integer), CType(CType(242, Byte), Integer), CType(CType(233, Byte), Integer))
         Me.Contenedor.Controls.Add(Me.PanelIndicadores)
         Me.Contenedor.Controls.Add(Me.LblSubtitulo)
         Me.Contenedor.Controls.Add(Me.Label6)
-        Me.Contenedor.BackColor = System.Drawing.Color.FromArgb(CType(CType(242, Byte), Integer), CType(CType(242, Byte), Integer), CType(CType(233, Byte), Integer))
         Me.Contenedor.Dock = System.Windows.Forms.DockStyle.Fill
         Me.Contenedor.Location = New System.Drawing.Point(0, 0)
-        Me.Contenedor.Size = New System.Drawing.Size(884, 641)
+        Me.Contenedor.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
         Me.Contenedor.Name = "Contenedor"
+        Me.Contenedor.Size = New System.Drawing.Size(1326, 986)
+        Me.Contenedor.TabIndex = 0
         '
         'FrmConsultarCalculoRpteLote
         '
-        Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
+        Me.AutoScaleDimensions = New System.Drawing.SizeF(9.0!, 20.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.ClientSize = New System.Drawing.Size(884, 641)
+        Me.ClientSize = New System.Drawing.Size(1326, 986)
         Me.Controls.Add(Me.Contenedor)
+        Me.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
         Me.MaximizeBox = False
         Me.MinimizeBox = False
         Me.Name = "FrmConsultarCalculoRpteLote"
