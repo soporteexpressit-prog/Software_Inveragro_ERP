@@ -50,6 +50,7 @@ Partial Class FrmControlPedidoAlimento
         Me.BtnReportePreparaciones = New System.Windows.Forms.ToolStripMenuItem()
         Me.BtnHistoricoPreparaciones = New System.Windows.Forms.ToolStripMenuItem()
         Me.BtnReporteSemanal = New System.Windows.Forms.ToolStripMenuItem()
+        Me.BtnReporteSeguimiento = New System.Windows.Forms.ToolStripMenuItem()
         Me.Panel2 = New System.Windows.Forms.Panel()
         Me.GrupoFiltros = New System.Windows.Forms.GroupBox()
         Me.btnBuscar = New System.Windows.Forms.Button()
@@ -175,7 +176,7 @@ Partial Class FrmControlPedidoAlimento
         'btnreporteRrhhctrlcapaci
         '
         Me.btnreporteRrhhctrlcapaci.Alignment = System.Windows.Forms.ToolStripItemAlignment.Right
-        Me.btnreporteRrhhctrlcapaci.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.BtnReportePreparaciones, Me.BtnHistoricoPreparaciones, Me.BtnReporteSemanal})
+        Me.btnreporteRrhhctrlcapaci.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.BtnReportePreparaciones, Me.BtnHistoricoPreparaciones, Me.BtnReporteSemanal, Me.BtnReporteSeguimiento})
         Me.btnreporteRrhhctrlcapaci.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.btnreporteRrhhctrlcapaci.ForeColor = System.Drawing.Color.White
         Me.btnreporteRrhhctrlcapaci.Image = Global.Formularios.My.Resources.Resources.reporte
@@ -202,6 +203,12 @@ Partial Class FrmControlPedidoAlimento
         Me.BtnReporteSemanal.Name = "BtnReporteSemanal"
         Me.BtnReporteSemanal.Size = New System.Drawing.Size(252, 22)
         Me.BtnReporteSemanal.Text = "Reporte Semanal"
+        '
+        'BtnReporteSeguimiento
+        '
+        Me.BtnReporteSeguimiento.Name = "BtnReporteSeguimiento"
+        Me.BtnReporteSeguimiento.Size = New System.Drawing.Size(252, 22)
+        Me.BtnReporteSeguimiento.Text = "Seguimiento de Alimento"
         '
         'Panel2
         '
@@ -469,5 +476,6 @@ Partial Class FrmControlPedidoAlimento
     Friend WithEvents btnreporteRrhhctrlcapaci As ToolStripDropDownButton
     Friend WithEvents BtnReportePreparaciones As ToolStripMenuItem
     Friend WithEvents BtnReporteSemanal As ToolStripMenuItem
+    Friend WithEvents BtnReporteSeguimiento As ToolStripMenuItem
     Friend WithEvents BtnHistoricoPreparaciones As ToolStripMenuItem
 End Class

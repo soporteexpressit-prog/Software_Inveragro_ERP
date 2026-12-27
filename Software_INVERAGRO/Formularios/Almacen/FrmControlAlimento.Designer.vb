@@ -51,6 +51,7 @@ Partial Class FrmControlAlimento
         Me.BtnReporteAnual = New System.Windows.Forms.ToolStripMenuItem()
         Me.BtnReporteSemanal = New System.Windows.Forms.ToolStripMenuItem()
         Me.ReporteRecepcionesDespachos = New System.Windows.Forms.ToolStripMenuItem()
+        Me.BtnReporteSeguimiento = New System.Windows.Forms.ToolStripMenuItem()
         Me.Panel2 = New System.Windows.Forms.Panel()
         Me.GroupBox1 = New System.Windows.Forms.GroupBox()
         Me.lblalmacen = New Infragistics.Win.Misc.UltraLabel()
@@ -185,7 +186,7 @@ Partial Class FrmControlAlimento
         'btnreporteRrhhctrlcapaci
         '
         Me.btnreporteRrhhctrlcapaci.Alignment = System.Windows.Forms.ToolStripItemAlignment.Right
-        Me.btnreporteRrhhctrlcapaci.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.BtnReporteAnual, Me.BtnReporteSemanal, Me.ReporteRecepcionesDespachos})
+        Me.btnreporteRrhhctrlcapaci.DropDownItems.AddRange(New System.Windows.Forms.ToolStripItem() {Me.BtnReporteAnual, Me.BtnReporteSemanal, Me.ReporteRecepcionesDespachos, Me.BtnReporteSeguimiento})
         Me.btnreporteRrhhctrlcapaci.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.btnreporteRrhhctrlcapaci.ForeColor = System.Drawing.Color.White
         Me.btnreporteRrhhctrlcapaci.Image = Global.Formularios.My.Resources.Resources.reporte
@@ -212,6 +213,12 @@ Partial Class FrmControlAlimento
         Me.ReporteRecepcionesDespachos.Name = "ReporteRecepcionesDespachos"
         Me.ReporteRecepcionesDespachos.Size = New System.Drawing.Size(243, 22)
         Me.ReporteRecepcionesDespachos.Text = "Despachos y Recepciones"
+        '
+        'BtnReporteSeguimiento
+        '
+        Me.BtnReporteSeguimiento.Name = "BtnReporteSeguimiento"
+        Me.BtnReporteSeguimiento.Size = New System.Drawing.Size(243, 22)
+        Me.BtnReporteSeguimiento.Text = "Seguimiento de Alimento"
         '
         'Panel2
         '
@@ -409,6 +416,7 @@ Partial Class FrmControlAlimento
     Friend WithEvents BtnReporteAnual As ToolStripMenuItem
     Friend WithEvents BtnReporteSemanal As ToolStripMenuItem
     Friend WithEvents ReporteRecepcionesDespachos As ToolStripMenuItem
+    Friend WithEvents BtnReporteSeguimiento As ToolStripMenuItem
     Friend WithEvents BtnVerFormula As ToolStripButton
     Friend WithEvents btnAsignarUnidadesMedida As ToolStripButton
     Friend WithEvents BtnEditarUnidadMedida As ToolStripButton

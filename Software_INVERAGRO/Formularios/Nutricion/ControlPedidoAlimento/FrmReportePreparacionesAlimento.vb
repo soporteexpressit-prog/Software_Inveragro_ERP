@@ -1,4 +1,5 @@
-﻿Imports CapaNegocio
+﻿Imports System.Globalization
+Imports CapaNegocio
 Imports CapaObjetos
 Imports Infragistics.Win
 

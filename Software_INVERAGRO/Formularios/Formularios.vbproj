@@ -591,6 +591,12 @@
     <Compile Include="Almacen\FrmReporteAlimentoAnual.vb">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Include="Almacen\FrmReporteSeguimientoAlimento.Designer.vb">
+      <DependentUpon>FrmReporteSeguimientoAlimento.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Almacen\FrmReporteSeguimientoAlimento.vb">
+      <SubType>Form</SubType>
+    </Compile>
     <Compile Include="Almacen\FrmReporteGastosVarios.Designer.vb">
       <DependentUpon>FrmReporteGastosVarios.vb</DependentUpon>
     </Compile>
@@ -4388,6 +4394,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Almacen\FrmReporteAlimentoAnual.resx">
       <DependentUpon>FrmReporteAlimentoAnual.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Almacen\FrmReporteSeguimientoAlimento.resx">
+      <DependentUpon>FrmReporteSeguimientoAlimento.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Almacen\FrmReporteGastosVarios.resx">
       <DependentUpon>FrmReporteGastosVarios.vb</DependentUpon>

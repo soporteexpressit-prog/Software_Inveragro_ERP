@@ -1,116 +1,107 @@
 ﻿Public Class FrmConsultarCalculoRpteLote
+    'La lista llega armada desde el reporte, con los números de la campaña consultada
+    Public Indicadores As List(Of IndicadorLote)
 
-    ' Valores que pueden ser pasados desde el formulario que invoca este dialog
-    Public Consumo As Decimal = -1
-    Public PesoVenta As Decimal = -1
-    Public PesoBajada As Decimal = -1
-    Public PesoPromedioVenta As Decimal = -1
-    Public EdadPromedioLote As Decimal = -1
-    Public TotalDisponibles As Integer = -1
-    Public TotalLotes As Decimal = -1
-    Public TotalMortalidad As Integer = -1
-    Public TotalIngreso As Integer = -1
-    Public TotalEmergencia As Integer = -1
+    Private Const ANCHO As Integer = 830
+    Private Const ANCHO_TEXTO As Integer = 590
+    Private ReadOnly verde As Color = Color.FromArgb(54, 89, 60)
 
-    Private Sub FrmConsultarCalculoRpteLote_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+    Private Sub FrmConsultarCalculoRpteLote_Shown(sender As Object, e As EventArgs) Handles MyBase.Shown
         Try
-            Dim sb As New System.Text.StringBuilder()
-            sb.AppendLine("Conversion Alimenticia (CF) = Consumo total / Ganancia de peso total")
-            sb.AppendLine("  - Donde:")
-            sb.AppendLine("    Consumo total = total de alimento consumido en la campaña (variable 'consumo')")
-            sb.AppendLine("    Ganancia de peso total = Peso de venta (promedio por animal * n) - Peso inicial (peso de bajada)")
-            sb.AppendLine()
-            sb.AppendLine("Ejemplo (según implementacion en el reporte):")
-            sb.AppendLine("  CF = consumo / (pesoVenta - pesoBajada)")
-            sb.AppendLine()
-            sb.AppendLine("Ganancia de peso diario (GPD) = Peso promedio de venta / Edad promedio de lote")
-            sb.AppendLine("  - Peso promedio de venta = promedio de pesos de venta por animal (""Peso Promedio Venta (kg)"")")
-            sb.AppendLine("  - Edad promedio de lote = edad promedio al momento de venta (""edadPromedioLote"")")
-            sb.AppendLine()
-            sb.AppendLine("Edad promedio de venta = (Sum(edad_i * numero_animales_i) ) / Total_animales")
-            sb.AppendLine()
-            sb.AppendLine("Aprox. venta por semana = Total disponibles para venta / totalLotes")
-            sb.AppendLine()
-            sb.AppendLine("Porcentaje Mortalidad Campaña = (Total Mortalidad / Total Ingresos) * 100")
-            sb.AppendLine("  - Total Mortalidad = suma de los campos 'Mortalidad' y 'Regularizacion' en el reporte")
-            sb.AppendLine()
-            sb.AppendLine("Porcentaje Emergencia Campaña = (Total Emergencia / Total Ingresos) * 100")
-            sb.AppendLine()
-            sb.AppendLine("Sumas y Totales:")
-            sb.AppendLine("  - Total Ingreso = Sum(Ingreso)")
-            sb.AppendLine("  - Total Retorno = Sum(Retorno)")
-            sb.AppendLine("  - Total Mortalidad = Sum(Mortalidad + Regularizacion)")
-            sb.AppendLine("  - Total Vendidos = Sum(Vendidos)")
-            sb.AppendLine()
-            sb.AppendLine("Formato y notas:")
-            sb.AppendLine("  - Valores Nulos: cuando no hay datos se muestran como '-' o 0 segun corresponda")
-            sb.AppendLine("  - Formatos numericos usados en el reporte: 'N0' para enteros, 'F2' para decimales con 2 digitos")
-            sb.AppendLine()
-            sb.AppendLine("Variables usadas en calculos (nombres tal como aparecen en el DataTable):")
-            sb.AppendLine("  consumo, peso, pesoConsumoDonacion, edadPromedioLote, pesoPromedioVentaLote, totalLotes, Ingreso, Retorno, Mortalidad, Regularizacion, Vendidos, Disponibles para Venta")
-            sb.AppendLine()
-            sb.AppendLine("En el Consumo Alimento Total de la Campaña (kg) se toma lo de MOLINO")
-
-            ' Si se proporcionaron valores, agregamos ejemplos numéricos usando esos parámetros
-            If PesoPromedioVenta >= 0 AndAlso EdadPromedioLote >= 0 Then
-                sb.AppendLine()
-                sb.AppendLine("Ejemplo con valores del reporte:")
-                sb.AppendLine("  - Peso promedio de venta: " & PesoPromedioVenta.ToString("F2") & " kg")
-                sb.AppendLine("  - Edad promedio de lote: " & EdadPromedioLote.ToString("F2") & " días")
-                If EdadPromedioLote <> 0 Then
-                    Dim gpd As Decimal = PesoPromedioVenta / EdadPromedioLote
-                    sb.AppendLine("  - Ganancia de peso diario (GPD) = " & gpd.ToString("F3") & " kg/día")
-                End If
-            End If
-
-            If Consumo >= 0 AndAlso PesoVenta >= 0 AndAlso PesoBajada >= 0 Then
-                sb.AppendLine()
-                sb.AppendLine("Ejemplo Conversion Alimenticia con valores del reporte:")
-                sb.AppendLine("  - Consumo total: " & Consumo.ToString("F2") & " kg")
-                sb.AppendLine("  - Peso venta (total o promedio segun contexto): " & PesoVenta.ToString("F2") & " kg")
-                sb.AppendLine("  - Peso bajada (peso inicial): " & PesoBajada.ToString("F2") & " kg")
-                Dim denom As Decimal = PesoVenta - PesoBajada
-                If denom <> 0 Then
-                    Dim cf As Decimal = Consumo / denom
-                    sb.AppendLine("  - CF = " & Consumo.ToString("F2") & " / (" & PesoVenta.ToString("F2") & " - " & PesoBajada.ToString("F2") & ") = " & cf.ToString("F3"))
-                Else
-                    sb.AppendLine("  - CF: denominador cero (pesoVenta - pesoBajada = 0), no se puede calcular")
-                End If
-            End If
-
-            If TotalDisponibles >= 0 AndAlso TotalLotes > 0 Then
-                sb.AppendLine()
-                sb.AppendLine("Aprox. venta por semana = Total disponibles para venta / totalLotes")
-                sb.AppendLine("  - Total disponibles: " & TotalDisponibles.ToString())
-                sb.AppendLine("  - Total lotes: " & TotalLotes.ToString("F2"))
-                sb.AppendLine("  - Resultado ejemplo: " & (TotalDisponibles / TotalLotes).ToString("F2"))
-            End If
-
-            If TotalMortalidad >= 0 AndAlso TotalIngreso > 0 Then
-                sb.AppendLine()
-                sb.AppendLine("Porcentaje Mortalidad Campaña = (Total Mortalidad / Total Ingresos) * 100")
-                sb.AppendLine("  - Total Mortalidad: " & TotalMortalidad.ToString())
-                sb.AppendLine("  - Total Ingresos: " & TotalIngreso.ToString())
-                sb.AppendLine("  - Porcentaje ejemplo: " & ((TotalMortalidad / TotalIngreso) * 100).ToString("F2") & "%")
-            End If
-
-            If TotalEmergencia >= 0 AndAlso TotalIngreso > 0 Then
-                sb.AppendLine()
-                sb.AppendLine("Porcentaje Emergencia Campaña = (Total Emergencia / Total Ingresos) * 100")
-                sb.AppendLine("  - Total Emergencia: " & TotalEmergencia.ToString())
-                sb.AppendLine("  - Porcentaje ejemplo: " & ((TotalEmergencia / TotalIngreso) * 100).ToString("F2") & "%")
-            End If
-
-            ' Asigna el texto al RichTextBox si existe en el formulario
-            Dim controlesEncontrados() As Control = Me.Controls.Find("rtbFormulas", True)
-            If controlesEncontrados.Length > 0 Then
-                Dim rtb As RichTextBox = CType(controlesEncontrados(0), RichTextBox)
-                rtb.Text = sb.ToString()
-            End If
-
+            If Indicadores IsNot Nothing Then MostrarIndicadores()
         Catch ex As Exception
             clsBasicas.controlException(Name, ex)
         End Try
     End Sub
 
+    Private Sub MostrarIndicadores()
+        PanelIndicadores.SuspendLayout()
+        Dim grupoActual As String = ""
+        For Each indicador As IndicadorLote In Indicadores
+            If indicador.Grupo <> grupoActual Then
+                grupoActual = indicador.Grupo
+                PanelIndicadores.Controls.Add(CrearTituloGrupo(indicador))
+            End If
+            PanelIndicadores.Controls.Add(CrearFicha(indicador))
+        Next
+        PanelIndicadores.ResumeLayout()
+    End Sub
+
+    Private Function CrearTituloGrupo(indicador As IndicadorLote) As Label
+        Return New Label With {
+            .Text = indicador.Grupo,
+            .BackColor = indicador.ColorGrupo,
+            .ForeColor = Color.White,
+            .Font = New Font("Verdana", 9.0!, FontStyle.Bold),
+            .TextAlign = ContentAlignment.MiddleLeft,
+            .Padding = New Padding(8, 0, 0, 0),
+            .Size = New Size(ANCHO, 26),
+            .Margin = New Padding(3, 12, 3, 0)
+        }
+    End Function
+
+    'Nombre, explicación y cuenta a la izquierda; el resultado grande a la derecha
+    Private Function CrearFicha(indicador As IndicadorLote) As TableLayoutPanel
+        Dim ficha As New TableLayoutPanel With {
+            .BackColor = Color.White,
+            .ColumnCount = 2,
+            .AutoSize = True,
+            .MinimumSize = New Size(ANCHO, 0),
+            .MaximumSize = New Size(ANCHO, 0),
+            .Padding = New Padding(8, 6, 8, 8),
+            .Margin = New Padding(3, 0, 3, 1)
+        }
+        ficha.ColumnStyles.Add(New ColumnStyle(SizeType.Percent, 100))
+        ficha.ColumnStyles.Add(New ColumnStyle(SizeType.Absolute, 200))
+
+        AgregarTexto(ficha, indicador.Nombre, New Font("Verdana", 9.0!, FontStyle.Bold), verde)
+        AgregarTexto(ficha, indicador.Explicacion, New Font("Verdana", 8.25!), Color.Black)
+        AgregarTexto(ficha, indicador.Cuenta, New Font("Segoe UI", 9.5!, FontStyle.Bold), Color.FromArgb(60, 60, 60))
+        AgregarTexto(ficha, indicador.Nota, New Font("Verdana", 8.0!, FontStyle.Italic), Color.FromArgb(176, 84, 0))
+
+        If indicador.Resultado <> "" Then
+            Dim resultado As New Label With {
+                .Text = indicador.Resultado,
+                .Font = New Font("Segoe UI", 14.0!, FontStyle.Bold),
+                .ForeColor = Color.Black,
+                .TextAlign = ContentAlignment.MiddleRight,
+                .Dock = DockStyle.Fill
+            }
+            ficha.Controls.Add(resultado, 1, 0)
+            ficha.SetRowSpan(resultado, ficha.RowCount)
+        End If
+        Return ficha
+    End Function
+
+    Private Sub AgregarTexto(ficha As TableLayoutPanel, texto As String, fuente As Font, color As Color)
+        If texto = "" Then Return
+        ficha.RowStyles.Add(New RowStyle(SizeType.AutoSize))
+        ficha.Controls.Add(New Label With {
+            .Text = texto,
+            .Font = fuente,
+            .ForeColor = color,
+            .AutoSize = True,
+            .MaximumSize = New Size(ANCHO_TEXTO, 0),
+            .Margin = New Padding(0, 2, 0, 1)
+        }, 0, ficha.RowCount)
+        ficha.RowCount += 1
+    End Sub
+End Class
+
+'Un dato del reporte explicado: sirve para la ventana de ayuda y para los mensajes al pasar el mouse
+Public Class IndicadorLote
+    Public Property Grupo As String
+    Public Property ColorGrupo As Color
+    Public Property Nombre As String
+    Public Property Resultado As String = ""
+    Public Property Explicacion As String
+    Public Property Cuenta As String = ""
+    Public Property Nota As String = ""
+
+    Public Function TextoAyuda() As String
+        Dim lineas As New List(Of String) From {Explicacion}
+        If Cuenta <> "" Then lineas.Add(Cuenta)
+        If Nota <> "" Then lineas.Add(Nota)
+        Return String.Join(vbCrLf, lineas)
+    End Function
 End Class

@@ -313,6 +313,15 @@ Public Class FrmControlPedidoAlimento
         End Try
     End Sub
 
+    Private Sub BtnReporteSeguimiento_Click(sender As Object, e As EventArgs) Handles BtnReporteSeguimiento.Click
+        Try
+            Dim frm As New FrmReporteSeguimientoAlimento
+            frm.ShowDialog()
+        Catch ex As Exception
+            clsBasicas.controlException(Name, ex)
+        End Try
+    End Sub
+
     Private Sub BtnHistoricoPreparaciones_Click(sender As Object, e As EventArgs) Handles BtnHistoricoPreparaciones.Click
         Try
             Dim frm As New FrmHistoricoPreparaciones

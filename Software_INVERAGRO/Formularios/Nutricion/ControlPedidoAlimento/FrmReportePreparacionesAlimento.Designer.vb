@@ -103,9 +103,8 @@ Partial Class FrmReportePreparacionesAlimento
         Me.Panel2.Controls.Add(Me.ToolStrip1)
         Me.Panel2.Dock = System.Windows.Forms.DockStyle.Fill
         Me.Panel2.Location = New System.Drawing.Point(0, 0)
-        Me.Panel2.Margin = New System.Windows.Forms.Padding(2)
         Me.Panel2.Name = "Panel2"
-        Me.Panel2.Size = New System.Drawing.Size(1529, 746)
+        Me.Panel2.Size = New System.Drawing.Size(2294, 1148)
         Me.Panel2.TabIndex = 10
         '
         'btnBuscar
@@ -114,10 +113,11 @@ Partial Class FrmReportePreparacionesAlimento
         Me.btnBuscar.Font = New System.Drawing.Font("Verdana", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.btnBuscar.Image = CType(resources.GetObject("btnBuscar.Image"), System.Drawing.Image)
         Me.btnBuscar.ImageAlign = System.Drawing.ContentAlignment.MiddleLeft
-        Me.btnBuscar.Location = New System.Drawing.Point(379, 47)
+        Me.btnBuscar.Location = New System.Drawing.Point(568, 72)
+        Me.btnBuscar.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
         Me.btnBuscar.Name = "btnBuscar"
-        Me.btnBuscar.Padding = New System.Windows.Forms.Padding(4, 0, 4, 0)
-        Me.btnBuscar.Size = New System.Drawing.Size(92, 31)
+        Me.btnBuscar.Padding = New System.Windows.Forms.Padding(6, 0, 6, 0)
+        Me.btnBuscar.Size = New System.Drawing.Size(138, 48)
         Me.btnBuscar.TabIndex = 187
         Me.btnBuscar.Text = "Buscar"
         Me.btnBuscar.TextAlign = System.Drawing.ContentAlignment.MiddleRight
@@ -126,12 +126,11 @@ Partial Class FrmReportePreparacionesAlimento
         'NumSemana
         '
         Me.NumSemana.Font = New System.Drawing.Font("Verdana", 10.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.NumSemana.Location = New System.Drawing.Point(275, 52)
-        Me.NumSemana.Margin = New System.Windows.Forms.Padding(2)
-        Me.NumSemana.Maximum = New Decimal(New Integer() {52, 0, 0, 0})
+        Me.NumSemana.Location = New System.Drawing.Point(412, 80)
+        Me.NumSemana.Maximum = New Decimal(New Integer() {53, 0, 0, 0})
         Me.NumSemana.Minimum = New Decimal(New Integer() {1, 0, 0, 0})
         Me.NumSemana.Name = "NumSemana"
-        Me.NumSemana.Size = New System.Drawing.Size(65, 24)
+        Me.NumSemana.Size = New System.Drawing.Size(98, 32)
         Me.NumSemana.TabIndex = 186
         Me.NumSemana.Value = New Decimal(New Integer() {1, 0, 0, 0})
         '
@@ -141,10 +140,10 @@ Partial Class FrmReportePreparacionesAlimento
         Me.Label4.BackColor = System.Drawing.Color.Transparent
         Me.Label4.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label4.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
-        Me.Label4.Location = New System.Drawing.Point(197, 55)
-        Me.Label4.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
+        Me.Label4.Location = New System.Drawing.Point(296, 85)
+        Me.Label4.Margin = New System.Windows.Forms.Padding(6, 0, 6, 0)
         Me.Label4.Name = "Label4"
-        Me.Label4.Size = New System.Drawing.Size(69, 14)
+        Me.Label4.Size = New System.Drawing.Size(104, 22)
         Me.Label4.TabIndex = 185
         Me.Label4.Text = "Semana :"
         '
@@ -154,10 +153,10 @@ Partial Class FrmReportePreparacionesAlimento
         Me.Label1.BackColor = System.Drawing.Color.Transparent
         Me.Label1.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label1.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
-        Me.Label1.Location = New System.Drawing.Point(23, 55)
-        Me.Label1.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
+        Me.Label1.Location = New System.Drawing.Point(34, 85)
+        Me.Label1.Margin = New System.Windows.Forms.Padding(6, 0, 6, 0)
         Me.Label1.Name = "Label1"
-        Me.Label1.Size = New System.Drawing.Size(41, 14)
+        Me.Label1.Size = New System.Drawing.Size(62, 22)
         Me.Label1.TabIndex = 184
         Me.Label1.Text = "Año :"
         '
@@ -165,10 +164,9 @@ Partial Class FrmReportePreparacionesAlimento
         '
         Me.CmbAnios.Font = New System.Drawing.Font("Microsoft Sans Serif", 10.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.CmbAnios.FormattingEnabled = True
-        Me.CmbAnios.Location = New System.Drawing.Point(74, 52)
-        Me.CmbAnios.Margin = New System.Windows.Forms.Padding(2)
+        Me.CmbAnios.Location = New System.Drawing.Point(111, 80)
         Me.CmbAnios.Name = "CmbAnios"
-        Me.CmbAnios.Size = New System.Drawing.Size(107, 24)
+        Me.CmbAnios.Size = New System.Drawing.Size(158, 33)
         Me.CmbAnios.TabIndex = 183
         '
         'lblPeriodo
@@ -177,10 +175,10 @@ Partial Class FrmReportePreparacionesAlimento
         Me.lblPeriodo.BackColor = System.Drawing.Color.Transparent
         Me.lblPeriodo.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.lblPeriodo.ForeColor = System.Drawing.Color.Black
-        Me.lblPeriodo.Location = New System.Drawing.Point(636, 55)
-        Me.lblPeriodo.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
+        Me.lblPeriodo.Location = New System.Drawing.Point(954, 85)
+        Me.lblPeriodo.Margin = New System.Windows.Forms.Padding(6, 0, 6, 0)
         Me.lblPeriodo.Name = "lblPeriodo"
-        Me.lblPeriodo.Size = New System.Drawing.Size(60, 14)
+        Me.lblPeriodo.Size = New System.Drawing.Size(89, 22)
         Me.lblPeriodo.TabIndex = 179
         Me.lblPeriodo.Text = "FECHAS"
         '
@@ -190,10 +188,10 @@ Partial Class FrmReportePreparacionesAlimento
         Me.Label3.BackColor = System.Drawing.Color.Transparent
         Me.Label3.Font = New System.Drawing.Font("Verdana", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
         Me.Label3.ForeColor = System.Drawing.Color.FromArgb(CType(CType(54, Byte), Integer), CType(CType(89, Byte), Integer), CType(CType(60, Byte), Integer))
-        Me.Label3.Location = New System.Drawing.Point(561, 55)
-        Me.Label3.Margin = New System.Windows.Forms.Padding(4, 0, 4, 0)
+        Me.Label3.Location = New System.Drawing.Point(842, 85)
+        Me.Label3.Margin = New System.Windows.Forms.Padding(6, 0, 6, 0)
         Me.Label3.Name = "Label3"
-        Me.Label3.Size = New System.Drawing.Size(67, 14)
+        Me.Label3.Size = New System.Drawing.Size(100, 22)
         Me.Label3.TabIndex = 178
         Me.Label3.Text = "Periodo :"
         '
@@ -210,10 +208,10 @@ Partial Class FrmReportePreparacionesAlimento
         Me.UltraGroupBox2.HeaderAppearance = Appearance17
         Me.UltraGroupBox2.HeaderBorderStyle = Infragistics.Win.UIElementBorderStyle.Rounded4Thick
         Me.UltraGroupBox2.HeaderPosition = Infragistics.Win.Misc.GroupBoxHeaderPosition.TopOnBorder
-        Me.UltraGroupBox2.Location = New System.Drawing.Point(416, 93)
-        Me.UltraGroupBox2.Margin = New System.Windows.Forms.Padding(4)
+        Me.UltraGroupBox2.Location = New System.Drawing.Point(624, 143)
+        Me.UltraGroupBox2.Margin = New System.Windows.Forms.Padding(6, 6, 6, 6)
         Me.UltraGroupBox2.Name = "UltraGroupBox2"
-        Me.UltraGroupBox2.Size = New System.Drawing.Size(1103, 643)
+        Me.UltraGroupBox2.Size = New System.Drawing.Size(1654, 989)
         Me.UltraGroupBox2.TabIndex = 159
         Me.UltraGroupBox2.Text = "CANTIDAD DE INSUMOS DE FORMULA POR SEMANA"
         '
@@ -221,9 +219,10 @@ Partial Class FrmReportePreparacionesAlimento
         '
         Me.Ptbx_Cargando.Anchor = System.Windows.Forms.AnchorStyles.None
         Me.Ptbx_Cargando.Image = Global.Formularios.My.Resources.Resources.loader
-        Me.Ptbx_Cargando.Location = New System.Drawing.Point(528, 308)
+        Me.Ptbx_Cargando.Location = New System.Drawing.Point(792, 474)
+        Me.Ptbx_Cargando.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
         Me.Ptbx_Cargando.Name = "Ptbx_Cargando"
-        Me.Ptbx_Cargando.Size = New System.Drawing.Size(43, 37)
+        Me.Ptbx_Cargando.Size = New System.Drawing.Size(64, 57)
         Me.Ptbx_Cargando.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage
         Me.Ptbx_Cargando.TabIndex = 176
         Me.Ptbx_Cargando.TabStop = False
@@ -299,9 +298,10 @@ Partial Class FrmReportePreparacionesAlimento
         Me.dtgListadoCantidadInsumos.DisplayLayout.ViewStyleBand = Infragistics.Win.UltraWinGrid.ViewStyleBand.OutlookGroupBy
         Me.dtgListadoCantidadInsumos.Dock = System.Windows.Forms.DockStyle.Fill
         Me.dtgListadoCantidadInsumos.Font = New System.Drawing.Font("Arial", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.dtgListadoCantidadInsumos.Location = New System.Drawing.Point(3, 23)
+        Me.dtgListadoCantidadInsumos.Location = New System.Drawing.Point(3, 31)
+        Me.dtgListadoCantidadInsumos.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
         Me.dtgListadoCantidadInsumos.Name = "dtgListadoCantidadInsumos"
-        Me.dtgListadoCantidadInsumos.Size = New System.Drawing.Size(1097, 617)
+        Me.dtgListadoCantidadInsumos.Size = New System.Drawing.Size(1648, 955)
         Me.dtgListadoCantidadInsumos.TabIndex = 175
         Me.dtgListadoCantidadInsumos.Text = "UltraGrid1"
         '
@@ -318,10 +318,10 @@ Partial Class FrmReportePreparacionesAlimento
         Me.UltraGroupBox1.HeaderAppearance = Appearance34
         Me.UltraGroupBox1.HeaderBorderStyle = Infragistics.Win.UIElementBorderStyle.Rounded4Thick
         Me.UltraGroupBox1.HeaderPosition = Infragistics.Win.Misc.GroupBoxHeaderPosition.TopOnBorder
-        Me.UltraGroupBox1.Location = New System.Drawing.Point(13, 93)
-        Me.UltraGroupBox1.Margin = New System.Windows.Forms.Padding(4)
+        Me.UltraGroupBox1.Location = New System.Drawing.Point(20, 143)
+        Me.UltraGroupBox1.Margin = New System.Windows.Forms.Padding(6, 6, 6, 6)
         Me.UltraGroupBox1.Name = "UltraGroupBox1"
-        Me.UltraGroupBox1.Size = New System.Drawing.Size(395, 643)
+        Me.UltraGroupBox1.Size = New System.Drawing.Size(592, 989)
         Me.UltraGroupBox1.TabIndex = 158
         Me.UltraGroupBox1.Text = "PEDIDOS DE ALIMENTO"
         '
@@ -329,9 +329,10 @@ Partial Class FrmReportePreparacionesAlimento
         '
         Me.CargandoIcon.Anchor = System.Windows.Forms.AnchorStyles.None
         Me.CargandoIcon.Image = Global.Formularios.My.Resources.Resources.loader
-        Me.CargandoIcon.Location = New System.Drawing.Point(179, 307)
+        Me.CargandoIcon.Location = New System.Drawing.Point(268, 472)
+        Me.CargandoIcon.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
         Me.CargandoIcon.Name = "CargandoIcon"
-        Me.CargandoIcon.Size = New System.Drawing.Size(43, 37)
+        Me.CargandoIcon.Size = New System.Drawing.Size(64, 57)
         Me.CargandoIcon.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage
         Me.CargandoIcon.TabIndex = 177
         Me.CargandoIcon.TabStop = False
@@ -407,9 +408,10 @@ Partial Class FrmReportePreparacionesAlimento
         Me.dtgListadoPedidosAlimento.DisplayLayout.ViewStyleBand = Infragistics.Win.UltraWinGrid.ViewStyleBand.OutlookGroupBy
         Me.dtgListadoPedidosAlimento.Dock = System.Windows.Forms.DockStyle.Fill
         Me.dtgListadoPedidosAlimento.Font = New System.Drawing.Font("Arial", 8.25!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
-        Me.dtgListadoPedidosAlimento.Location = New System.Drawing.Point(3, 23)
+        Me.dtgListadoPedidosAlimento.Location = New System.Drawing.Point(3, 31)
+        Me.dtgListadoPedidosAlimento.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
         Me.dtgListadoPedidosAlimento.Name = "dtgListadoPedidosAlimento"
-        Me.dtgListadoPedidosAlimento.Size = New System.Drawing.Size(389, 617)
+        Me.dtgListadoPedidosAlimento.Size = New System.Drawing.Size(586, 955)
         Me.dtgListadoPedidosAlimento.TabIndex = 176
         Me.dtgListadoPedidosAlimento.Text = "UltraGrid1"
         '
@@ -420,10 +422,10 @@ Partial Class FrmReportePreparacionesAlimento
         Me.ToolStrip1.ImageScalingSize = New System.Drawing.Size(20, 20)
         Me.ToolStrip1.Items.AddRange(New System.Windows.Forms.ToolStripItem() {Me.btnCerrar})
         Me.ToolStrip1.Location = New System.Drawing.Point(0, 0)
-        Me.ToolStrip1.Margin = New System.Windows.Forms.Padding(2)
+        Me.ToolStrip1.Margin = New System.Windows.Forms.Padding(3, 3, 3, 3)
         Me.ToolStrip1.Name = "ToolStrip1"
-        Me.ToolStrip1.Padding = New System.Windows.Forms.Padding(0, 0, 2, 0)
-        Me.ToolStrip1.Size = New System.Drawing.Size(1529, 38)
+        Me.ToolStrip1.Padding = New System.Windows.Forms.Padding(0, 0, 3, 0)
+        Me.ToolStrip1.Size = New System.Drawing.Size(2294, 40)
         Me.ToolStrip1.TabIndex = 52
         Me.ToolStrip1.Text = "ToolStrip1"
         '
@@ -436,7 +438,7 @@ Partial Class FrmReportePreparacionesAlimento
         Me.btnCerrar.Margin = New System.Windows.Forms.Padding(5)
         Me.btnCerrar.Name = "btnCerrar"
         Me.btnCerrar.Padding = New System.Windows.Forms.Padding(2)
-        Me.btnCerrar.Size = New System.Drawing.Size(66, 28)
+        Me.btnCerrar.Size = New System.Drawing.Size(84, 30)
         Me.btnCerrar.Text = "Salir"
         Me.btnCerrar.ToolTipText = "Cerrar"
         '
@@ -448,10 +450,11 @@ Partial Class FrmReportePreparacionesAlimento
         '
         'FrmReportePreparacionesAlimento
         '
-        Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
+        Me.AutoScaleDimensions = New System.Drawing.SizeF(9.0!, 20.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.ClientSize = New System.Drawing.Size(1529, 746)
+        Me.ClientSize = New System.Drawing.Size(2294, 1148)
         Me.Controls.Add(Me.Panel2)
+        Me.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
         Me.Name = "FrmReportePreparacionesAlimento"
         Me.Text = "REPORTE PREPARACIONES DE ALIMENTO"
         Me.Panel2.ResumeLayout(False)

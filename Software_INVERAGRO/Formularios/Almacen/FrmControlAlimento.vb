@@ -152,6 +152,15 @@ Public Class FrmControlAlimento
         End Try
     End Sub
 
+    Private Sub BtnReporteSeguimiento_Click(sender As Object, e As EventArgs) Handles BtnReporteSeguimiento.Click
+        Try
+            Dim f As New FrmReporteSeguimientoAlimento
+            f.ShowDialog()
+        Catch ex As Exception
+            clsBasicas.controlException(Name, ex)
+        End Try
+    End Sub
+
     Private Sub BtnVerFormula_Click(sender As Object, e As EventArgs) Handles BtnVerFormula.Click
         Try
             Dim frm As New FrmVerFormulaAlmacen

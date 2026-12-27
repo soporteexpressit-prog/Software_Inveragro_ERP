@@ -206,7 +206,7 @@ Public Class cnControlAlimento
         Return cls_at.Cd_EliminarDetalleAlimentoGrupo("[w_pa_cancelar_alimento_grupo]", obj)
     End Function
 
-    Public Function Cn_ReporteSemanalPedidoAlimento(obj As coControlAlimento) As DataTable
+    Public Function Cn_ReporteSemanalPedidoAlimento(obj As coControlAlimento) As DataSet
         Return cls_at.Cd_ReporteSemanalPedidoAlimento("[w_pa_reporte_semanal_pedidos_alimento_consolidado]", obj)
     End Function
 
@@ -216,5 +216,9 @@ Public Class cnControlAlimento
 
     Public Function Cn_ReporteConsumoPresupuestoRecria(ByRef obj As coControlAlimento) As DataSet
         Return cls_at.Cd_ReporteConsumoPresupuestoRecria("[w_pa_reporte_consumo_presupuesto_recria]", obj)
+    End Function
+
+    Public Function Cn_ReporteSeguimientoAlimento(ByRef obj As coControlAlimento) As DataSet
+        Return cls_at.Cd_ReporteSeguimientoAlimento("[w_pa_reporte_seguimiento_alimento]", obj)
     End Function
 End Class

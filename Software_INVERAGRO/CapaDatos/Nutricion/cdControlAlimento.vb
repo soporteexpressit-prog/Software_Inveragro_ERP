@@ -895,21 +895,24 @@ Public Class cdControlAlimento
         End Try
     End Function
 
-    Public Function Cd_ReporteSemanalPedidoAlimento(name As String, obj As coControlAlimento) As DataTable
-        Dim dt As New DataTable
+    Public Function Cd_ReporteSemanalPedidoAlimento(name As String, obj As coControlAlimento) As DataSet
+        Dim ds As New DataSet
         Try
             con.Abrir()
             Dim da As New SqlDataAdapter(name, con.con)
-            da.SelectCommand.CommandType = 4
+            da.SelectCommand.CommandType = CommandType.StoredProcedure
+            da.SelectCommand.CommandTimeout = 120
             da.SelectCommand.Parameters.AddWithValue("@fechaDesde", obj.FechaDesde)
             da.SelectCommand.Parameters.AddWithValue("@fechaHasta", obj.FechaHasta)
             da.SelectCommand.Parameters.AddWithValue("@idUbicacion", obj.IdUbicacion)
-            da.Fill(dt)
+            da.SelectCommand.Parameters.AddWithValue("@unidad", obj.Unidad)
+            da.Fill(ds)
         Catch ex As Exception
             Throw ex
+        Finally
+            con.Salir()
         End Try
-        con.Salir()
-        Return dt
+        Return ds
     End Function
 
     Public Function Cd_ModificarCampañaPedido(name As String, obj As coControlAlimento) As String
@@ -956,6 +959,28 @@ Public Class cdControlAlimento
             Throw ex
         End Try
         con.Salir()
+        Return ds
+    End Function
+
+    Public Function Cd_ReporteSeguimientoAlimento(name As String, obj As coControlAlimento) As DataSet
+        Dim ds As New DataSet
+        Try
+            con.Abrir()
+            Dim da As New SqlDataAdapter(name, con.con)
+            da.SelectCommand.CommandType = CommandType.StoredProcedure
+            da.SelectCommand.CommandTimeout = 120
+            'Sin fechas se envía NULL: el procedimiento trae toda la campaña
+            da.SelectCommand.Parameters.Add("@fechaInicio", SqlDbType.Date).Value = If(obj.FechaDesde.HasValue, CObj(obj.FechaDesde.Value), DBNull.Value)
+            da.SelectCommand.Parameters.Add("@fechaFin", SqlDbType.Date).Value = If(obj.FechaHasta.HasValue, CObj(obj.FechaHasta.Value), DBNull.Value)
+            da.SelectCommand.Parameters.AddWithValue("@idUbicacion", obj.IdUbicacion)
+            da.SelectCommand.Parameters.AddWithValue("@idCampaña", obj.IdCampana)
+            da.SelectCommand.Parameters.AddWithValue("@unidad", obj.Unidad)
+            da.Fill(ds)
+        Catch ex As Exception
+            Throw ex
+        Finally
+            con.Salir()
+        End Try
         Return ds
     End Function
 End Class

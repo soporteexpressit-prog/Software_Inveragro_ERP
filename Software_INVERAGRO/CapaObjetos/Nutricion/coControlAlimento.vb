@@ -42,6 +42,7 @@
     Private _IdArea As Integer
     Private _IdLote As Integer
     Private _IdGrupo As Integer
+    Private _Unidad As String
 
     Public Property Codigo As Integer
         Get
@@ -426,6 +427,15 @@
         End Get
         Set(value As Integer)
             _IdGrupo = value
+        End Set
+    End Property
+
+    Public Property Unidad As String
+        Get
+            Return _Unidad
+        End Get
+        Set(value As String)
+            _Unidad = value
         End Set
     End Property
 End Class
