@@ -2395,18 +2395,19 @@ Public Class clsBasicas
         Return edadPIC
     End Function
 
-    Public Shared Function LlenarComboAnios(cb As ComboBox, Optional anioInicio As Integer = 2024)
-        Dim anioFin As Integer = DateTime.Now.Year
+    Public Shared Sub LlenarComboAnios(cb As ComboBox, Optional anioInicio As Integer = 2024)
+        Dim anioActual As Integer = DateTime.Now.Year
+        Dim anioFin As Integer = anioActual + 1   ' un año más en la lista
+
         cb.Items.Clear()
+        cb.DropDownStyle = ComboBoxStyle.DropDownList
 
         For i As Integer = anioInicio To anioFin
             cb.Items.Add(i.ToString())
         Next
 
-        cb.DropDownStyle = ComboBoxStyle.DropDownList
-        Dim anioSeleccionado As Integer = Math.Max(DateTime.Now.Year, anioInicio)
-        cb.Text = anioSeleccionado.ToString()
-    End Function
+        cb.SelectedItem = anioActual.ToString()   ' siempre selecciona el año actual
+    End Sub
 
     Public Shared Function LlenarComboMeses(cb As ComboBox) As Boolean
         Try
