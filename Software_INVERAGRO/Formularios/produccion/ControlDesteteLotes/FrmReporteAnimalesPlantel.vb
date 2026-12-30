@@ -220,7 +220,7 @@ Public Class FrmReporteAnimalesPlantel
                 Case "Edad Promedio Venta" : valor = LblEdadPromedioLote : titulo = Label13
                 Case "Conversión Alimenticia" : valor = LblConversionAlimenticia : titulo = Label12
                 Case "Ganancia Diaria Peso" : valor = GananciaDiariaPeso : titulo = Label7
-                Case "Consumo Alimento Total" : valor = LblConsumoAlimentoTotalCampaña : titulo = Label17
+                Case "Consumo Alimento Total (Desp. Molino)" : valor = LblConsumoAlimentoTotalCampaña : titulo = Label17
                 Case "Peso Total Bajada" : valor = LblPesoTotalBajada : titulo = Label19
                 Case "Total Consumo / Donación" : valor = LblTotalConsDona : titulo = Label18
                 Case "Peso Total Consumo / Donación" : valor = LblPesoTotalConsDona : titulo = Label16

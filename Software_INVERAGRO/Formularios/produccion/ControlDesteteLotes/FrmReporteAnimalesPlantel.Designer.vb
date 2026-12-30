@@ -460,7 +460,7 @@ Partial Class FrmReporteAnimalesPlantel
         Me.TarjetaAnimales.Controls.Add(Me.FranjaAnimales)
         Me.TarjetaAnimales.Dock = System.Windows.Forms.DockStyle.Fill
         Me.TarjetaAnimales.Location = New System.Drawing.Point(15, 6)
-        Me.TarjetaAnimales.Margin = New System.Windows.Forms.Padding(6, 6, 6, 6)
+        Me.TarjetaAnimales.Margin = New System.Windows.Forms.Padding(6)
         Me.TarjetaAnimales.Name = "TarjetaAnimales"
         Me.TarjetaAnimales.Size = New System.Drawing.Size(341, 194)
         Me.TarjetaAnimales.TabIndex = 0
@@ -633,7 +633,7 @@ Partial Class FrmReporteAnimalesPlantel
         Me.TarjetaBajas.Controls.Add(Me.FranjaBajas)
         Me.TarjetaBajas.Dock = System.Windows.Forms.DockStyle.Fill
         Me.TarjetaBajas.Location = New System.Drawing.Point(368, 6)
-        Me.TarjetaBajas.Margin = New System.Windows.Forms.Padding(6, 6, 6, 6)
+        Me.TarjetaBajas.Margin = New System.Windows.Forms.Padding(6)
         Me.TarjetaBajas.Name = "TarjetaBajas"
         Me.TarjetaBajas.Size = New System.Drawing.Size(451, 194)
         Me.TarjetaBajas.TabIndex = 1
@@ -777,7 +777,7 @@ Partial Class FrmReporteAnimalesPlantel
         Me.TarjetaVenta.Controls.Add(Me.FranjaVenta)
         Me.TarjetaVenta.Dock = System.Windows.Forms.DockStyle.Fill
         Me.TarjetaVenta.Location = New System.Drawing.Point(831, 6)
-        Me.TarjetaVenta.Margin = New System.Windows.Forms.Padding(6, 6, 6, 6)
+        Me.TarjetaVenta.Margin = New System.Windows.Forms.Padding(6)
         Me.TarjetaVenta.Name = "TarjetaVenta"
         Me.TarjetaVenta.Size = New System.Drawing.Size(429, 194)
         Me.TarjetaVenta.TabIndex = 2
@@ -846,7 +846,7 @@ Partial Class FrmReporteAnimalesPlantel
         Me.Label17.Name = "Label17"
         Me.Label17.Size = New System.Drawing.Size(424, 34)
         Me.Label17.TabIndex = 4
-        Me.Label17.Text = "Consumo Alimento Total (Desp. Molino):"
+        Me.Label17.Text = "Consumo Alimento Total:"
         Me.Label17.TextAlign = System.Drawing.ContentAlignment.MiddleLeft
         '
         'LblConsumoAlimentoTotalCampaña
@@ -950,7 +950,7 @@ Partial Class FrmReporteAnimalesPlantel
         Me.TarjetaRendimiento.Controls.Add(Me.FranjaRendimiento)
         Me.TarjetaRendimiento.Dock = System.Windows.Forms.DockStyle.Fill
         Me.TarjetaRendimiento.Location = New System.Drawing.Point(1272, 6)
-        Me.TarjetaRendimiento.Margin = New System.Windows.Forms.Padding(6, 6, 6, 6)
+        Me.TarjetaRendimiento.Margin = New System.Windows.Forms.Padding(6)
         Me.TarjetaRendimiento.Name = "TarjetaRendimiento"
         Me.TarjetaRendimiento.Size = New System.Drawing.Size(473, 194)
         Me.TarjetaRendimiento.TabIndex = 3
@@ -1094,7 +1094,7 @@ Partial Class FrmReporteAnimalesPlantel
         Me.TarjetaConsumo.Controls.Add(Me.FranjaConsumo)
         Me.TarjetaConsumo.Dock = System.Windows.Forms.DockStyle.Fill
         Me.TarjetaConsumo.Location = New System.Drawing.Point(1757, 6)
-        Me.TarjetaConsumo.Margin = New System.Windows.Forms.Padding(6, 6, 6, 6)
+        Me.TarjetaConsumo.Margin = New System.Windows.Forms.Padding(6)
         Me.TarjetaConsumo.Name = "TarjetaConsumo"
         Me.TarjetaConsumo.Size = New System.Drawing.Size(454, 194)
         Me.TarjetaConsumo.TabIndex = 4

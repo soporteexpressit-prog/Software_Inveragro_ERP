@@ -207,7 +207,7 @@ Public Class FrmRptCostoxKiloDetalleF14
         Next
         tlp.RowStyles.Add(New System.Windows.Forms.RowStyle(SizeType.Percent, 100)) ' relleno: las filas no se estiran
 
-        lblDesgloseKilos = AgregarFilaDesglose(tlp, 0, "", "Alimento entregado a la campaña (kg)", False, Color.Empty,
+        lblDesgloseKilos = AgregarFilaDesglose(tlp, 0, "", "Alimento consumido en la campaña (kg)", False, Color.Empty,
                                                "Kilos de la ración (y sus productos relacionados) despachados a la campaña.")
         lblDesgloseVendidos = AgregarFilaDesglose(tlp, 1, "÷", "Cerdos vendidos  (desde el plantel de la campaña)", False, Color.Empty,
                                                   "Cerdos de engorde de los lotes de la campaña vendidos desde el plantel de la campaña.")
