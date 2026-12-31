@@ -167,6 +167,7 @@ Partial Class FrmObjetivoPartos
         'NumNuevaCantidad
         '
         Me.NumNuevaCantidad.Location = New System.Drawing.Point(231, 189)
+        Me.NumNuevaCantidad.Maximum = New Decimal(New Integer() {5000, 0, 0, 0})
         Me.NumNuevaCantidad.Name = "NumNuevaCantidad"
         Me.NumNuevaCantidad.Size = New System.Drawing.Size(89, 26)
         Me.NumNuevaCantidad.TabIndex = 199
