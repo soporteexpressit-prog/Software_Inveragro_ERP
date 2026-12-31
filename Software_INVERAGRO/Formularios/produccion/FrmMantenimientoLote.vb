@@ -67,7 +67,7 @@ Public Class FrmMantenimientoLote
                 msj_advert(MensajesSistema.mensajesGenerales("SELECCIONE_REGISTRO"))
                 Return
             End If
-            If (operacion = 0 OrElse operacion = 1) AndAlso (NumeroLote.Value < 0 OrElse NumeroLote.Value > 52) Then
+            If (operacion = 0 OrElse operacion = 1) AndAlso (NumeroLote.Value < 0 OrElse NumeroLote.Value > 53) Then
                 msj_advert("Número de lote no Valida")
                 Return
             End If

@@ -279,7 +279,7 @@ Partial Class FrmMantenimientoLote
         'NumeroLote
         '
         Me.NumeroLote.Location = New System.Drawing.Point(238, 103)
-        Me.NumeroLote.Maximum = New Decimal(New Integer() {52, 0, 0, 0})
+        Me.NumeroLote.Maximum = New Decimal(New Integer() {53, 0, 0, 0})
         Me.NumeroLote.Minimum = New Decimal(New Integer() {1, 0, 0, 0})
         Me.NumeroLote.Name = "NumeroLote"
         Me.NumeroLote.Size = New System.Drawing.Size(120, 26)
